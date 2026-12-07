@@ -491,17 +491,3 @@ final class Jarvis {
     private static JSONObject intProp(String desc) throws Exception { return new JSONObject().put("type", "integer").put("description", desc); }
     private static JSONObject arrProp(String desc) throws Exception { return new JSONObject().put("type", "array").put("items", new JSONObject().put("type", "string")).put("description", desc); }
 }
-return new JSONObject().put("content", new JSONArray().put(new JSONObject().put("type", "text").put("text", text))).put("isError", true);
-    }
-
-    private static JSONObject tool(String name, String description, JSONObject properties, String... required) throws Exception {
-        JSONObject schema = new JSONObject().put("type", "object").put("properties", properties);
-        if (required.length > 0) schema.put("required", new JSONArray(Arrays.asList(required)));
-        return new JSONObject().put("name", name).put("description", description).put("inputSchema", schema);
-    }
-    private static JSONObject props() { return new JSONObject(); }
-    private static JSONObject strProp(String desc) throws Exception { return new JSONObject().put("type", "string").put("description", desc); }
-    private static JSONObject boolProp(String desc) throws Exception { return new JSONObject().put("type", "boolean").put("description", desc); }
-    private static JSONObject intProp(String desc) throws Exception { return new JSONObject().put("type", "integer").put("description", desc); }
-    private static JSONObject arrProp(String desc) throws Exception { return new JSONObject().put("type", "array").put("items", new JSONObject().put("type", "string")).put("description", desc); }
-}
