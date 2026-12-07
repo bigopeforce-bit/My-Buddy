@@ -949,12 +949,15 @@ final class ChatHub {
      * The model failed or is gone: try another one, when the user wants that (Settings → Providers). The chat keeps
      * the model it switched to, says which one it tried, and runs the same message again with it.
      */
-    private void autoSwitch(Sessions.Session ses, String error) {
-        if (!Prefs.autoSwitch(app) || ses.switches >= 8 || ses.scheduledRun) return;
-        if (!modelFailed(error)) return;
+    private boolean autoSwitch(Sessions.Session ses, String error) {
+        if (!Prefs.autoSwitch(app) || ses.switches >= 8 || ses.scheduledRun) return false;
+        // a limit by the model's own words, by Auto's recogniser, or a 429 the relay saw in this run: switch now
+        List<String> errors = new ArrayList<>(ses.runErrors);
+        if (error != null && !error.isEmpty()) errors.add(error);
+        if (!modelFailed(error) && Auto.limitOfError(ses, errors) == null) return false;
         String now = Models.effective(ses);
         String next = Models.nextFallback(ses.backend, now, ses.triedModels);
-        if (next.isEmpty() || next.equals(now)) return;
+        if (next.isEmpty() || next.equals(now)) return false;
         ses.switches++;
         ses.triedModels.add(now);
         ses.triedModels.add(next);
@@ -964,20 +967,28 @@ final class ChatHub {
                 Models.label(ses.backend, next)));
         String last = lastMessage(ses);
         List<String> previousFiles = lastMessageFiles(ses);
-        if (!last.isEmpty() || !previousFiles.isEmpty()) {
-            try {
-                // The old native session may have hit its context limit. Start a clean agent session and
-                // rehydrate it from BestBuddy's saved transcript so the fallback model sees the conversation.
-                String handoff = handoffPrompt(ses, last, previousFiles, false);
-                Helper.run(app, "ask", ses.id, ses.backend, devArg(ses), handoff, runModel(ses),
-                        previousFiles.isEmpty() ? "" : android.text.TextUtils.join(",", previousFiles), ses.effort, "1");
-                startRun(ses);
-                ses.status = app.getString(R.string.hub_thinking);
-            } catch (Exception e) {
-                add(ses, Bubble.Kind.ERROR, e.getMessage());
-            }
+        if (last.isEmpty() && previousFiles.isEmpty()) return false;
+        final int[] run = {-1};
+        try {
+            // The old native session may have hit its context limit. Start a clean agent session (fresh, as a
+            // switch does) and rehydrate it from BestBuddy's saved transcript, so the fallback model sees the
+            // conversation — through the chat's own run token, watched like any send's, so a helper that dies
+            // on the way ends this run (and the next fallback) instead of hanging.
+            String handoff = handoffPrompt(ses, last, previousFiles, false);
+            Helper.runFor(app, ses.id, code -> main.postDelayed(() -> helperGone(ses, run[0], code), HELPER_GONE_MS),
+                    "ask", ses.id, ses.backend, devArg(ses), handoff, runModel(ses),
+                    previousFiles.isEmpty() ? "" : android.text.TextUtils.join(",", previousFiles), ses.effort, "fresh",
+                    Lite.on(ses) ? "lite" : "", ses.folder);
+        } catch (Exception e) {
+            add(ses, Bubble.Kind.ERROR, e.getMessage());
+            return false;
         }
+        startRun(ses);
+        run[0] = ses.runId;
+        ses.status = app.getString(R.string.hub_thinking);
+        watch(ses);
         changed();
+        return true;
     }
 
     /** Does this error say the model failed (and not that the task itself went wrong)? */

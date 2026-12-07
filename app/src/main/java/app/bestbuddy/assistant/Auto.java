@@ -278,6 +278,21 @@ final class Auto {
         return null;
     }
 
+    /**
+     * For BestBuddy's own fallback (ChatHub.autoSwitch, a chat not on Auto): the limit this run hit, from the
+     * relay's latest 429 for it (any service, consumed here) or from its errors the way limitOf reads them.
+     */
+    static Limits.Limit limitOfError(Sessions.Session ses, java.util.List<String> errors) {
+        long now = System.currentTimeMillis();
+        Object[] got = relayed.remove(ses.id);
+        if (got != null && (Long) got[2] >= ses.runStartedAt) return (Limits.Limit) got[1];
+        if (errors != null) for (String e : errors) {
+            Limits.Limit l = Limits.of(ses.backend, e, now);
+            if (l != null) return l;
+        }
+        return null;
+    }
+
     // ------------------------------------------------------------------- words
 
     /** "7 days", "3 hours", "45 minutes", in the user's language. */

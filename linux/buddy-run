@@ -157,11 +157,42 @@ end_run() {
 # chat stayed "working" with no buddy_done. Every stream_<agent> stops at this line. The agent keeps the input it had.
 AGENT_END="buddy-run: the agent has ended $$"
 ended() {
-  local s
+  local s p
   "$@" <&0 &
-  wait "$!"; s=$?
+  p=$!
+  [ -n "${S:-}" ] && printf '%s' "$p" > "$S/agent-pid"
+  wait "$p"; s=$?
   printf '\n%s\n' "$AGENT_END"
   return "$s"
+}
+
+# A limit/quota error in an agent's own words (the texts Limits.java recognises, plus plain HTTP ones): the stream
+# stops the run the moment it is seen instead of waiting out the agent's own retries (a minute of backoff on a 429),
+# so BestBuddy's fallback switch happens in about a second.
+limit_match() {
+  printf '%s' "$1" | grep -qiE '(^|[^0-9])429([^0-9]|$)|rate[ -]?limit|quota|usage limit|spend limit|free tier|too many requests|overloaded|no capacity available|at capacity|high demand|temporarily unavailable|service unavailable|server is busy|bad gateway|out of credits|insufficient credits|billing limit|credit limit|spending cap|run out of credits|requests for the month|context_length_exceeded|maximum context|too many tokens|prompt is too long|input is too long|token limit|RESOURCE_EXHAUSTED|unknown model|no such model|model[^ ]* (is )?(not found|not supported|no such|does not exist|unknown|invalid)'
+}
+
+# pid and what it spawned, deepest first (an agent is one process and whatever it started: shells, helpers)
+kill_tree() {
+  local p=$1 d pp kids="" c
+  [ -n "$p" ] || return 0
+  for d in /proc/[0-9]*; do
+    pp=$(awk '{sub(/^.*\) /, ""); print $2}' "$d/stat" 2>/dev/null)
+    [ "$pp" = "$p" ] && kids="$kids ${d#/proc/}"
+  done
+  for c in $kids; do kill_tree "$c"; done
+  kill -9 "$p" 2>/dev/null
+  return 0
+}
+
+# text: the limit error a stream just posted. Marks the run limited and kills the agent, so the run ends now.
+# Returns 0 when it killed (the stream then stops reading); with no agent pid (the stream tests) it does nothing: 1.
+limit_fail() {
+  [ -n "${S:-}" ] && [ -f "$S/agent-pid" ] || return 1
+  printf '%s' "$1" > "$S/limit-hit"
+  kill_tree "$(cat "$S/agent-pid")"
+  return 0
 }
 
 descendants() { # print a pid and all its descendants
@@ -871,6 +902,18 @@ stream_claude() {
   while IFS= read -r line; do
     [ -z "$line" ] && continue
     [ "$line" = "$AGENT_END" ] && break
+    # Claude Code retries a 429/529 itself, waiting longer each time (its api_retry events): on a limit, or from
+    # the third try on, end the run now and let BestBuddy switch instead of waiting it out
+    att=$(printf '%s' "$line" | jq -r 'select(.type=="system" and .subtype=="api_retry") | .attempt // ""' 2>/dev/null)
+    if [ -n "$att" ]; then
+      estat=$(printf '%s' "$line" | jq -r '.error_status // "" | tostring' 2>/dev/null)
+      emsg=$(printf '%s' "$line" | jq -r 'if (.error | type) == "object" then (.error.message // "") elif (.error | type) == "string" then .error else "" end' 2>/dev/null)
+      if limit_match "$estat $emsg" || [ "${att:-0}" -ge 3 ]; then
+        [ -n "$emsg" ] || emsg="HTTP $estat"
+        jq -cn --arg t "$emsg" --arg s "$SID" '{type:"result", subtype:"error", is_error:true, result:("Claude Code: " + $t), buddy_session:$s}' | post
+        limit_fail "$emsg" && break
+      fi
+    fi
     printf '%s' "$line" | tag | post
     sid=$(printf '%s' "$line" | jq -r 'select(.session_id != null) | .session_id' 2>/dev/null)
     [ -n "$sid" ] && printf '%s' "$sid" > "$S/claude-session"
@@ -964,6 +1007,13 @@ stream_codex() {
                value:{utilization:((.used_percent // 0) / 100), resetsAt:(.resets_at // 0)}})
         | select(length > 0)
         | {type:"rate_limit_event", rate_limit_info:{unifiedWindows:from_entries}, buddy_session:$s}' 2>/dev/null | post
+    fi
+    if [ "$(printf '%s' "$line" | jq -r '.type // empty' 2>/dev/null)" = error ]; then
+      emsg=$(printf '%s' "$line" | jq -r '.message // "error"' 2>/dev/null)
+      if limit_match "$emsg" && limit_fail "$emsg"; then
+        jq -cn --arg t "$emsg" --arg s "$SID" '{type:"result", subtype:"error", is_error:true, result:("Codex: " + $t), buddy_session:$s}' | post
+        break
+      fi
     fi
     printf '%s' "$line" | jq -c --arg s "$SID" '
       (if .type == "item.started" and .item.type == "mcp_tool_call" then
@@ -1070,7 +1120,7 @@ tool, it's not missing, call it again in your next step." > "$S/system.md"
 # the model thinking out loud (free models even leak their reasoning, ending in </think>), and BestBuddy
 # doesn't show Claude Code's or Codex's thinking either. Tool calls still show as steps.
 stream_opencode() {
-  local pending="" failed="" line sid typ t
+  local pending="" failed="" line sid typ t stop="" et=""
   while IFS= read -r line; do
     [ -z "$line" ] && continue
     [ "$line" = "$AGENT_END" ] && break
@@ -1108,6 +1158,11 @@ stream_opencode() {
              result:("OpenCode: " + (.error.data.message // .error.message // .error.name // .error.type // "error"))}
           end) | . + {buddy_session:$s}' 2>/dev/null | while IFS= read -r ev; do printf '%s' "$ev" | post; done ;;
     esac
+    if [ "$typ" = error ] && [ -z "$stop" ]; then
+      et=$(printf '%s' "$line" | jq -r '.error.data.message // .error.message // .error.name // .error.type // "error"' 2>/dev/null)
+      limit_match "$et" && stop=1
+    fi
+    if [ -n "$stop" ] && limit_fail "$et"; then break; fi
   done
   # OpenCode 2 sometimes ends without the last step_finish: still show the answer
   if [ -n "$pending" ] && [ -z "$failed" ]; then
@@ -1441,7 +1496,12 @@ stream_gemini() {
           | while IFS= read -r ev; do [ -n "$ev" ] && printf '%s' "$ev" | post; done ;;
       error)
         if [ "$(printf '%s' "$line" | jq -r '.severity // empty' 2>/dev/null)" = error ]; then
-          printf '%s' "$line" | jq -r '.message // ""' 2>/dev/null > "$S/gemini-error"
+          emsg=$(printf '%s' "$line" | jq -r '.message // ""' 2>/dev/null)
+          printf '%s' "$emsg" > "$S/gemini-error"
+          if limit_match "$emsg"; then
+            jq -cn --arg t "$emsg" --arg s "$SID" '{type:"result", subtype:"error", is_error:true, result:("Gemini: " + $t), buddy_session:$s}' | post
+            limit_fail "$emsg" && break
+          fi
         fi ;;
       result)
         done=1
@@ -1554,7 +1614,7 @@ optional one: $sigs}). You don't need search_tool for them.$(mcp_extra_note | se
 # use_tool {tool_name:"phone__tap", tool_input}; its lookups (search_tool) and its thinking aren't shown. A step the
 # run refused (headless grok can't ask) is only on stderr ("permission required: … was not run"): said under the steps.
 stream_grok() {
-  local line typ sid t=""
+  local line typ sid t="" stop=""
   rm -f "$S/grok-error"
   while IFS= read -r line; do
     [ -z "$line" ] && continue
@@ -1594,6 +1654,10 @@ stream_grok() {
       elif .type == "result" then {type, subtype, result:(.result // "")}
       elif .type == "error" then {type:"result", subtype:"error", is_error:true, result:("Grok: " + (.message // "error"))}
       else empty end) | . + {buddy_session:$s}' 2>/dev/null | while IFS= read -r ev; do printf '%s' "$ev" | post; done
+    if [ "$typ" = error ] && [ -z "$stop" ]; then
+      limit_match "$(printf '%s' "$line" | jq -r '.message // "error"' 2>/dev/null)" && stop=1
+    fi
+    if [ -n "$stop" ]; then limit_fail "$(printf '%s' "$line" | jq -r '.message // "error"' 2>/dev/null)" && break; fi
   done
 }
 
@@ -1656,6 +1720,7 @@ stream_copilot() {
   local line typ id
   declare -A tools=()
   rm -f "$S/copilot-error"
+  stop=""
   while IFS= read -r line; do
     [ -z "$line" ] && continue
     [ "$line" = "$AGENT_END" ] && break
@@ -1679,7 +1744,9 @@ stream_copilot() {
         fi
         continue ;;
       session.error)
-        printf '%s' "$line" | jq -r '.data.message // "the request failed"' 2>/dev/null > "$S/copilot-error" ;;
+        emsg=$(printf '%s' "$line" | jq -r '.data.message // "the request failed"' 2>/dev/null)
+        printf '%s' "$emsg" > "$S/copilot-error"
+        limit_match "$emsg" && stop=1 ;;
     esac
     printf '%s' "$line" | jq -c --arg s "$SID" --arg failed "$([ -s "$S/copilot-error" ] && echo 1)" '
       .data as $d
@@ -1710,6 +1777,7 @@ stream_copilot() {
       # its last word: a failed run already said why (session.error) or leaves it to its exit status and stderr
       elif .type == "result" and (.exitCode // 1) == 0 and $failed == "" then {type:"result", subtype:"success", result:""}
       else empty end) | . + {buddy_session:$s}' 2>/dev/null | while IFS= read -r ev; do printf '%s' "$ev" | post; done
+    if [ -n "$stop" ]; then limit_fail "$(cat "$S/copilot-error" 2>/dev/null)" && break; fi
   done
 }
 
@@ -2106,11 +2174,12 @@ fi
 # ------------------------------------------------------------------------ run
 (
   trap - EXIT TERM INT HUP
+  rm -f "$S/limit-hit" "$S/agent-pid"
   if [ "$BACKEND" = opencode ]; then
     if ! have opencode; then event buddy_error "OpenCode isn't installed yet. Install it in BestBuddy's Settings."; exit 0; fi
     ended run_opencode | stream_opencode
     status=${PIPESTATUS[0]}
-    if [ "$status" -ne 0 ] && [ -s "$S/opencode-session" ] && grep -q -i -E 'not found|no such|session' "$S/last-error.log" 2>/dev/null; then
+    if [ "$status" -ne 0 ] && [ ! -s "$S/limit-hit" ] && [ -s "$S/opencode-session" ] && grep -q -i -E 'not found|no such|session' "$S/last-error.log" 2>/dev/null; then
       rm -f "$S/opencode-session"   # old session is gone; retry as a new conversation
       ended run_opencode | stream_opencode
       status=${PIPESTATUS[0]}
@@ -2253,6 +2322,7 @@ tools (call_mcp_tool, ServerName \"phone\") and finish the user's request."
     fi
     name="Claude Code"
   fi
+  [ -s "$S/limit-hit" ] && status=143 # a stream stopped this run on a limit: it already said why, and BestBuddy switches now
   if [ "$status" -ne 0 ] && [ "$status" -ne 143 ] && [ -s "$S/last-error.log" ]; then
     # the agent's own words: all of them, unless it wrote pages (then the end, and a mark that there was more)
     more=""; [ "$(wc -c < "$S/last-error.log")" -gt 4000 ] && more="… "
