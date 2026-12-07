@@ -298,6 +298,7 @@ final class Jarvis {
                 fullBrief.append("You are a BestBuddy Jarvis task agent. Complete the goal precisely and report the result clearly.\n");
                 fullBrief.append("Do not run wait/poll loops. If blocked on user approval/answer, stop and report what is needed.\n");
                 fullBrief.append("If you need to use phone/browser/file tools, use the available tools directly.\n");
+                fullBrief.append("When you are fully done, include a clear final result.\n");
                 fullBrief.append("Manager: ").append(owner).append("\n");
                 if (team != null) {
                     fullBrief.append("Team: ").append(team.name).append("\n");
@@ -341,6 +342,28 @@ final class Jarvis {
                 if (task == null) return err("No task with that id for this manager. Use jarvis_task_list.");
                 JarvisTasks.remove(c, task.id);
                 return ok("Closed task " + shortId(task.id) + " from Jarvis list (chat kept).");
+            }
+            case "jarvis_task_open": {
+                JarvisTasks.Task task = ownedTask(c, owner, req(args, "id"));
+                if (task == null) return err("No task with that id for this manager. Use jarvis_task_list.");
+                Sessions.Session ses = hub.sessions.find(task.id);
+                if (ses == null) return err("That task chat no longer exists.");
+                try {
+                    android.content.Intent i = new android.content.Intent(c, ChatActivity.class)
+                            .putExtra("id", ses.id)
+                            .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
+                    c.startActivity(i);
+                } catch (Exception e) {
+                    return err("Could not open chat: " + e.getMessage());
+                }
+                return ok("Opened task chat " + shortId(task.id) + ".");
+            }
+            case "jarvis_task_adopt": {
+                String chatId = req(args, "chat_id");
+                Sessions.Session ses = hub.sessions.find(chatId);
+                if (ses == null) return err("No chat with that id.");
+                JarvisTasks.Task task = JarvisTasks.adopt(c, hub, ses, owner, opt(args, "goal"), opt(args, "title"), opt(args, "team"));
+                return ok("Adopted chat " + shortId(task.id) + " as a Jarvis task.");
             }
             case "jarvis_report": {
                 String text = req(args, "text");
