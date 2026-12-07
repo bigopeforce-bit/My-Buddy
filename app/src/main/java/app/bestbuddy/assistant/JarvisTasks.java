@@ -23,10 +23,10 @@ final class JarvisTasks {
     static final int RESULT_MAX = 3500;
 
     enum State {
-        STARTING("starting"), RUNNING("running"), DONE("done"), FAILED("failed"), STOPPED("stopped");
+        STARTING("starting"), RUNNING("running"), WAITING_INPUT("waiting_input"), DONE("done"), FAILED("failed"), STOPPED("stopped");
         final String label;
         State(String label) { this.label = label; }
-        boolean active() { return this == STARTING || this == RUNNING; }
+        boolean active() { return this == STARTING || this == RUNNING || this == WAITING_INPUT; }
     }
 
     static final class Task {
@@ -233,6 +233,9 @@ final class JarvisTasks {
         final Handler h = new Handler(Looper.getMainLooper());
         h.post(new Runnable() {
             int quiet = 0;
+            int lastMsgCount = -1;
+            long lastProgressAt = System.currentTimeMillis();
+            boolean stalledSent = false;
             @Override public void run() {
                 Task t = find(app, taskId);
                 if (t == null) { WATCHING.remove(taskId); return; }
@@ -242,14 +245,54 @@ final class JarvisTasks {
                     put(app, t); WATCHING.remove(taskId); JarvisEvents.onTaskEvent(app, t, "failed"); return;
                 }
                 boolean running = ses.running;
+                // If this task chat is waiting for a user card (ask/confirm), surface it to Jarvis.
+                Bubble.Pending p = pendingFor(app, ses.id);
+                if (p != null) {
+                    quiet = 0;
+                    String note = p.ask ? ("Waiting for answer: " + clip(p.text, 180)) : ("Needs approval: " + clip(p.text, 180));
+                    boolean changed = (t.state != State.WAITING_INPUT) || !note.equals(t.note);
+                    t.state = State.WAITING_INPUT;
+                    t.note = note;
+                    if (p.ask && p.options != null && !p.options.isEmpty()) {
+                        StringBuilder opts = new StringBuilder();
+                        for (int i = 0; i < p.options.size(); i++) { if (i>0) opts.append(" | "); opts.append(p.options.get(i)); }
+                        t.result = clipEnd("Question: " + p.text + "\nOptions: " + opts, RESULT_MAX);
+                        t.resultChars = t.result.length();
+                    } else {
+                        t.result = clipEnd((p.ask ? "Question: " : "Approval: ") + p.text, RESULT_MAX);
+                        t.resultChars = t.result.length();
+                    }
+                    t.updatedAt = System.currentTimeMillis();
+                    if (changed || !t.reported) {
+                        t.reported = false;
+                        put(app, t);
+                        JarvisEvents.onTaskEvent(app, t, p.ask ? "needs_answer" : "needs_approval");
+                        t.reported = true;
+                        put(app, t);
+                    } else {
+                        put(app, t);
+                    }
+                    h.postDelayed(this, 2000);
+                    return;
+                }
                 if (running) {
                     quiet = 0;
+                    int mc = ses.messages == null ? 0 : ses.messages.size();
+                    if (mc != lastMsgCount) { lastMsgCount = mc; lastProgressAt = System.currentTimeMillis(); stalledSent = false; }
                     if (t.state != State.RUNNING) { t.state = State.RUNNING; t.note = "Working"; t.updatedAt = System.currentTimeMillis(); put(app, t); }
+                    long idle = System.currentTimeMillis() - lastProgressAt;
+                    if (!stalledSent && idle > 90_000L) {
+                        stalledSent = true;
+                        t.note = "Running but no new messages for " + (idle/1000) + "s";
+                        t.updatedAt = System.currentTimeMillis();
+                        put(app, t);
+                        JarvisEvents.onTaskEvent(app, t, "stalled");
+                    }
                     h.postDelayed(this, 1500);
                     return;
                 }
-                // not running: if it was starting/running, it's done/failed
-                if (t.state == State.STARTING || t.state == State.RUNNING) {
+                // not running: if it was starting/running/waiting, it's done/failed
+                if (t.state == State.STARTING || t.state == State.RUNNING || t.state == State.WAITING_INPUT) {
                     // wait a little for message settle
                     if (quiet < 2) { quiet++; h.postDelayed(this, 800); return; }
                     String last = lastAssistant(ses);
@@ -280,6 +323,11 @@ final class JarvisTasks {
         }
     }
 
+    static boolean hasActive(Context c, String owner) {
+        for (Task t : ownedBy(c, owner)) if (t.state.active()) return true;
+        return false;
+    }
+
     static String lastAssistant(Sessions.Session ses) {
         for (int i = ses.messages.size() - 1; i >= 0; i--) {
             Sessions.Msg m = ses.messages.get(i);
@@ -291,6 +339,10 @@ final class JarvisTasks {
             if ((m.kind == Bubble.Kind.ERROR || m.kind == Bubble.Kind.NOTE) && m.text != null) return m.text.trim();
         }
         return "";
+    }
+
+    static Bubble.Pending pendingFor(Context c, String chatId) {
+        try { return Bubble.pendingFor(c, chatId); } catch (Throwable ignored) { return null; }
     }
 
     private static boolean lastLooksLikeError(String text, Sessions.Session ses) {

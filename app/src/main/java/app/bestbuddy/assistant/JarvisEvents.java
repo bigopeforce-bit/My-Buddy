@@ -53,6 +53,9 @@ final class JarvisEvents {
         String head;
         if ("done".equals(kind)) head = "Task finished";
         else if ("failed".equals(kind)) head = "Task failed";
+        else if ("needs_approval".equals(kind)) head = "Task needs approval";
+        else if ("needs_answer".equals(kind)) head = "Task needs answer";
+        else if ("stalled".equals(kind)) head = "Task may be stalled";
         else head = "Task update";
         StringBuilder body = new StringBuilder();
         body.append(head).append(": ").append(t.title).append(" (").append(t.agent).append(", id ").append(shortId(t.id)).append(")\n");
@@ -117,7 +120,6 @@ final class JarvisEvents {
     }
 
     private static void deliver(Context app, String owner, List<Event> batch) {
-        // Voice manager: speak a short summary + also store as pending note (no voice chat thread in BestBuddy's architecture yet).
         if (JarvisManagers.VOICE.equals(owner)) {
             deliverVoice(app, batch);
             return;
@@ -136,6 +138,7 @@ final class JarvisEvents {
             String prompt = "<jarvis_events>\n" + msg + "\n</jarvis_events>\n\n"
                     + JarvisManagers.brief(app, owner) + "\n\n"
                     + "Jarvis news arrived (above). Review it, update mission/task state if needed, and decide the next step. "
+                    + "If a task needs approval/answer, use jarvis_task_answer when appropriate. "
                     + "If the work is done, report clearly. If a task needs follow-up, act on it. Then END YOUR TURN (no wait/poll loops).";
             hub.send(ses, prompt);
         }
@@ -143,15 +146,13 @@ final class JarvisEvents {
 
     private static void deliverVoice(Context app, List<Event> batch) {
         String summary = formatShort(batch);
-        // show as notification so user sees it; also speak if voice replies enabled
+        // speak when voice replies are enabled or when voice Jarvis is in use
         try {
-            if (Prefs.speakReplies(app)) Voice.speak(app, summary);
+            if (Prefs.speakReplies(app) || JarvisManagers.hasVoice(app)) Voice.speak(app, summary);
         } catch (Exception ignored) {}
         try {
             WorkNotice.showJarvis(app, "Jarvis", summary);
-        } catch (Throwable ignored) {
-            // WorkNotice may not have this method; ignore
-        }
+        } catch (Throwable ignored) {}
     }
 
     private static String format(List<Event> batch) {
@@ -162,7 +163,7 @@ final class JarvisEvents {
             if (batch.size() > 1) b.append(i + 1).append(". ");
             b.append(e.text).append("\n\n");
         }
-        b.append("Use jarvis_task_list/jarvis_task_read for details, jarvis_task_reply to follow up, jarvis_mission_update to track progress.");
+        b.append("Use jarvis_task_list/jarvis_task_read for details, jarvis_task_reply to follow up, jarvis_task_answer for pending ask/approval cards, jarvis_mission_update to track progress.");
         return b.toString().trim();
     }
 

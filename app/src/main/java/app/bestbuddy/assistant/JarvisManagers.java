@@ -212,6 +212,10 @@ final class JarvisManagers {
         if (all.remove(key) != null) save(c, all);
     }
 
+    static synchronized boolean hasVoice(Context c) {
+        return load(c).containsKey(VOICE);
+    }
+
     static synchronized List<String> textKeys(Context c) {
         List<String> out = new ArrayList<>();
         for (String k : load(c).keySet()) if (!VOICE.equals(k)) out.add(k);

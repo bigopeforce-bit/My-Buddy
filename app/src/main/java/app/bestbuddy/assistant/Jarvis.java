@@ -90,6 +90,14 @@ final class Jarvis {
                         .put("id", strProp("Task id (or prefix).")),
                 "id"));
 
+        t.put(tool("jarvis_task_answer",
+                "Answer a task's pending question/ask card (or provide free-form text).",
+                props().put("caller", strProp("Manager id (optional)."))
+                        .put("id", strProp("Task id."))
+                        .put("answer", strProp("Answer text / option label."))
+                        .put("approve", boolProp("For approval cards: true=approve, false=deny (optional).")),
+                "id"));
+
         t.put(tool("jarvis_task_start",
                 "Start a delegated task (a new BestBuddy agent chat) owned by this manager.",
                 props().put("caller", strProp("Manager id (optional)."))
@@ -183,8 +191,8 @@ final class Jarvis {
         if ("jarvis_mission_get".equals(name) && args.has("owner")) { /* no-op */ }
         switch (name) {
             case "jarvis_help":
-                return ok(INSTRUCTIONS + "\n\nTools: jarvis_status, jarvis_mission_get/set/update/clear, jarvis_team_register/list/remove, jarvis_task_start/list/read/reply/stop/close/open/adopt, jarvis_report. "
-                        + "Task results arrive as <jarvis_events> messages to this manager chat. Use manager_id/caller when calling from shared MCP connections.");
+                return ok(INSTRUCTIONS + "\n\nTools: jarvis_status, jarvis_mission_get/set/update/clear, jarvis_team_register/list/remove, jarvis_task_start/list/read/reply/answer/stop/close/open/adopt, jarvis_report, jarvis_speak. "
+                        + "Task results/approval/answer requests arrive as <jarvis_events> to this manager chat. Use jarvis_task_answer for pending ask/approval cards. End your turn after handling events (no wait/poll loops).");
             case "jarvis_status":
                 return ok(status(c, hub, owner));
             case "jarvis_mission_get":
@@ -288,6 +296,7 @@ final class Jarvis {
                 String brief = opt(args, "brief");
                 StringBuilder fullBrief = new StringBuilder();
                 fullBrief.append("You are a BestBuddy Jarvis task agent. Complete the goal precisely and report the result clearly.\n");
+                fullBrief.append("Do not run wait/poll loops. If blocked on user approval/answer, stop and report what is needed.\n");
                 fullBrief.append("If you need to use phone/browser/file tools, use the available tools directly.\n");
                 fullBrief.append("Manager: ").append(owner).append("\n");
                 if (team != null) {
@@ -308,6 +317,19 @@ final class Jarvis {
                 String res = JarvisTasks.reply(c, hub, task.id, message, interrupt);
                 JarvisManagers.markSent(c, owner);
                 return ok(res);
+            }
+            case "jarvis_task_answer": {
+                JarvisTasks.Task task = ownedTask(c, owner, req(args, "id"));
+                if (task == null) return err("No task with that id for this manager. Use jarvis_task_list.");
+                boolean approved = args.optBoolean("approve", true);
+                String answer = opt(args, "answer");
+                Bubble.Pending p = Bubble.pendingFor(c, task.id);
+                if (p == null) return err("This task has no pending question/approval card.");
+                boolean ok = Bubble.answerPending(c, task.id, approved, answer);
+                if (!ok) return err("Could not answer the pending card (it may have changed).");
+                JarvisTasks.Task t2 = JarvisTasks.find(c, task.id);
+                if (t2 != null) { t2.state = JarvisTasks.State.RUNNING; t2.note = "Answer sent"; t2.updatedAt = System.currentTimeMillis(); JarvisTasks.put(c, t2); JarvisTasks.watch(c, hub, t2.id); }
+                return ok("Answer sent to task " + shortId(task.id) + ".");
             }
             case "jarvis_task_stop": {
                 JarvisTasks.Task task = ownedTask(c, owner, req(args, "id"));

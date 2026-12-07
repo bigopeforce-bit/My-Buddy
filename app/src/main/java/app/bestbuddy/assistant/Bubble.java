@@ -60,6 +60,16 @@ final class Bubble implements ChatHub.Listener {
         }
     }
 
+    static final class Pending {
+        final String chatId;
+        final String text;
+        final boolean ask;
+        final java.util.List<String> options;
+        Pending(String chatId, String text, boolean ask, java.util.List<String> options) {
+            this.chatId = chatId; this.text = text; this.ask = ask; this.options = options;
+        }
+    }
+
 
     private final BestBuddyService svc;
     private final WindowManager wm;
@@ -2624,6 +2634,56 @@ final class Bubble implements ChatHub.Listener {
     /** The chat the waiting card belongs to (null: none, or another session). */
     Sessions.Session pendingChat() {
         return pendingConfirm == null ? null : cardChat;
+    }
+
+    Pending pendingFor(String chatId) {
+        if (pendingConfirm == null || shownCard == null || chatId == null) return null;
+        if (!chatId.equals(shownCard.chat)) return null;
+        java.util.List<String> opts = null;
+        if (asking && askOptions != null) opts = new java.util.ArrayList<>(askOptions);
+        return new Pending(chatId, shownCard.text, asking, opts);
+    }
+
+    boolean answerPending(String chatId, boolean approved, String answer) {
+        if (pendingConfirm == null || shownCard == null || chatId == null) return false;
+        if (!chatId.equals(shownCard.chat)) return false;
+        if (asking) {
+            String pick = answer == null ? "" : answer.trim();
+            if (pick.isEmpty()) { answerConfirm(false); return true; }
+            if (askOptions != null) {
+                for (String o : askOptions) if (o.equalsIgnoreCase(pick)) { answerOption(o); return true; }
+            }
+            answerChange(pick); // free-form answer
+            return true;
+        }
+        answerConfirm(approved);
+        return true;
+    }
+
+    static Pending pendingFor(Context c, String chatId) {
+        BestBuddyService svc = BestBuddyService.get();
+        if (svc == null || svc.bubble() == null) return null;
+        final Pending[] out = new Pending[1];
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
+            return svc.bubble().pendingFor(chatId);
+        }
+        java.util.concurrent.CountDownLatch latch = new java.util.concurrent.CountDownLatch(1);
+        svc.runOnMain(() -> { try { out[0] = svc.bubble().pendingFor(chatId); } finally { latch.countDown(); } });
+        try { latch.await(2, java.util.concurrent.TimeUnit.SECONDS); } catch (InterruptedException ignored) { Thread.currentThread().interrupt(); }
+        return out[0];
+    }
+
+    static boolean answerPending(Context c, String chatId, boolean approved, String answer) {
+        BestBuddyService svc = BestBuddyService.get();
+        if (svc == null || svc.bubble() == null) return false;
+        final boolean[] out = new boolean[1];
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
+            return svc.bubble().answerPending(chatId, approved, answer);
+        }
+        java.util.concurrent.CountDownLatch latch = new java.util.concurrent.CountDownLatch(1);
+        svc.runOnMain(() -> { try { out[0] = svc.bubble().answerPending(chatId, approved, answer); } finally { latch.countDown(); } });
+        try { latch.await(2, java.util.concurrent.TimeUnit.SECONDS); } catch (InterruptedException ignored) { Thread.currentThread().interrupt(); }
+        return out[0];
     }
 
     /** The panel shows the waiting card alone (one from another session): no chat, list, header or message box. */
