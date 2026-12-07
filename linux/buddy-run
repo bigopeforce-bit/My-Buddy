@@ -794,7 +794,8 @@ $(cat "$D/browser-prompt.md" 2>/dev/null)"
 if [ "$DEV" != rule ]; then
   SYSTEM="$SYSTEM
 
-Skills and plugins are already set up for you, automatically: BestBuddy's installed skills (Settings → Skills, shared in ~/.agents/skills and linked into your own skills folder) are available to you — when one clearly fits the request, read its SKILL.md and use it without asking. The user's own MCP servers (Settings → MCP servers) are connected too, their tools beside the phone tools (phone_*) in your tool list: use them when the request calls for them, without asking the user to enable anything."
+Skills and plugins are already set up for you, automatically: BestBuddy's installed skills (Settings → Skills, shared in ~/.agents/skills and linked into your own skills folder) are available to you — when one clearly fits the request, read its SKILL.md and use it without asking. The user's own MCP servers (Settings → MCP servers) are connected too, their tools beside the phone tools (phone_*) in your tool list: use them when the request calls for them, without asking the user to enable anything.
+Jarvis is available too: the MCP server named \"jarvis\" (tools jarvis_*) lets you act as a manager for delegated work (missions, teams, tasks). When the user asks to delegate/coordinate/monitor work across agents or keep a mission moving, use jarvis_* tools automatically."
 fi
 if [ "$DEV" = 1 ]; then
   SYSTEM="$SYSTEM
@@ -861,14 +862,18 @@ mcp_extra_note() {
 
 EXTRA=$(mcp_extra)
 
+JARVIS_EXTRA='[{"name":"jarvis","tools":[],"sigs":""}]'
+
+
 # ---------------------------------------------------------------- Claude Code
 run_claude() {
   local mcp tools n
-  mcp=$(jq -cn --arg url "$URL/mcp?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
-    '{mcpServers:({phone:{type:"http",url:$url,headers:{Authorization:$auth},timeout:600000}}
+  mcp=$(jq -cn --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
+    '{mcpServers:({phone:{type:"http",url:$url,headers:{Authorization:$auth},timeout:600000},
+                   jarvis:{type:"http",url:$jurl,headers:{Authorization:$auth},timeout:600000}}
       + ($x | map({key:.name, value:{type:"http",url:($base + .name),headers:{Authorization:$auth},timeout:600000}}) | from_entries))}')
   link_skills
-  tools=("mcp__phone" "WebSearch" "WebFetch" "Read(/$S/files/**)" "Read(/$D/GUIDE.md)" "Skill"
+  tools=("mcp__phone" "mcp__jarvis" "WebSearch" "WebFetch" "Read(/$S/files/**)" "Read(/$D/GUIDE.md)" "Skill"
     "Read(/$HOME/.agents/skills/**)" "Read(/$HOME/.claude/skills/**)")
   [ "$DEV" = rule ] && tools=("mcp__phone")
   for n in $(jq -r '.[].name' <<<"$EXTRA"); do tools+=("mcp__$n"); done
@@ -933,7 +938,11 @@ run_codex() {
   local cfg=(-c 'mcp_servers.phone.url="'"$URL"'/mcp?chat='"$SID"'"'
     -c 'mcp_servers.phone.bearer_token_env_var="BUDDY_TOKEN"'
     -c 'mcp_servers.phone.default_tools_approval_mode="approve"'
-    -c 'mcp_servers.phone.tool_timeout_sec=600')
+    -c 'mcp_servers.phone.tool_timeout_sec=600'
+    -c 'mcp_servers.jarvis.url="'"$URL"'/jarvis?chat='"$SID"'"'
+    -c 'mcp_servers.jarvis.bearer_token_env_var="BUDDY_TOKEN"'
+    -c 'mcp_servers.jarvis.default_tools_approval_mode="approve"'
+    -c 'mcp_servers.jarvis.tool_timeout_sec=600')
   local n
   for n in $(jq -r '.[].name' <<<"$EXTRA"); do
     cfg+=(-c 'mcp_servers.'"$n"'.url="'"$URL"'/mcpx/'"$n"'"'
@@ -1054,13 +1063,14 @@ run_opencode() {
     { cat "$D/lite-prompt.md"; [ -n "$PERMS" ] && printf '\n%s\n' "$PERMS"; } > "$S/system.md"
   else
   # OpenCode names MCP tools <server>_<tool>; small models otherwise call "read_screen" and give up
-  printf '%s\n\n%s\n' "$SYSTEM" "In this app the phone tools are named with a phone_ prefix: phone_read_screen, phone_tap, \
+  printf '%s\n\n%s\n%s\n' "$SYSTEM" "In this app the phone tools are named with a phone_ prefix: phone_read_screen, phone_tap, \
 phone_long_press, phone_type_text, phone_scroll, phone_swipe, phone_press, phone_open_app, phone_list_apps, phone_open_url, \
 phone_screenshot, phone_wait, phone_confirm, phone_ask, phone_notify, phone_reply_notification, phone_schedule_message, phone_list_scheduled, phone_cancel_scheduled, phone_update_buddy, phone_install_apk and phone_wait_for_install\
 $([ "$BROWSER" = 1 ] && printf '%s' ", and for the background browser phone_browser_open, phone_browser_read, phone_browser_click, \
 phone_browser_type, phone_browser_scroll, phone_browser_screenshot, phone_browser_back and phone_browser_tabs"). Always call them by \
 these exact names. Right at the start of a chat they can still be connecting: if one answers that there is no such \
-tool, it's not missing, call it again in your next step." > "$S/system.md"
+tool, it's not missing, call it again in your next step." \
+"Jarvis manager tools are on the MCP server named \"jarvis\" (jarvis_status, jarvis_mission_get/set/update/clear, jarvis_team_register/list/remove, jarvis_task_start/list/read/reply/stop/close, jarvis_report). When the user asks to delegate/coordinate/monitor work across agents or keep a mission moving, use them automatically." > "$S/system.md"
   fi
   local cfg v2=0
   oc2 && v2=1
@@ -1098,8 +1108,10 @@ tool, it's not missing, call it again in your next step." > "$S/system.md"
     # lite: only the phone tools. Not those OpenCode has itself, nor those of MCP servers in the OpenCode config of
     # the user (one there for reverse engineering came to ~245k tokens, five times the window of a small model: #67).
     # The last matching entry wins, so "*" goes first. (OpenCode keeps its skill tool whatever this says.)
-    + (if $lite == "1" or $dev == "rule" then {tools:({"*":false, "phone_*":true}
-        + (if $att == "0" or $dev == "rule" then {} else {read:true} end))} else {} end)') # (attachments are opened with read; a rule's run reads no files)
+    + (if $dev == "rule" then {tools:({"*":false, "phone_*":true})}
+       elif $lite == "1" then {tools:({"*":false, "phone_*":true, "jarvis_*":true}
+        + (if $att == "0" then {} else {read:true} end))}
+       else {} end)') # (attachments are opened with read; a rule's run reads no files)
   # a service saved in BestBuddy: a provider of its own, pointed at the relay (OpenAI-style when it has that address)
   if [ -n "$SVC" ]; then
     cfg=$(jq -c --argjson c "$cfg" --arg url "$URL/llm/$SVC" --arg t "$TOKEN" --arg id "buddy-$SVC" '
@@ -1202,8 +1214,8 @@ run_agy() {
     [ -e "$f" ] && [ "${f##*/}" != mcp_config.json ] && ln -sfn "$f" "$h/.gemini/config/${f##*/}"
   done
   ( umask 077
-    jq -n --arg url "$URL/mcp?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
-      '{mcpServers:({phone:{url:$url, headers:{Authorization:$auth}, timeoutSeconds:600}}
+    jq -n --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
+      '{mcpServers:({phone:{url:$url, headers:{Authorization:$auth}, timeoutSeconds:600}, jarvis:{url:$jurl, headers:{Authorization:$auth}, timeoutSeconds:600}}
         + ($x | map({key:.name, value:{url:($base + .name), headers:{Authorization:$auth}, timeoutSeconds:600}}) | from_entries))}' \
       > "$h/.gemini/config/mcp_config.json" )
   # the phone's tools as the server lists them (a newer BestBuddy may have more); the known list if that fails
@@ -1420,17 +1432,18 @@ run_gemini() {
   ex=$GEMINI_TOOLS_NORMAL
   [ "$DEV" = rule ] && ex=$GEMINI_TOOLS_RULE
   ( umask 077
-    jq -n --arg url "$URL/mcp?chat=$SID" --arg auth "Bearer $TOKEN" --argjson ex "$ex" \
+    jq -n --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg auth "Bearer $TOKEN" --argjson ex "$ex" \
       --argjson base "$(jq -c '.' "$g/settings.json" 2>/dev/null || echo '{}')" '
       (if ($base | type) == "object" then $base else {} end) as $b
       | $b * {security:{auth:{selectedType:"oauth-personal"}},
-              mcpServers:{phone:{httpUrl:$url, headers:{Authorization:$auth}, timeout:600000, trust:true}},
-              mcp:{allowed:["phone"]},
+              mcpServers:{phone:{httpUrl:$url, headers:{Authorization:$auth}, timeout:600000, trust:true},
+                          jarvis:{httpUrl:$jurl, headers:{Authorization:$auth}, timeout:600000, trust:true}},
+              mcp:{allowed:["phone","jarvis"]},
               tools:{exclude:((($b.tools.exclude // []) + $ex) | unique)}}' > "$h/.gemini/settings.json"
     { printf '%s\n\n' "$SYSTEM"
       printf '%s' 'In this app the phone tools are on the MCP server named "phone": mcp_phone_read_screen, mcp_phone_tap, mcp_phone_long_press, mcp_phone_type_text, mcp_phone_scroll, mcp_phone_swipe, mcp_phone_press, mcp_phone_open_app, mcp_phone_list_apps, mcp_phone_open_url, mcp_phone_screenshot, mcp_phone_wait, mcp_phone_confirm, mcp_phone_ask, mcp_phone_notify, mcp_phone_reply_notification, mcp_phone_schedule_message, mcp_phone_list_scheduled, mcp_phone_cancel_scheduled, mcp_phone_update_buddy, mcp_phone_install_apk and mcp_phone_wait_for_install'
       [ "$BROWSER" = 1 ] && printf '%s' ', and for the background browser mcp_phone_browser_open, mcp_phone_browser_read, mcp_phone_browser_click, mcp_phone_browser_type, mcp_phone_browser_scroll, mcp_phone_browser_screenshot, mcp_phone_browser_back and mcp_phone_browser_tabs'
-      printf '%s' '. Always call them by these exact names; they are available in every message of this chat.'
+      printf '%s' '. Always call them by these exact names; they are available in every message of this chat. Jarvis manager tools are on the MCP server named "jarvis" (jarvis_*): use them automatically when the user asks to delegate/coordinate/monitor work across agents or keep a mission moving.'
       [ "$DEV" = 1 ] || printf '%s' ' Shell commands and file edits are not available in this chat; do not try them.'
       printf '\n'
     } > "$h/.gemini/GEMINI.md"
@@ -1569,6 +1582,8 @@ run_grok() {
         !skip && !/^disabled_mcp_servers/' "$g/config.toml" 2>/dev/null
       printf '\n[mcp_servers.phone]\nurl = "%s"\ntool_timeout_sec = 600\n\n[mcp_servers.phone.headers]\nAuthorization = "Bearer %s"\n' \
         "$URL/mcp?chat=$SID" "$TOKEN"
+      printf '\n[mcp_servers.jarvis]\nurl = "%s"\ntool_timeout_sec = 600\n\n[mcp_servers.jarvis.headers]\nAuthorization = "Bearer %s"\n' \
+        "$URL/jarvis?chat=$SID" "$TOKEN"
       for n in $(jq -r '.[].name' <<<"$EXTRA"); do
         printf '\n[mcp_servers.%s]\nurl = "%s"\ntool_timeout_sec = 600\n\n[mcp_servers.%s.headers]\nAuthorization = "Bearer %s"\n' \
           "$n" "$URL/mcpx/$n" "$n" "$TOKEN"
@@ -1678,12 +1693,12 @@ run_copilot() {
   local c=$S/copilot n f sys=$SYSTEM
   mkdir -p "$c/instructions/.github/instructions" "$c/read"
   ( umask 077
-    jq -n --arg url "$URL/mcp?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
-      '{mcpServers:({phone:{type:"http", url:$url, headers:{Authorization:$auth}, tools:["*"], timeout:600000}}
+    jq -n --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg base "$URL/mcpx/" --arg auth "Bearer $TOKEN" --argjson x "$EXTRA" \
+      '{mcpServers:({phone:{type:"http", url:$url, headers:{Authorization:$auth}, tools:["*"], timeout:600000}, jarvis:{type:"http", url:$jurl, headers:{Authorization:$auth}, tools:["*"], timeout:600000}}
         + ($x | map({key:.name, value:{type:"http", url:($base + .name), headers:{Authorization:$auth}, tools:["*"],
             timeout:600000}}) | from_entries))}' > "$c/mcp.json" )
   # (--prompt=: a message that starts with "-" would be read as an option)
-  local args=("--prompt=$MSG" --output-format json --additional-mcp-config "@$c/mcp.json" --allow-tool phone
+  local args=("--prompt=$MSG" --output-format json --additional-mcp-config "@$c/mcp.json" --allow-tool phone --allow-tool jarvis
     --no-ask-user --no-auto-update)
   for n in $(jq -r '.[].name' <<<"$EXTRA"); do args+=(--allow-tool "$n"); done
   case "$DEV" in
@@ -1692,7 +1707,7 @@ run_copilot() {
     *) # a file is only read inside the folders it is given: the attachments, and a copy of BestBuddy's guide, whose
        # path the instructions name instead (the rest of ~/.buddy has other chats' files)
        cp -f "$D/GUIDE.md" "$c/read/GUIDE.md" 2>/dev/null && sys=${sys//$D\/GUIDE.md/$c/read/GUIDE.md}
-       args+=(--available-tools phone $(jq -r '.[].name' <<<"$EXTRA") view web_fetch skill task read_agent list_agents
+       args+=(--available-tools phone jarvis $(jq -r '.[].name' <<<"$EXTRA") view web_fetch skill task read_agent list_agents
          write_agent --allow-all-urls
          --add-dir "$c/read" --disallow-temp-dir --disable-builtin-mcps)
        [ -d "$S/files" ] && args+=(--add-dir "$S/files") ;;
@@ -1836,12 +1851,12 @@ run_pi() {
       jq -n --argjson own "$own" '$own + {httpIdleTimeoutMs: 900000}' > "$h/settings.json"
     fi
   fi
-  jq -n --arg url "$URL/mcp?chat=$SID" --arg base "$URL/mcpx/" --argjson x "$EXTRA" \
-    '{autoEnableCodemode:false, mcpServers:({phone:{url:$url, headers:{Authorization:"Bearer ${BUDDY_TOKEN}"}, timeout:600,
-        exposure:"direct"}}
+  jq -n --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg base "$URL/mcpx/" --argjson x "$EXTRA" \
+    '{autoEnableCodemode:false, mcpServers:({phone:{url:$url, headers:{Authorization:"Bearer ${BUDDY_TOKEN}"}, timeout:600, exposure:"direct"}, jarvis:{url:$jurl, headers:{Authorization:"Bearer ${BUDDY_TOKEN}"}, timeout:600, exposure:"direct"}}
       + ($x | map({key:.name, value:{url:($base + .name), headers:{Authorization:"Bearer ${BUDDY_TOKEN}"}, timeout:600,
         exposure:"direct"}}) | from_entries))}' > "$h/mcp.json"
   printf '%s\n' "$SYSTEM" > "$S/pi-system.md"
+  printf '\nJarvis manager tools are on the MCP server named "jarvis" (jarvis_*). Use them automatically when the user asks to delegate/coordinate/monitor work across agents or keep a mission moving.\n' >> "$S/pi-system.md"
   [ "$DEV" = 1 ] || printf '\nShell commands are not available in this chat; don'"'"'t try them.\n' >> "$S/pi-system.md"
   # its session is named by BestBuddy: the same name opens it again, or starts it when it's gone
   [ -s "$S/pi-session" ] || printf 'buddy-%s-%s' "$SID" "$(date +%s)" > "$S/pi-session"
@@ -1953,6 +1968,8 @@ run_vibe() {
         !skip' "$g/config.toml" 2>/dev/null
       printf '\n[[mcp_servers]]\nname = "phone"\ntransport = "streamable-http"\nurl = "%s"\ntool_timeout_sec = 600\n' "$URL/mcp?chat=$SID"
       printf '\n[mcp_servers.auth]\ntype = "static"\napi_key_env = "BUDDY_TOKEN"\n'
+      printf '\n[[mcp_servers]]\nname = "jarvis"\ntransport = "streamable-http"\nurl = "%s"\ntool_timeout_sec = 600\n' "$URL/jarvis?chat=$SID"
+      printf '\n[mcp_servers.auth]\ntype = "static"\napi_key_env = "BUDDY_TOKEN"\n'
       for n in $(jq -r '.[].name' <<<"$EXTRA"); do
         printf '\n[[mcp_servers]]\nname = "%s"\ntransport = "streamable-http"\nurl = "%s"\ntool_timeout_sec = 600\n' "$n" "$URL/mcpx/$n"
         printf '\n[mcp_servers.auth]\ntype = "static"\napi_key_env = "BUDDY_TOKEN"\n'
@@ -1961,12 +1978,11 @@ run_vibe() {
   local args=(--output streaming --prompt-file "$S/vibe-prompt.md")
   case "$DEV" in
     1) args+=(--auto-approve --trust) ;;
-    *) args+=(--enabled-tools "phone_*")
+    rule) args+=(--enabled-tools "phone_*" --auto-approve) ;;
+    *) args+=(--enabled-tools "phone_*" --enabled-tools "jarvis_*")
        for n in $(jq -r '.[].name' <<<"$EXTRA"); do args+=(--enabled-tools "${n}_*"); done
-       if [ "$DEV" != rule ]; then
-         args+=(--enabled-tools "connector_web_search*")
-         [ -d "$S/files" ] && args+=(--enabled-tools read_file)
-       fi
+       args+=(--enabled-tools "connector_web_search*")
+       [ -d "$S/files" ] && args+=(--enabled-tools read_file)
        args+=(--auto-approve) ;;
   esac
   if [ -s "$S/vibe-session" ]; then
@@ -2062,9 +2078,9 @@ run_muse() {
   own=$(jq -c 'select(type == "object")' "$g/muse/settings.json" 2>/dev/null)
   [ -n "$own" ] || own='{}'
   ( umask 077
-    jq -n --argjson own "$own" --arg url "$URL/mcp?chat=$SID" --arg base "$URL/mcpx/" --argjson x "$EXTRA" '
+    jq -n --argjson own "$own" --arg url "$URL/mcp?chat=$SID" --arg jurl "$URL/jarvis?chat=$SID" --arg base "$URL/mcpx/" --argjson x "$EXTRA" '
       {type:"streamable-http", headers:{Authorization:"Bearer ${BUDDY_TOKEN}"}, tool_timeout_sec:600, required:true} as $s
-      | $own + {schema_version:1, mcpServers:({phone:($s + {url:$url})}
+      | $own + {schema_version:1, mcpServers:({phone:($s + {url:$url}), jarvis:($s + {url:$jurl})}
           + ($x | map({key:.name, value:($s + {url:($base + .name)})}) | from_entries))}' > "$h/muse/settings.json" )
   local args=(exec --json --prompt-file "$S/muse-prompt.md" --trust-workspace --approval-mode never
     --disable-request-user-input)

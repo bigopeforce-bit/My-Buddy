@@ -118,6 +118,7 @@ public class BestBuddyService extends AccessibilityService implements McpServer.
         control = new ControlIndicator(this);
         ChatHub.get(this).addListener(workNotice);
         workNotice.update(); // (clears one left by a process that was killed mid-run)
+        JarvisTasks.resumeWatching(this, ChatHub.get(this));
         bubble.show();
         McpServer.load(this); // the tokens of runs that outlived an earlier process of BestBuddy's
         server = new McpServer(Prefs.token(this), this);

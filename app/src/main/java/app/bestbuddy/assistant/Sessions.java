@@ -193,6 +193,9 @@ final class Sessions {
         volatile Team.Draft teamDraft;
         /** A team's member's chat: the member's id in its parent's team; "" for every other chat. */
         String member = "";
+
+        /** Jarvis manager chat: receives mission/team/task context and <jarvis_events>. */
+        boolean jarvis;
         /** In a team chat: how many of its messages the leader has had word of (see Team.digest). */
         int teamAt;
         /** How many messages the user has sent in this chat, ever (a helper's turn: see Helpers). */
@@ -313,7 +316,8 @@ final class Sessions {
         }
 
         String label() {
-            return title.isEmpty() ? BestBuddyApp.str(R.string.session_new_chat, brainName()) : title;
+            String base = title.isEmpty() ? BestBuddyApp.str(R.string.session_new_chat, brainName()) : title;
+            return jarvis ? ("Jarvis · " + base) : base;
         }
     }
 
@@ -592,7 +596,7 @@ final class Sessions {
                 .put("effort", s.effort).put("actual_model", s.actualModel).put("ctx_used", s.ctxUsed).put("ctx_window", s.ctxWindow)
                 .put("interrupted", s.interrupted).put("handoff_pending", s.handoffPending).put("incognito", s.incognito).put("dev", s.dev).put("awake", s.awake).put("keep_files", s.keepFiles).put("folder", s.folder).put("own_folder", s.ownFolder).put("wants_own", s.wantsOwn).put("made_folder", s.madeFolder).put("edit_copy", s.editCopy).put("background", s.background).put("auto_approve", s.autoApprove).put("plan_used", s.planUsed).put("approvals", s.approvals).put("shell_ask", s.shellAsk).put("handover", s.handover == null ? "" : s.handover).put("reseed", s.reseed)
                 .put("handover_model", s.handoverModel).put("handover_effort", s.handoverEffort)
-                .put("pinned", s.pinned).put("archived", s.archived).put("updated", s.updated).put("cut", s.cut).put("parent", s.parent).put("slot", s.slot).put("works", s.works).put("round", s.round).put("turn", s.turn).put("member", s.member).put("team_at", s.teamAt).put("said", s.said).put("briefed", s.briefed).put("messages", msgs);
+                .put("pinned", s.pinned).put("archived", s.archived).put("updated", s.updated).put("cut", s.cut).put("parent", s.parent).put("slot", s.slot).put("works", s.works).put("round", s.round).put("turn", s.turn).put("member", s.member).put("jarvis", s.jarvis).put("team_at", s.teamAt).put("said", s.said).put("briefed", s.briefed).put("messages", msgs);
         if (s.team != null) o.put("team", s.team.json());
         if (s.lastTeam != null) o.put("last_team", s.lastTeam.json());
         synchronized (s.apps) {
@@ -677,6 +681,7 @@ final class Sessions {
         s.round = o.optInt("round");
         s.turn = o.optInt("turn");
         s.member = o.optString("member");
+        s.jarvis = o.optBoolean("jarvis");
         s.teamAt = o.optInt("team_at");
         s.said = o.optInt("said");
         s.briefed = o.optInt("briefed");

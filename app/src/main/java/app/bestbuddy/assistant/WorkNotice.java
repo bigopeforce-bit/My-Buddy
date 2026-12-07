@@ -101,6 +101,24 @@ final class WorkNotice implements ChatHub.Listener {
         }
     }
 
+    /** A one-off Jarvis notice (not the ongoing work indicator). */
+    static void showJarvis(android.content.Context c, String title, String text) {
+        ControlIndicator.channel(c);
+        NotificationManager nm = c.getSystemService(NotificationManager.class);
+        PendingIntent open = PendingIntent.getActivity(c, 12,
+                new Intent(c, ChatActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP),
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        Notification n = new Notification.Builder(c, ControlIndicator.CHANNEL)
+                .setSmallIcon(R.drawable.ic_launcher_monochrome)
+                .setContentTitle(title == null ? "Jarvis" : title)
+                .setContentText(text == null ? "" : text)
+                .setStyle(new Notification.BigTextStyle().bigText(text == null ? "" : text))
+                .setAutoCancel(true)
+                .setContentIntent(open)
+                .build();
+        try { nm.notify(12, n); } catch (SecurityException ignored) {}
+    }
+
     /** The service is going: nothing of it stays in the shade. */
     void remove() {
         gone = true;

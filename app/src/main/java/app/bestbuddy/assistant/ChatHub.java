@@ -104,6 +104,7 @@ final class ChatHub {
         // now (their reports went back long ago; BestBuddy starts with none running)
         main.post(() -> {
             for (Sessions.Session s : new ArrayList<>(sessions.all)) if (!s.parent.isEmpty() && s.member.isEmpty()) delete(s);
+            JarvisTasks.resumeWatching(app, ChatHub.this);
         });
     }
 
@@ -298,6 +299,9 @@ final class ChatHub {
      * remove them later.
      */
     void delete(Sessions.Session s, boolean withFolder, boolean forget) {
+        if (s != null && s.jarvis) {
+            try { JarvisManagers.remove(app, s.id); } catch (Exception ignored) {}
+        }
         final boolean forgetAll = forget || s.incognito;
         final java.io.File own = ownFolderOf(s);
         final boolean all = withFolder || s.incognito;
@@ -782,6 +786,19 @@ final class ChatHub {
             forAgent = Team.brief(team, ses) + Team.digest(ses, heardNow)
                     + (sendingAlso == null ? "" : "[This message also went to " + sendingAlso + " directly: what they "
                     + "answer shows in the chat, so don't pass it on to them.]\n\n") + forAgent;
+        }
+        // Jarvis manager chat: keep mission/team/task state in context (parity with Jarvis command center)
+        if (!rule && ses.parent.isEmpty() && ses.jarvis) {
+            if (!JarvisManagers.isTextManager(app, ses.id)) {
+                JarvisManagers.registerTextChat(app, ses.id, ses.backend, false);
+            }
+            JarvisManagers.markSent(app, ses.id);
+            String jarvisBrief = JarvisManagers.brief(app, ses.id);
+            forAgent = "<jarvis_manager id=\"" + ses.id + "\">\n"
+                    + "You are this chat's Jarvis manager. Use jarvis_* MCP tools for mission/team/task control. "
+                    + "When you delegate work, start tasks and then END YOUR TURN; task results arrive as <jarvis_events> messages. "
+                    + "Never poll/wait loops. Pass manager_id/caller=\"" + ses.id + "\" on Jarvis MCP calls.\n"
+                    + jarvisBrief + "\n</jarvis_manager>\n\n" + forAgent;
         }
         // a new chat gets a folder of its own with its first message, named after it: until now every chat without a
         // project worked in the one shared workspace, where one chat's files got in another's way

@@ -2226,6 +2226,35 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
             });
             c.addView(tr, full());
         }
+        if (ses.parent.isEmpty()) { // Jarvis manager mode for this chat (mission/team/task control plane)
+            LinearLayout jm = switchRow(this, "Jarvis manager", ses.jarvis
+                    ? "This chat receives Jarvis mission/task events and manager context."
+                    : "Turn this chat into a Jarvis manager (mission/team/task control).", ses.jarvis, on -> {
+                if (on == ses.jarvis) return;
+                ses.jarvis = on;
+                hub.sessions.save(ses);
+                if (on) {
+                    JarvisManagers.registerTextChat(ChatActivity.this, ses.id, ses.backend, false);
+                    hub.addNote(ses, "Jarvis manager mode is on for this chat. Use jarvis_* tools to set a mission, register teams, and delegate tasks.");
+                } else {
+                    JarvisManagers.remove(ChatActivity.this, ses.id);
+                    hub.addNote(ses, "Jarvis manager mode is off for this chat.");
+                }
+                hub.changed();
+            });
+            jm.setPaddingRelative(dp(this, 4), dp(this, 12), dp(this, 4), dp(this, 12));
+            c.addView(jm, full());
+            if (ses.jarvis) {
+                LinearLayout js = row(this);
+                js.setGravity(Gravity.CENTER_VERTICAL);
+                js.setPaddingRelative(dp(this, 4), dp(this, 10), dp(this, 4), dp(this, 10));
+                js.setBackgroundResource(ripple(this, false));
+                js.addView(text(this, "Jarvis status", 15, TEXT), weight1());
+                js.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
+                js.setOnClickListener(v -> { if (sheet[0] != null) sheet[0].dismiss(); jarvisSheet(); });
+                c.addView(js, full());
+            }
+        }
         if (ses.parent.isEmpty()) { // a team: this chat's agent leads other agents (see Team); turning it on asks how
             final Team team = ses.team;
             String about = team == null ? getString(R.string.chat_team_info) : getString(Team.structureName(team.structure)) + " · "
@@ -2554,6 +2583,52 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
      * if the user typed it (at first the chat's first message), and whether to wake the phone for it. Nothing changes
      * until Save.
      */
+    private void jarvisSheet() {
+        LinearLayout c = protect(column(this));
+        c.addView(title(this, "Jarvis manager", 18));
+        TextView body = text(this, JarvisManagers.brief(this, ses.id), 13, TEXT);
+        body.setTypeface(Typeface.MONOSPACE);
+        body.setTextIsSelectable(true);
+        body.setPaddingRelative(0, dp(this, 8), 0, dp(this, 8));
+        c.addView(body);
+        LinearLayout actions = row(this);
+        actions.setGravity(Gravity.END);
+        TextView refresh = pill(this, "Refresh", CARD, TEXT);
+        refresh.setOnClickListener(v -> body.setText(JarvisManagers.brief(ChatActivity.this, ses.id)));
+        actions.addView(refresh);
+        TextView clear = pill(this, "Clear mission", CARD, TEXT);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMarginStart(dp(this, 8));
+        clear.setLayoutParams(lp);
+        clear.setOnClickListener(v -> { JarvisManagers.clearMission(ChatActivity.this, ses.id); body.setText(JarvisManagers.brief(ChatActivity.this, ses.id)); });
+        actions.addView(clear);
+        c.addView(actions, full());
+        java.util.List<JarvisTasks.Task> tasks = JarvisTasks.ownedBy(this, ses.id);
+        TextView tl = sectionLabel(this, "Tasks");
+        tl.setPaddingRelative(0, dp(this, 10), 0, dp(this, 6));
+        c.addView(tl);
+        if (tasks.isEmpty()) {
+            c.addView(text(this, "No tasks.", 13, MUTED));
+        } else {
+            for (final JarvisTasks.Task t : tasks) {
+                LinearLayout r = row(this);
+                r.setGravity(Gravity.CENTER_VERTICAL);
+                r.setPaddingRelative(dp(this, 4), dp(this, 8), dp(this, 4), dp(this, 8));
+                r.setBackgroundResource(ripple(this, false));
+                LinearLayout tt = column(this);
+                tt.addView(title(this, t.title, 14));
+                String meta = t.state.label + " · " + t.agent + (t.team == null || t.team.isEmpty() ? "" : " · " + t.team);
+                if (t.note != null && !t.note.isEmpty()) meta += "\n" + t.note;
+                tt.addView(text(this, meta, 12, MUTED));
+                r.addView(tt, weight1());
+                r.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
+                r.setOnClickListener(v -> startActivity(new android.content.Intent(ChatActivity.this, ChatActivity.class).putExtra("id", t.id)));
+                c.addView(r, full());
+            }
+        }
+        sheet(this, c);
+    }
+
     private void scheduleSheet() {
         final Schedules.Plan p = ses.schedule != null ? ses.schedule.copy() : new Schedules.Plan();
         if (ses.schedule == null) p.text = Schedules.firstMessage(ses);

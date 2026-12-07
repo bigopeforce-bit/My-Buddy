@@ -328,16 +328,17 @@ final class McpServer {
             }
             if (remote) { // from another device: the phone tools, for a computer the user paired, and nothing else
                 String a = headers.get("authorization");
-                Tailnet.Device dev = "/mcp".equals(path) && a != null && a.startsWith("Bearer ")
+                Tailnet.Device dev = ("/mcp".equals(path) || "/jarvis".equals(path)) && a != null && a.startsWith("Bearer ")
                         ? Tailnet.device(BestBuddyApp.context(), a.substring(7)) : null;
                 if (dev == null) {
-                    send(out, !"/mcp".equals(path) ? 404 : 401, "application/json", "{\"error\":\"unauthorized\"}");
+                    send(out, (!"/mcp".equals(path) && !"/jarvis".equals(path)) ? 404 : 401, "application/json", "{\"error\":\"unauthorized\"}");
                     return;
                 }
                 known(s);
                 CALLER_CHAT.set(null);
                 CALLER_KEY.set(Background.OUTSIDE + "-" + dev.id); // each computer has a hidden screen of its own
                 CALLER_REMOTE.set(dev.name);
+                CALLER_MCP_SESSION.set(headers.get("mcp-session-id"));
                 byte[] body;
                 try {
                     body = readBody(in, headers, BODY);
@@ -346,7 +347,8 @@ final class McpServer {
                     return;
                 }
                 CALLER_GONE.set(() -> gone(s, in));
-                serveMcp(method, body, out, headers.get("accept"));
+                if ("/jarvis".equals(path)) serveJarvis(method, body, out, headers.get("accept"));
+                else serveMcp(method, body, out, headers.get("accept"));
                 return;
             }
             // the browser coming back from Sign in with OpenRouter: no token (it's the browser), so OpenRouterAuth takes
@@ -368,6 +370,7 @@ final class McpServer {
             CALLER_CHAT.set(chat);
             // the hidden screen a call works on: its chat's, or, for a session outside BestBuddy, the outside sessions'
             CALLER_KEY.set(chat != null ? chat : Background.OUTSIDE);
+            CALLER_MCP_SESSION.set(headers.get("mcp-session-id"));
             if (known) {
                 known(s);
             }
@@ -418,6 +421,8 @@ final class McpServer {
                 send(out, 204, null, null);
             } else if ("/mcp".equals(path)) {
                 serveMcp(method, body, out, headers.get("accept"));
+            } else if ("/jarvis".equals(path)) {
+                serveJarvis(method, body, out, headers.get("accept"));
             } else if (path.startsWith("/file/") && "GET".equals(method)) {
                 // an attachment, fetched by the helper before the agent runs
                 java.io.File f = handler.attachment(path.substring(6));
@@ -442,6 +447,7 @@ final class McpServer {
             CALLER_CHAT.remove();
             CALLER_KEY.remove();
             CALLER_REMOTE.remove();
+            CALLER_MCP_SESSION.remove();
             try {
                 s.close();
             } catch (IOException ignored) {
@@ -456,6 +462,8 @@ final class McpServer {
     static final ThreadLocal<String> CALLER_KEY = new ThreadLocal<>();
     /** The paired computer's name for a call over Tailscale (see Tailnet), else null. */
     static final ThreadLocal<String> CALLER_REMOTE = new ThreadLocal<>();
+    /** The MCP session id for this request's connection (agents keep one per chat process), or null. */
+    static final ThreadLocal<String> CALLER_MCP_SESSION = new ThreadLocal<>();
     /** True once the client of the current request (on this thread) has hung up, e.g. its tool call timed out. */
     static final ThreadLocal<java.util.function.BooleanSupplier> CALLER_GONE = new ThreadLocal<>();
 
@@ -513,6 +521,53 @@ final class McpServer {
                         result = new JSONObject()
                                 .put("content", new JSONArray().put(new JSONObject()
                                         .put("type", "text").put("text", Untrusted.defuse("Error: " + e.getMessage()))))
+                                .put("isError", true);
+                    }
+                    return res.put("result", result);
+                }
+                default:
+                    return res.put("error", new JSONObject().put("code", -32601).put("message", "Method not found: " + method));
+            }
+        } catch (Exception e) {
+            return res.put("error", new JSONObject().put("code", -32603).put("message", String.valueOf(e.getMessage())));
+        }
+    }
+
+    private JSONObject rpcJarvis(JSONObject req) throws JSONException {
+        if (!req.has("id")) return null;
+        Object id = req.get("id");
+        String method = req.optString("method");
+        JSONObject params = req.optJSONObject("params");
+        if (params == null) params = new JSONObject();
+
+        JSONObject res = new JSONObject().put("jsonrpc", "2.0").put("id", id);
+        try {
+            switch (method) {
+                case "initialize": {
+                    JSONObject result = new JSONObject()
+                            .put("protocolVersion", params.optString("protocolVersion", DEFAULT_PROTOCOL))
+                            .put("capabilities", new JSONObject().put("tools", new JSONObject()))
+                            .put("serverInfo", new JSONObject().put("name", "buddy-jarvis").put("version", BuildInfo.VERSION))
+                            .put("instructions", Jarvis.INSTRUCTIONS);
+                    return res.put("result", result);
+                }
+                case "ping":
+                    return res.put("result", new JSONObject());
+                case "tools/list":
+                    return res.put("result", new JSONObject().put("tools", Jarvis.tools()));
+                case "tools/call": {
+                    String name = params.optString("name");
+                    JSONObject args = params.optJSONObject("arguments");
+                    if (args == null) args = new JSONObject();
+                    String sid = CALLER_MCP_SESSION.get();
+                    if (sid != null && !sid.isEmpty()) args.put("_mcp_session", sid);
+                    JSONObject result;
+                    try {
+                        result = Jarvis.call(BestBuddyApp.context(), handler, name, args);
+                    } catch (Exception e) {
+                        result = new JSONObject()
+                                .put("content", new JSONArray().put(new JSONObject()
+                                        .put("type", "text").put("text", "Error: " + e.getMessage())))
                                 .put("isError", true);
                     }
                     return res.put("result", result);
@@ -684,6 +739,31 @@ final class McpServer {
             int r = in.read(buf, 0, (int) Math.min(buf.length, n));
             if (r == -1) throw new IOException("unexpected end of body");
             n -= r;
+        }
+    }
+
+    /** A Jarvis MCP request: same transport as /mcp, but exposes BestBuddy's Jarvis control tools. */
+    private void serveJarvis(String method, byte[] body, OutputStream out, String accept) throws Exception {
+        if ("POST".equals(method)) {
+            String text = new String(body, StandardCharsets.UTF_8).trim();
+            if (text.startsWith("[")) {
+                JSONArray batch = new JSONArray(text);
+                JSONArray replies = new JSONArray();
+                for (int i = 0; i < batch.length(); i++) {
+                    JSONObject r = rpcJarvis(batch.getJSONObject(i));
+                    if (r != null) replies.put(r);
+                }
+                if (replies.length() == 0) send(out, 202, null, null);
+                else send(out, 200, "application/json", replies.toString());
+            } else {
+                JSONObject r = rpcJarvis(new JSONObject(text));
+                if (r == null) send(out, 202, null, null);
+                else send(out, 200, "application/json", r.toString());
+            }
+        } else if ("DELETE".equals(method)) {
+            send(out, 200, null, null);
+        } else {
+            send(out, 405, null, null);
         }
     }
 
