@@ -302,7 +302,7 @@
     <string name="card_label_from">%1$s · VAN %2$s</string>
     <string name="outside_terminal">Terminal van deze telefoon</string>
     <string name="outside_computer">Een computer</string>
-    <string name="monitor_outside">Buiten Buddy</string>
+    <string name="monitor_outside">Buiten BestBuddy</string>
     <string name="monitor_outside_hidden">Op zijn eigen verborgen scherm · laatste stap %1$s</string>
     <string name="monitor_outside_screen">Op je scherm · laatste stap %1$s</string>
     <string name="monitor_outside_bring">Naar mijn scherm halen</string>
@@ -359,7 +359,7 @@
     <string name="chat_approvals_info">Hoe deze chat het je vraagt voordat de agent iets doet. Het blijft zo tot je het wijzigt; nieuwe chats beginnen op Vragen.</string>
     <string name="chat_approvals_ask">Vragen</string>
     <string name="chat_approvals_ask_info">Elke app volgt wat bij %1$s ervoor is ingesteld.</string>
-    <string name="chat_approvals_strict_info">Ook in apps die op %1$s staan, vraagt Buddy het voordat er iets wordt verzonden, gepost, gekocht of verwijderd.</string>
+    <string name="chat_approvals_strict_info">Ook in apps die op %1$s staan, vraagt BestBuddy het voordat er iets wordt verzonden, gepost, gekocht of verwijderd.</string>
     <string name="chat_approvals_apps_set">Waar de agent iets heeft gedaan, met de instelling van elke app bij %1$s. Een wijziging hier geldt in elke chat.</string>
     <string name="chat_approvals_routine">Routine toegestaan</string>
     <string name="chat_approvals_routine_info">Routinestappen gaan in elke app door zonder kaart: een bericht sturen, of een stap waarover de controleur zou vragen. Elke stap wordt in de chat genoteerd. Betalen, kopen, verwijderen, installeren, wachtwoorden en beveiligingsinstellingen vragen het je nog steeds, net als alles in bank- en betaalapps, Instellingen en appwinkels.</string>
@@ -505,7 +505,7 @@
     <string name="chat_edited">bewerkt</string>
     <string name="setup_voice_pause">Stoppen met luisteren na een pauze van</string>
     <string name="setup_voice_auto">Auto</string>
-    <string name="setup_voice_pause_info">Buddy stopt en verstuurt als de gehoorde woorden zo lang niet veranderd zijn, ook met muziek of verkeer in de buurt. Auto: de spraakengine beslist, en die wacht op stilte.</string>
+    <string name="setup_voice_pause_info">BestBuddy stopt en verstuurt als de gehoorde woorden zo lang niet veranderd zijn, ook met muziek of verkeer in de buurt. Auto: de spraakengine beslist, en die wacht op stilte.</string>
     <string name="setup_voice_max">Langste opname</string>
     <string name="setup_voice_no_limit">Geen limiet</string>
     <string name="chat_copy_whole_reply">Hele antwoord kopiëren</string>
@@ -521,14 +521,14 @@
     <string name="hub_continuing">Een eerdere sessie van %1$s wordt voortgezet. Als die nog open is in een terminal, sluit die daar dan eerst.</string>
     <string name="hub_still_working_attachments">Deze chat is nog bezig. Stuur bijlagen als hij klaar is.</string>
     <string name="hub_service_off">%1$s staat uit (Instellingen → Agents en modellen). Zet de dienst aan of kies een ander model voor deze chat.</string>
-    <string name="hub_accessibility_dead">De toegankelijkheidsservice van Buddy draait niet, hoewel hij aanstaat: Android heeft Buddy gestopt en de service niet opnieuw gestart, dus agents kunnen de telefoon niet bereiken. Zet Buddy uit en weer aan in Android-instellingen → Toegankelijkheid. Zodat het niet weer gebeurt: sta automatisch starten voor Buddy toe in de app-instellingen van de telefoon, als die dat heeft, en geef de microfoon „Tijdens gebruik van de app”, niet „Alleen deze keer”.</string>
-    <string name="hub_accessibility_off">De toegankelijkheidsservice van Buddy staat uit, dus agents kunnen de telefoon niet bereiken. Zet Buddy aan in Android-instellingen → Toegankelijkheid.</string>
-    <string name="voice_mic_while_using">Kies „Tijdens gebruik van de app”: bij „Alleen deze keer” stopt Android Buddy een minuut nadat je het verlaat, ook midden in een taak.</string>
+    <string name="hub_accessibility_dead">De toegankelijkheidsservice van BestBuddy draait niet, hoewel hij aanstaat: Android heeft BestBuddy gestopt en de service niet opnieuw gestart, dus agents kunnen de telefoon niet bereiken. Zet BestBuddy uit en weer aan in Android-instellingen → Toegankelijkheid. Zodat het niet weer gebeurt: sta automatisch starten voor BestBuddy toe in de app-instellingen van de telefoon, als die dat heeft, en geef de microfoon „Tijdens gebruik van de app”, niet „Alleen deze keer”.</string>
+    <string name="hub_accessibility_off">De toegankelijkheidsservice van BestBuddy staat uit, dus agents kunnen de telefoon niet bereiken. Zet BestBuddy aan in Android-instellingen → Toegankelijkheid.</string>
+    <string name="voice_mic_while_using">Kies „Tijdens gebruik van de app”: bij „Alleen deze keer” stopt Android BestBuddy een minuut nadat je het verlaat, ook midden in een taak.</string>
     <string name="hub_thinking">Denkt na…</string>
     <string name="hub_still_waiting">Wacht nog op antwoord van het model…</string>
     <string name="hub_still_reading_local">Nog aan het lezen… Een model op je eigen computer kan een paar minuten nodig hebben, vooral voor het eerste antwoord.</string>
     <string name="hub_no_answer">Het model heeft niet geantwoord. Misschien is het overbelast: probeer het opnieuw of kies bovenaan de chat een ander model.</string>
-    <string name="hub_helper_gone">Deze run is afgebroken: de helper die de agent in Buddy\'s Linux uitvoert, is gestopt. Stuur je bericht opnieuw.</string>
+    <string name="hub_helper_gone">Deze run is afgebroken: de helper die de agent in BestBuddy\'s Linux uitvoert, is gestopt. Stuur je bericht opnieuw.</string>
     <string name="hub_helper_killed">Android heeft de processen van de agent beëindigd. Sommige telefoons stoppen achtergrondprocessen van een app als het er veel zijn, bijvoorbeeld met meerdere sub-agents. Om ze te laten werken: Instellingen → Systeem → Ontwikkelaarsopties → Beperkingen voor onderliggende processen uitzetten.</string>
     <string name="hub_model_set">Model: %1$s</string>
     <string name="hub_effort_set">Inspanning: %1$s</string>
@@ -932,7 +932,7 @@
     <string name="setup_custom_colour">Eigen kleur</string>
     <string name="setup_mirror">Downloadserver</string>
     <string name="setup_mirror_default">Standaard</string>
-    <string name="setup_mirror_info">Waar Buddy\'s Linux, de pakketten en de agents die met npm worden geïnstalleerd (Codex, OpenCode) vandaan komen. Laat dit op Standaard, tenzij installaties bij jou mislukken of erg traag zijn. Met een andere server gebruikt Buddy\'s Linux ook de DNS-servers van je eigen netwerk.</string>
+    <string name="setup_mirror_info">Waar BestBuddy\'s Linux, de pakketten en de agents die met npm worden geïnstalleerd (Codex, OpenCode) vandaan komen. Laat dit op Standaard, tenzij installaties bij jou mislukken of erg traag zijn. Met een andere server gebruikt BestBuddy\'s Linux ook de DNS-servers van je eigen netwerk.</string>
     <string name="setup_mirror_default_sub">De eigen servers van Alpine en npm</string>
     <string name="setup_mirror_china">Chinees vasteland</string>
     <string name="setup_mirror_russia">Rusland</string>
@@ -976,14 +976,14 @@
     <string name="setup_tailnet_no_address">Tailscale is niet verbonden op deze telefoon, dus computers bereiken hem nu niet.</string>
     <string name="setup_tailnet_computer">Computer %1$d</string>
     <string name="setup_tailnet_pair_info">Voer dit op de computer, met Tailscale aan, uit in een terminal. Deze telefoon vraagt je dan om goedkeuring, en Claude Code op de computer krijgt de telefoontools met een eigen sleutel.</string>
-    <string name="tools_card_pair">De computer ‘%1$s’ (Tailscale %2$s) koppelen? Hij krijgt Buddy\'s telefoontools met een eigen sleutel, die je in Instellingen kunt verwijderen.</string>
+    <string name="tools_card_pair">De computer ‘%1$s’ (Tailscale %2$s) koppelen? Hij krijgt BestBuddy\'s telefoontools met een eigen sleutel, die je in Instellingen kunt verwijderen.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Spraak</string>
-    <string name="setup_assist">Als Buddy de assistent van je telefoon is</string>
-    <string name="setup_assist_info">Kies Buddy in Androids Instellingen → Apps → Standaard-apps → App voor digitale assistent. Lang op de aan/uit-knop drukken start dan Buddy: Spreken stuurt één verzoek, Live stem start een gesproken gesprek (Codex moet ingelogd zijn, anders is het Spreken).</string>
+    <string name="setup_assist">Als BestBuddy de assistent van je telefoon is</string>
+    <string name="setup_assist_info">Kies BestBuddy in Androids Instellingen → Apps → Standaard-apps → App voor digitale assistent. Lang op de aan/uit-knop drukken start dan BestBuddy: Spreken stuurt één verzoek, Live stem start een gesproken gesprek (Codex moet ingelogd zijn, anders is het Spreken).</string>
     <string name="setup_assist_unlocked">Alleen als de telefoon ontgrendeld is</string>
-    <string name="setup_assist_unlocked_info">De aan/uit-knop lang indrukken doet niets op het vergrendelscherm of in stand-by. De spraakknop van een Bluetooth-headset of -auto start Buddy nog steeds.</string>
+    <string name="setup_assist_unlocked_info">De aan/uit-knop lang indrukken doet niets op het vergrendelscherm of in stand-by. De spraakknop van een Bluetooth-headset of -auto start BestBuddy nog steeds.</string>
     <string name="setup_live_agent">Live stem gebruikt</string>
     <string name="setup_live_agent_default">Standaard</string>
     <string name="setup_live_agent_info">Live stem via de vastgehouden bubbel of de aan/uit-knop start een nieuwe chat met deze agent. Standaard is je standaardagent (nu %1$s).</string>
@@ -994,9 +994,9 @@
     <string name="setup_voice_input_claude">De dicteerfunctie van Claude Code via je Claude-abonnement: zeer nauwkeurig. Ondersteunt Engels, Frans, Duits, Spaans, Italiaans, Portugees, Nederlands, Turks, Russisch, Japans en meer, maar geen Arabisch: daarvoor gebruikt BestBuddy de spraakherkenning van de telefoon. De woorden verschijnen als je even pauzeert.</string>
     <string name="setup_voice_input_chatgpt">De stem van ChatGPT via Codex, met je ChatGPT-abonnement. Begrijpt elke taal, zelfs gemengd in één zin. Alleen je woorden worden gebruikt: de gesproken antwoorden van ChatGPT zijn gedempt en het kan niets uitvoeren.</string>
     <string name="setup_voice_input_phone">De spraakherkenning van je telefoon (op de meeste telefoons die van Google). Live tekst terwijl je praat; herkent welke van je talen je spreekt.</string>
-    <string name="setup_voice_input_parakeet">Het spraakmodel Parakeet van NVIDIA, op deze telefoon: gratis, en wat je zegt verlaat de telefoon nooit. Zeer nauwkeurig in het Engels en 24 andere Europese talen, en het herkent zelf welke taal je spreekt. Niet voor Arabisch, Turks of Japans: daarvoor gebruikt Buddy de spraakherkenning van de telefoon. De woorden verschijnen als je stopt met praten.</string>
+    <string name="setup_voice_input_parakeet">Het spraakmodel Parakeet van NVIDIA, op deze telefoon: gratis, en wat je zegt verlaat de telefoon nooit. Zeer nauwkeurig in het Engels en 24 andere Europese talen, en het herkent zelf welke taal je spreekt. Niet voor Arabisch, Turks of Japans: daarvoor gebruikt BestBuddy de spraakherkenning van de telefoon. De woorden verschijnen als je stopt met praten.</string>
     <string name="parakeet_low_memory">Deze telefoon heeft %1$s geheugen. Parakeet gebruikt daarvan ongeveer 1,2 GB zolang het geladen is: vanaf het openen van een chat of de bubbel tot 5 minuten na het laatste gebruik. Android kan het dus afsluiten.</string>
-    <string name="parakeet_source">Spraakmodel van NVIDIA (CC BY 4.0), van Hugging Face. Het draait met sherpa-onnx %1$s (Apache-2.0) en ONNX Runtime (MIT), uit de GitHub-release van sherpa-onnx. Buddy controleert elke download met zijn checksum.</string>
+    <string name="parakeet_source">Spraakmodel van NVIDIA (CC BY 4.0), van Hugging Face. Het draait met sherpa-onnx %1$s (Apache-2.0) en ONNX Runtime (MIT), uit de GitHub-release van sherpa-onnx. BestBuddy controleert elke download met zijn checksum.</string>
     <string name="setup_voice_output">Spraakuitvoer</string>
     <string name="setup_voice_output_chatgpt">Antwoorden worden voorgelezen met de natuurlijke stem van ChatGPT (je ChatGPT-abonnement, via Codex). Dit telt mee voor je ChatGPT-spraakgebruik; als die stem niet beschikbaar is, leest de stem van de telefoon voor.</string>
     <string name="setup_voice_output_phone">De tekst-naar-spraakstemmen van je telefoon, in de taal van het antwoord.</string>
@@ -1058,8 +1058,8 @@
     <!-- Settings screen: Experience. -->
     <string name="setup_chat_bubble">Chatbubbel</string>
     <string name="setup_chat_bubble_info">Zweeft boven andere apps. Sleep hem naar het ✕ om hem te verbergen; goedkeuringskaarten verschijnen nog steeds als een agent je akkoord nodig heeft.</string>
-    <string name="setup_bubble_hide_in_app">Verbergen terwijl Buddy open is</string>
-    <string name="setup_bubble_hide_in_app_info">Geen bubbel boven Buddy\'s eigen schermen. Voor een goedkeuringskaart of een vraag verschijnt hij daar toch, en hij is terug zodra je Buddy verlaat.</string>
+    <string name="setup_bubble_hide_in_app">Verbergen terwijl BestBuddy open is</string>
+    <string name="setup_bubble_hide_in_app_info">Geen bubbel boven BestBuddy\'s eigen schermen. Voor een goedkeuringskaart of een vraag verschijnt hij daar toch, en hij is terug zodra je BestBuddy verlaat.</string>
     <string name="setup_tap_action">Tikken op de bubbel</string>
     <string name="setup_tap_panel">Chatpaneel</string>
     <string name="setup_tap_talk">Spreken</string>
@@ -1108,7 +1108,7 @@
     <!-- Errors while installing BestBuddy's built-in Linux (Alpine). Shown after "Install failed:". -->
     <string name="linux_download_corrupt">Alpine-download is beschadigd (sha256 %1$s)</string>
     <string name="linux_move_failed">Kan Alpine niet op zijn plaats zetten</string>
-    <string name="linux_install_busy">In Buddy\'s Linux loopt nog een andere installatie (bijvoorbeeld Chromium voor de achtergrondbrowser, of de tools van een agent). Probeer het opnieuw als die klaar is.</string>
+    <string name="linux_install_busy">In BestBuddy\'s Linux loopt nog een andere installatie (bijvoorbeeld Chromium voor de achtergrondbrowser, of de tools van een agent). Probeer het opnieuw als die klaar is.</string>
     <string name="linux_download_failed_http">Downloaden mislukt: HTTP %1$d</string>
     <string name="linux_unsafe_path">Onveilig pad in archief: %1$s</string>
     <string name="linux_symlink_failed">symlink %1$s: %2$s</string>
@@ -1516,34 +1516,34 @@
     <string name="background_title">Achtergrondmodus</string>
     <string name="background_row">Agents werken op een eigen scherm terwijl jij je telefoon gebruikt</string>
     <string name="background_intro">In de achtergrondmodus werkt een agent op een eigen scherm dat jij niet ziet. Jij houdt je scherm, je toetsenbord en je terugknop, en het werk gaat door terwijl de telefoon vergrendeld is.</string>
-    <string name="background_how">Android laat alleen Draadloze foutopsporing zo\'n scherm maken, dus Buddy koppelt er één keer mee, hier op deze telefoon. Geen computer nodig.</string>
-    <string name="background_step1">1. Tik op Instellen. Buddy opent Ontwikkelaarsopties en zoekt Draadloze foutopsporing voor je op.</string>
-    <string name="background_step2">2. Buddy zet Draadloze foutopsporing aan (wifi moet verbonden zijn) en opent “Apparaat koppelen met koppelingscode”.</string>
-    <string name="background_step3">3. Buddy leest de code, koppelt en brengt je hier terug. Stopt het ergens, doe die stap dan zelf en Buddy gaat verder.</string>
+    <string name="background_how">Android laat alleen Draadloze foutopsporing zo\'n scherm maken, dus BestBuddy koppelt er één keer mee, hier op deze telefoon. Geen computer nodig.</string>
+    <string name="background_step1">1. Tik op Instellen. BestBuddy opent Ontwikkelaarsopties en zoekt Draadloze foutopsporing voor je op.</string>
+    <string name="background_step2">2. BestBuddy zet Draadloze foutopsporing aan (wifi moet verbonden zijn) en opent “Apparaat koppelen met koppelingscode”.</string>
+    <string name="background_step3">3. BestBuddy leest de code, koppelt en brengt je hier terug. Stopt het ergens, doe die stap dan zelf en BestBuddy gaat verder.</string>
     <string name="background_setup">Instellen</string>
     <string name="background_open_options">Ontwikkelaarsopties openen</string>
-    <string name="background_installing">adb ophalen voor Buddy\'s Linux…</string>
+    <string name="background_installing">adb ophalen voor BestBuddy\'s Linux…</string>
     <string name="background_waiting">Wachten op “Apparaat koppelen met koppelingscode” in Draadloze foutopsporing…</string>
     <string name="background_pairing">Koppelen…</string>
     <string name="background_starting">Helper starten…</string>
-    <string name="background_using_screen">Buddy gebruikt even het scherm…</string>
+    <string name="background_using_screen">BestBuddy gebruikt even het scherm…</string>
     <string name="background_ready">Klaar</string>
     <string name="background_ready_info">Zet het per chat aan: Chatopties → Op de achtergrond werken.</string>
     <string name="background_paired">Gekoppeld</string>
-    <string name="background_asleep">De helper draait niet. Hij start bij de eerste achtergrondtaak, of nu. Tik na een herstart van de telefoon op Nu starten: Buddy zet daarvoor Draadloze foutopsporing aan (wifi moet verbonden zijn).</string>
+    <string name="background_asleep">De helper draait niet. Hij start bij de eerste achtergrondtaak, of nu. Tik na een herstart van de telefoon op Nu starten: BestBuddy zet daarvoor Draadloze foutopsporing aan (wifi moet verbonden zijn).</string>
     <string name="background_start_now">Nu starten</string>
     <string name="background_failed">Het is niet gelukt: %1$s</string>
-    <string name="background_needs_linux">De achtergrondmodus heeft Buddy\'s Linux nodig. Installeer eerst een agent.</string>
+    <string name="background_needs_linux">De achtergrondmodus heeft BestBuddy\'s Linux nodig. Installeer eerst een agent.</string>
     <string name="background_needs_dev">Zet eerst Ontwikkelaarsopties aan: Instellingen → Over de telefoon → tik 7 keer op Buildnummer.</string>
-    <string name="background_needs_service">Zet eerst de toegankelijkheidsservice van Buddy aan.</string>
-    <string name="background_no_dialog">Buddy zag het koppelvenster niet op tijd. Probeer het opnieuw.</string>
+    <string name="background_needs_service">Zet eerst de toegankelijkheidsservice van BestBuddy aan.</string>
+    <string name="background_no_dialog">BestBuddy zag het koppelvenster niet op tijd. Probeer het opnieuw.</string>
     <string name="background_remove">Verwijderen</string>
-    <string name="background_remove_text">Buddy vergeet de koppeling en stopt de helper. Chats werken weer op het echte scherm.</string>
+    <string name="background_remove_text">BestBuddy vergeet de koppeling en stopt de helper. Chats werken weer op het echte scherm.</string>
     <string name="background_default">Nieuwe chats werken op de achtergrond</string>
     <string name="background_default_info">Elke chat heeft nog steeds een eigen schakelaar in Chatopties.</string>
     <string name="background_restart">Opnieuw starten na een herstart</string>
-    <string name="background_restart_info">Na een herstart van de telefoon zet Buddy zelf Draadloze foutopsporing aan en start de helper, zodra de telefoon ontgrendeld is. Daarvoor is na de herstart wifi nodig, op een netwerk waar Draadloze foutopsporing altijd is toegestaan. Is het niet gelukt, tik dan op Nu starten.</string>
-    <string name="background_restart_cant">Deze telefoon laat Buddy Draadloze foutopsporing niet zelf aanzetten, dus dit kan hier niet werken: tik na een herstart op Nu starten.</string>
+    <string name="background_restart_info">Na een herstart van de telefoon zet BestBuddy zelf Draadloze foutopsporing aan en start de helper, zodra de telefoon ontgrendeld is. Daarvoor is na de herstart wifi nodig, op een netwerk waar Draadloze foutopsporing altijd is toegestaan. Is het niet gelukt, tik dan op Nu starten.</string>
+    <string name="background_restart_cant">Deze telefoon laat BestBuddy Draadloze foutopsporing niet zelf aanzetten, dus dit kan hier niet werken: tik na een herstart op Nu starten.</string>
     <string name="chat_bg_connected">Verbonden</string>
     <string name="chat_bg_disconnected">Niet verbonden</string>
     <string name="chat_bg_not_set_up">Niet ingesteld</string>
@@ -1561,20 +1561,20 @@
     <string name="helper_stopped">Gestopt</string>
     <string name="helper_of">Subagent van “%1$s”</string>
     <string name="helper_this_chat">Deze chat</string>
-    <string name="background_security">Met Draadloze foutopsporing kunnen gekoppelde apparaten deze telefoon bedienen. Buddy koppelt alleen zichzelf, op deze telefoon, en de helper luistert alleen hier.</string>
+    <string name="background_security">Met Draadloze foutopsporing kunnen gekoppelde apparaten deze telefoon bedienen. BestBuddy koppelt alleen zichzelf, op deze telefoon, en de helper luistert alleen hier.</string>
     <string name="background_brought">Naar je scherm verplaatst: deze stap heeft jou nodig. De achtergrondmodus staat nu uit voor deze chat.</string>
     <string name="chat_background">Op de achtergrond werken</string>
     <string name="chat_background_info">De agent gebruikt een eigen scherm en jij blijft je telefoon gebruiken. Een stap waarvoor jij nodig bent, zoals inloggen, komt op jouw scherm.</string>
     <string name="background_preview">Achtergrondscherm</string>
     <string name="background_show">Op mijn scherm tonen</string>
-    <string name="background_usb_note">Buddy zet ook USB-foutopsporing aan. Daarmee blijft de helper draaien als de wifi wegvalt en Android Draadloze foutopsporing uitzet. Laat het aanstaan.</string>
+    <string name="background_usb_note">BestBuddy zet ook USB-foutopsporing aan. Daarmee blijft de helper draaien als de wifi wegvalt en Android Draadloze foutopsporing uitzet. Laat het aanstaan.</string>
     <string name="background_shell">Telefoonopdrachten</string>
     <string name="background_shell_switch">Agents mogen opdrachten op de telefoon uitvoeren</string>
     <string name="background_shell_info">In chats met Linux-tools kan de agent opdrachten op de telefoon zelf uitvoeren, zoals “adb shell” dat doet: apps installeren en starten, instellingen wijzigen, logs en bestanden lezen. Een bericht of webpagina die hij leest, kan proberen hem te misleiden zodat hij er een uitvoert.</string>
     <string name="background_shell_ask">Vragen voor elke opdracht</string>
     <string name="background_shell_ask_info">Een goedkeuringskaart toont eerst de opdracht. Zonder staat er niets tussen een misleide agent en je telefoon: een opdracht kan zelfs op een goedkeuringskaart tikken.</string>
     <string name="background_install">Apps installeren zonder het dialoogvenster van Android</string>
-    <string name="background_install_info">Een app uit Buddy\'s Linux wordt door de helper geïnstalleerd zodra je ja zegt op Buddy\'s eigen kaart. Het installatieprogramma van Android gaat niet open, dus die kaart is de enige vraag. Buddy\'s eigen updates worden op dezelfde manier geïnstalleerd nadat je op Bijwerken tikt. De helper moet draaien.</string>
+    <string name="background_install_info">Een app uit BestBuddy\'s Linux wordt door de helper geïnstalleerd zodra je ja zegt op BestBuddy\'s eigen kaart. Het installatieprogramma van Android gaat niet open, dus die kaart is de enige vraag. BestBuddy\'s eigen updates worden op dezelfde manier geïnstalleerd nadat je op Bijwerken tikt. De helper moet draaien.</string>
     <string name="tools_card_install">Installeren op deze telefoon, zonder het dialoogvenster van Android zelf?\n\n%1$s</string>
     <string name="chat_shell_ask_info">Alleen voor deze chat: een goedkeuringskaart toont elke telefoonopdracht eerst. Uit staat er niets meer tussen een misleide agent in deze chat en je telefoon. Andere chats volgen Instellingen → Achtergrondmodus.</string>
     <string name="tools_card_shell">Op de telefoon uitvoeren:\n%1$s</string>
@@ -1725,8 +1725,8 @@
     <string name="setup_step_signin_others">%1$s is je standaardbrein, maar deze zijn klaar: %2$s. Maak er een de standaard en BestBuddy werkt meteen.</string>
     <string name="setup_switch_default">Standaard wisselen</string>
     <string name="setup_switch_default_title">Standaardbrein</string>
-    <string name="signin_api_key_on">%1$s draait op de diensten die in Buddy zijn opgeslagen: kies een model in het modelmenu van een chat, of de standaard onder Instellingen → Agents en modellen.</string>
-    <string name="signin_api_key_on_plan">Chats kunnen ook de modellen gebruiken van de diensten die in Buddy zijn opgeslagen (kies er een in het modelmenu van een chat). Spraak en de andere abonnementsfuncties gebruiken je abonnement.</string>
+    <string name="signin_api_key_on">%1$s draait op de diensten die in BestBuddy zijn opgeslagen: kies een model in het modelmenu van een chat, of de standaard onder Instellingen → Agents en modellen.</string>
+    <string name="signin_api_key_on_plan">Chats kunnen ook de modellen gebruiken van de diensten die in BestBuddy zijn opgeslagen (kies er een in het modelmenu van een chat). Spraak en de andere abonnementsfuncties gebruiken je abonnement.</string>
     <string name="fdroid_download_note">Deze downloads komen van hun makers, niet van F-Droid, dus F-Droid heeft ze niet gecontroleerd.</string>
     <string name="api_keys_local_info">Voor een eigen server (Ollama, LM Studio, llama.cpp): laat de API-sleutel leeg. Op een pc vul je het adres op je wifi in plaats van localhost in, bijvoorbeeld http://192.168.1.20:11434/v1.</string>
     <string name="main_section_pinned">Vastgezet</string>
@@ -1747,7 +1747,7 @@
     <string name="chat_rename_save">Opslaan</string>
     <string name="onphone_title">Modellen op deze telefoon</string>
     <string name="onphone_row_none">Een model op de telefoon zelf draaien, offline</string>
-    <string name="onphone_intro">Download een model en Buddy draait het op de telefoon zelf: niets verlaat de telefoon en het werkt zonder internet. Kleine modellen kunnen eenvoudige verzoeken aan (de batterij, een timer, even in een app kijken) en maken fouten bij langere taken. Kies er een in het modelmenu van een OpenCode-chat, onder ‘Op deze telefoon’; die chats gebruiken de lichte modus.</string>
+    <string name="onphone_intro">Download een model en BestBuddy draait het op de telefoon zelf: niets verlaat de telefoon en het werkt zonder internet. Kleine modellen kunnen eenvoudige verzoeken aan (de batterij, een timer, even in een app kijken) en maken fouten bij langere taken. Kies er een in het modelmenu van een OpenCode-chat, onder ‘Op deze telefoon’; die chats gebruiken de lichte modus.</string>
     <string name="onphone_runs_on">Draait op</string>
     <string name="onphone_dev_auto">Auto</string>
     <string name="onphone_dev_npu">NPU</string>
@@ -1770,7 +1770,7 @@
     <string name="onphone_no_space">Niet genoeg ruimte: nodig %1$s, vrij %2$s.</string>
     <string name="onphone_delete_title">%s verwijderen?</string>
     <string name="onphone_delete_text">Het wordt van de telefoon gewist. Je kunt het altijd opnieuw downloaden.</string>
-    <string name="onphone_source">De engine is de officiële Android-build van llama.cpp (%s) van GitHub; de modellen komen van Hugging Face. Buddy controleert elke download met zijn checksum.</string>
+    <string name="onphone_source">De engine is de officiële Android-build van llama.cpp (%s) van GitHub; de modellen komen van Hugging Face. BestBuddy controleert elke download met zijn checksum.</string>
     <string name="onphone_service">Op deze telefoon</string>
     <string name="onphone_note_gemma_e2b">Van Google. Snel op een Snapdragon-NPU: voor eenvoudige verzoeken in één stap.</string>
     <string name="onphone_note_gemma_e4b">Van Google. Groter en ongeveer half zo snel als E2B. Heeft veel vrij geheugen nodig.</string>
@@ -1830,13 +1830,13 @@
     <string name="tool_share">Delen</string>
     <string name="tool_share_info">Opent het deelmenu van Android met een tekst of bestand</string>
     <string name="tool_save_to_downloads">Opslaan in Downloads</string>
-    <string name="tool_save_to_downloads_info">Kopieert een bestand uit Buddy\'s Linux naar je map Downloads</string>
+    <string name="tool_save_to_downloads_info">Kopieert een bestand uit BestBuddy\'s Linux naar je map Downloads</string>
     <string name="tool_install_apk">App installeren</string>
     <string name="tool_install_apk_info">Opent het installatieprogramma van Android voor een app die een agent heeft gebouwd; jij tikt op Installeren</string>
     <string name="tool_wait_for_install">Wachten op installatie</string>
     <string name="tool_wait_for_install_info">Wacht tot je een app hebt geïnstalleerd of bijgewerkt</string>
-    <string name="tool_update_buddy">Buddy bijwerken</string>
-    <string name="tool_update_buddy_info">Zoekt naar een nieuwe Buddy en opent de update</string>
+    <string name="tool_update_buddy">BestBuddy bijwerken</string>
+    <string name="tool_update_buddy_info">Zoekt naar een nieuwe BestBuddy en opent de update</string>
     <string name="tool_device_status">Telefoonstatus</string>
     <string name="tool_device_status_info">Batterij, netwerk, datum en tijd, vrije opslag</string>
     <string name="tool_notifications">Meldingen lezen</string>
@@ -1852,7 +1852,7 @@
     <string name="tool_media">Mediabediening</string>
     <string name="tool_media_info">Speelt muziek en video\'s af, pauzeert of slaat over</string>
     <string name="tool_clipboard_read">Klembord lezen</string>
-    <string name="tool_clipboard_read_info">Leest wat je het laatst hebt gekopieerd; Buddy vraagt het je elke keer</string>
+    <string name="tool_clipboard_read_info">Leest wat je het laatst hebt gekopieerd; BestBuddy vraagt het je elke keer</string>
     <string name="tool_clipboard_write">Naar het klembord kopiëren</string>
     <string name="tool_clipboard_write_info">Zet een tekst op het klembord zodat je hem kunt plakken</string>
     <string name="tool_set_alarm">Wekker zetten</string>
@@ -1916,7 +1916,7 @@
     <string name="hub_tool_call_log">Leest de belgeschiedenis</string>
     <string name="hub_tool_sms_list">Leest sms\'jes</string>
     <string name="setup_face_too_big">Die animatie is groter dan 16 MB, dus de bubbel toont hem als stilstaand beeld.</string>
-    <string name="background_older">De helper van vóór de update draait nog, dus achtergrondchats kunnen nog werken. Om de nieuwe te starten heeft Buddy één keer Draadloze foutopsporing nodig: tik op Nu starten.</string>
+    <string name="background_older">De helper van vóór de update draait nog, dus achtergrondchats kunnen nog werken. Om de nieuwe te starten heeft BestBuddy één keer Draadloze foutopsporing nodig: tik op Nu starten.</string>
 
     <!-- Routines: tasks saved as their steps, done again without the agent (RoutinesActivity, the routine tool). -->
     <string name="routines_title">Routines</string>
@@ -1946,13 +1946,13 @@
     <string name="routines_step_wait">Wachten</string>
     <string name="routines_blanks_info">Wat moet hij deze keer typen?</string>
     <string name="routines_blanks_need">Vul elk veld in.</string>
-    <string name="routines_need_access">De toegankelijkheidsservice van Buddy staat uit, dus hij kan het scherm niet gebruiken.</string>
+    <string name="routines_need_access">De toegankelijkheidsservice van BestBuddy staat uit, dus hij kan het scherm niet gebruiken.</string>
     <string name="routines_done_title">“%1$s” is klaar</string>
     <string name="routines_done_text">Alle stappen zijn gelukt.</string>
     <string name="routines_stopped_title">“%1$s” is gestopt</string>
     <string name="routines_finish">Laat een agent het afmaken</string>
     <string name="shortcut_talk">Spreken</string>
-    <string name="shortcut_talk_long">Praat met Buddy</string>
+    <string name="shortcut_talk_long">Praat met BestBuddy</string>
     <string name="shortcut_bubble">Bubbel</string>
     <string name="shortcut_bubble_long">Bubbel tonen</string>
     <string name="shortcut_routine_gone">Deze routine is verwijderd.</string>
@@ -1978,7 +1978,7 @@
         <item quantity="other">%d routines</item>
     </plurals>
 
-    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in Buddy's Linux. -->
+    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in BestBuddy's Linux. -->
     <string name="linux_file_sending">%1$s naar Linux-tools sturen</string>
     <string name="linux_file_progress">%1$s van %2$s</string>
     <string name="linux_file_done">%1$s, %2$s → %3$s</string>
@@ -1989,7 +1989,7 @@
     <string name="linux_file_write_failed">%1$s is niet naar de Linux-tools gestuurd: %2$s. Het gekopieerde deel is verwijderd.</string>
     <string name="linux_file_gone">%1$s is niet naar de Linux-tools gestuurd: het bestand verdween tijdens het lezen (de app waar het vandaan kwam sloot het, of het is verplaatst). Het gekopieerde deel is verwijderd.</string>
     <string name="share_linux_title">Te groot om bij te voegen</string>
-    <string name="share_linux_text">%1$s: meer dan de 25 MB die een bijlage mag zijn. In plaats daarvan rechtstreeks naar de map van deze chat in Buddy’s Linux sturen? De agent krijgt het pad, voor tools zoals unzip.</string>
+    <string name="share_linux_text">%1$s: meer dan de 25 MB die een bijlage mag zijn. In plaats daarvan rechtstreeks naar de map van deze chat in BestBuddy’s Linux sturen? De agent krijgt het pad, voor tools zoals unzip.</string>
     <string name="share_linux_send">Naar Linux sturen</string>
     <string name="chat_linux_files_keep">Bestanden naar Linux-tools bewaren na de chat</string>
     <string name="chat_linux_files_keep_info">Als de chat wordt verwijderd, gaan ze naar ~/.buddy/work/incoming in plaats van mee te verdwijnen</string>
@@ -2027,23 +2027,23 @@
     <string name="computers_title">Computers waarop agents kunnen werken</string>
     <string name="computers_intro">Agents voeren opdrachten uit op je eigen computers via SSH, zoals jij dat in een terminal zou doen. De opdrachten verschijnen eerst op een kaart.</string>
     <string name="computers_mode_each">Vraagt voor elke opdracht</string>
-    <string name="computers_remove_text">Agents kunnen hem niet meer bereiken. Buddy\'s sleutel blijft in zijn authorized_keys staan tot je hem daar weghaalt.</string>
+    <string name="computers_remove_text">Agents kunnen hem niet meer bereiken. BestBuddy\'s sleutel blijft in zijn authorized_keys staan tot je hem daar weghaalt.</string>
     <string name="computers_add">Computer toevoegen</string>
-    <string name="computers_need_linux">Voor het toevoegen van een computer zijn Buddy\'s Linux-tools nodig: installeer ze eerst in Instellingen.</string>
+    <string name="computers_need_linux">Voor het toevoegen van een computer zijn BestBuddy\'s Linux-tools nodig: installeer ze eerst in Instellingen.</string>
     <string name="computers_name">Naam</string>
     <string name="computers_name_default">Mijn pc</string>
     <string name="computers_host">Adres (Tailscale-naam of IP)</string>
     <string name="computers_user">Gebruiker op die computer</string>
     <string name="computers_port">SSH-poort</string>
     <string name="computers_key_info">Voeg deze regel toe aan ~/.ssh/authorized_keys van de computer (op Windows: zet OpenSSH Server aan, dan hetzelfde bestand in je gebruikersmap, of administrators_authorized_keys voor een beheerdersaccount):</string>
-    <string name="computers_key_making">Buddy\'s sleutel maken…</string>
-    <string name="computers_key_failed">Buddy kon zijn sleutel niet maken: %1$s</string>
+    <string name="computers_key_making">BestBuddy\'s sleutel maken…</string>
+    <string name="computers_key_failed">BestBuddy kon zijn sleutel niet maken: %1$s</string>
     <string name="computers_copy_key">Sleutel kopiëren</string>
     <string name="computers_key_copied">Sleutel gekopieerd</string>
     <string name="computers_check_add">Controleren en toevoegen</string>
     <string name="computers_fill_in">Vul de naam, het adres en de gebruiker in.</string>
-    <string name="computers_checking">Controleren of de computer Buddy binnenlaat…</string>
-    <string name="computers_check_failed">Hij liet Buddy niet binnen:\n%1$s</string>
+    <string name="computers_checking">Controleren of de computer BestBuddy binnenlaat…</string>
+    <string name="computers_check_failed">Hij liet BestBuddy niet binnen:\n%1$s</string>
     <string name="computers_added">%1$s toegevoegd</string>
     <string name="tools_card_computer">Op %1$s uitvoeren:\n%2$s</string>
     <string name="activity_computer">Op %1$s</string>
@@ -2058,7 +2058,7 @@
     <string name="cmd_sheet_ended">Deze chat is nu niet bezig.</string>
     <string name="cmd_sheet_processes">Draait onder %1$s</string>
     <string name="cmd_sheet_loading">Kijken…</string>
-    <string name="cmd_sheet_no_agent">%1$s draait nu niet in Buddy\'s Linux.</string>
+    <string name="cmd_sheet_no_agent">%1$s draait nu niet in BestBuddy\'s Linux.</string>
     <string name="cmd_sheet_none">Er draait nu niets onder %1$s.</string>
     <string name="cmd_sheet_proc_line">pid %1$d · draait %2$s · CPU %3$s</string>
     <string name="cmd_sheet_proc_line_idle">pid %1$d · draait %2$s</string>
@@ -2069,10 +2069,10 @@
     <string name="cmd_sheet_stop_text">Het stopt samen met wat het heeft gestart. %1$s werkt door en ziet het mislukken.</string>
     <string name="cmd_sheet_done">Deze opdracht is klaar.</string>
     <string name="walk_button">Instellen wat ontbreekt (%1$d)</string>
-    <string name="walk_step">%1$s (%2$d van %3$d): sta het toe en kom dan terug naar Buddy</string>
+    <string name="walk_step">%1$s (%2$d van %3$d): sta het toe en kom dan terug naar BestBuddy</string>
     <string name="walk_all_set">Alles klaar</string>
     <string name="walk_left_title">Ontbreekt nog</string>
-    <string name="walk_left_text">Deze staan nog uit: %1$s. Buddy werkt ook zonder, maar kan dan minder.</string>
+    <string name="walk_left_text">Deze staan nog uit: %1$s. BestBuddy werkt ook zonder, maar kan dan minder.</string>
     <string name="walk_again">Ze opnieuw doorlopen</string>
     <string name="walk_notify">Meldingen</string>
     <string name="walk_exact">Wekkers en herinneringen</string>
@@ -2089,9 +2089,9 @@
     <string name="schedule_events_info">Het bericht wordt ook verstuurd als een van deze gebeurtenissen plaatsvindt, met minstens 10 minuten ertussen.</string>
     <string name="schedule_wifi_any">Elk netwerk</string>
     <string name="schedule_wifi_location">Sta locatie toe om een netwerk te kiezen: Android toont wifinamen alleen aan apps met locatietoegang.</string>
-    <string name="schedule_wifi_named_note">Als Buddy de naam van het netwerk niet kan lezen (locatie uit), wordt dit niet uitgevoerd.</string>
+    <string name="schedule_wifi_named_note">Als BestBuddy de naam van het netwerk niet kan lezen (locatie uit), wordt dit niet uitgevoerd.</string>
     <string name="schedule_bt_any">Elk apparaat</string>
-    <string name="schedule_bt_allow">Sta apparaten in de buurt toe: alleen daarmee vertelt Android Buddy over Bluetooth-apparaten.</string>
+    <string name="schedule_bt_allow">Sta apparaten in de buurt toe: alleen daarmee vertelt Android BestBuddy over Bluetooth-apparaten.</string>
     <string name="schedule_bt_none">Geen gekoppelde apparaten.</string>
     <string name="schedule_cap">Keren per dag door gebeurtenissen</string>
     <string name="schedule_cap_info">Hooguit zoveel, zodat een steeds wegvallende wifi je abonnement niet kan opmaken.</string>
@@ -2103,36 +2103,36 @@
     <string name="walk_bluetooth">Apparaten in de buurt</string>
     <string name="walk_location">Locatie</string>
     <string name="background_mute">Apps op verborgen schermen dempen</string>
-    <string name="background_mute_info">Een app op de voorgrond van een verborgen scherm maakt geen geluid (een video die vanzelf start), tenzij hij ook op jouw scherm staat. Buddy zet het geluid terug als hij het verborgen scherm verlaat, en komt nooit aan een app die je zelf hebt gedempt. De helper moet draaien.</string>
+    <string name="background_mute_info">Een app op de voorgrond van een verborgen scherm maakt geen geluid (een video die vanzelf start), tenzij hij ook op jouw scherm staat. BestBuddy zet het geluid terug als hij het verborgen scherm verlaat, en komt nooit aan een app die je zelf hebt gedempt. De helper moet draaien.</string>
 
     <!-- Keep Wireless debugging on (DebugLock). -->
     <string name="debug_lock">Draadloze foutopsporing aan houden</string>
-    <string name="debug_lock_info">Zet de telefoon het uit, dan zet Buddy het weer aan (op wifi), zodat de helper altijd weer kan starten.</string>
+    <string name="debug_lock_info">Zet de telefoon het uit, dan zet BestBuddy het weer aan (op wifi), zodat de helper altijd weer kan starten.</string>
     <string name="debug_lock_channel">Draadloze foutopsporing</string>
     <string name="debug_lock_off_title">Draadloze foutopsporing staat uit</string>
-    <string name="debug_lock_off_text">De telefoon zette het uit en Buddy kon het niet weer aanzetten. De achtergrondmodus stopt tot het weer aan staat: tik om hem te starten.</string>
+    <string name="debug_lock_off_text">De telefoon zette het uit en BestBuddy kon het niet weer aanzetten. De achtergrondmodus stopt tot het weer aan staat: tik om hem te starten.</string>
 
     <!-- Copilot and Pi as agents: setup, sign-in, account and model strings. -->
     <string name="onboarding_brain_copilot">Gebruikt je GitHub Copilot-abonnement (Copilot Free werkt ook).</string>
-    <string name="onboarding_agent_sign_in_copilot">Log in met je GitHub-account: Buddy toont een code, jij voert die in op de pagina van GitHub en Buddy rondt het vanzelf af.</string>
-    <string name="onboarding_agent_download_copilot">Downloadt eenmalig ongeveer 190 MB (Buddy\'s Linux, Node.js en GitHub Copilot CLI).</string>
-    <string name="signin_install_sub_copilot">Draait GitHub Copilot CLI binnen Buddy met je GitHub Copilot-abonnement (Copilot Free werkt ook).</string>
-    <string name="signin_install_size_copilot">Downloadt eenmalig ongeveer 190 MB: Buddy\'s Linux, Node.js en GitHub Copilot CLI. Geïnstalleerd neemt het ongeveer 300 MB in beslag. Gebruik wifi als dat kan.</string>
+    <string name="onboarding_agent_sign_in_copilot">Log in met je GitHub-account: BestBuddy toont een code, jij voert die in op de pagina van GitHub en BestBuddy rondt het vanzelf af.</string>
+    <string name="onboarding_agent_download_copilot">Downloadt eenmalig ongeveer 190 MB (BestBuddy\'s Linux, Node.js en GitHub Copilot CLI).</string>
+    <string name="signin_install_sub_copilot">Draait GitHub Copilot CLI binnen BestBuddy met je GitHub Copilot-abonnement (Copilot Free werkt ook).</string>
+    <string name="signin_install_size_copilot">Downloadt eenmalig ongeveer 190 MB: BestBuddy\'s Linux, Node.js en GitHub Copilot CLI. Geïnstalleerd neemt het ongeveer 300 MB in beslag. Gebruik wifi als dat kan.</string>
     <string name="signin_title_github">Inloggen bij GitHub</string>
-    <string name="signin_sub_copilot">Gebruik het GitHub-account waarmee je Copilot hebt. Buddy toont een code; voer die in op de pagina van GitHub en Buddy rondt het vanzelf af.</string>
+    <string name="signin_sub_copilot">Gebruik het GitHub-account waarmee je Copilot hebt. BestBuddy toont een code; voer die in op de pagina van GitHub en BestBuddy rondt het vanzelf af.</string>
     <string name="signin_with_github">Inloggen met GitHub</string>
-    <string name="signin_remote_copilot">Open de link hier of op een willekeurig apparaat, log in bij GitHub en voer de code in. “Hier openen” kopieert de code voor je. Buddy rondt het vanzelf af.</string>
+    <string name="signin_remote_copilot">Open de link hier of op een willekeurig apparaat, log in bij GitHub en voer de code in. “Hier openen” kopieert de code voor je. BestBuddy rondt het vanzelf af.</string>
     <string name="signin_copilot_via_gh">Copilot gebruikt de GitHub-login uit Instellingen → Agents en modellen → GitHub. Log daar uit bij GitHub om Copilot uit te loggen.</string>
     <string name="account_tagline_copilot">Gebruikt je GitHub Copilot-abonnement</string>
     <string name="models_default_copilot">Standaardmodel van Copilot</string>
-    <string name="setup_step_install_copilot">Buddy downloadt zijn eigen kleine Linux en %1$s van GitHub (ongeveer 190 MB met Node.js).</string>
-    <string name="setup_step_signin_copilot">Met je GitHub-account. Buddy toont een code die je invoert op de pagina van GitHub en rondt het daarna vanzelf af.</string>
+    <string name="setup_step_install_copilot">BestBuddy downloadt zijn eigen kleine Linux en %1$s van GitHub (ongeveer 190 MB met Node.js).</string>
+    <string name="setup_step_signin_copilot">Met je GitHub-account. BestBuddy toont een code die je invoert op de pagina van GitHub en rondt het daarna vanzelf af.</string>
     <string name="onboarding_brain_pi">Gebruikt je Claude-, ChatGPT- of GitHub Copilot-abonnement, of een API-sleutel, die je koppelt in het eigen scherm van Pi.</string>
     <string name="onboarding_pi_provider">de aanbieder die je eraan koppelt</string>
     <string name="onboarding_agent_sign_in_pi">Koppel een aanbieder in het eigen scherm van Pi: typ daar /login en kies je abonnement of een API-sleutel.</string>
-    <string name="onboarding_agent_download_pi">Downloadt eenmalig ongeveer 220 MB (Buddy\'s Linux, Node.js en Pi).</string>
-    <string name="signin_install_sub_pi">Draait Pi binnen Buddy met een aanbieder die je koppelt: je Claude-, ChatGPT- of GitHub Copilot-abonnement, of een API-sleutel.</string>
-    <string name="signin_install_size_pi">Downloadt eenmalig ongeveer 220 MB: Buddy\'s Linux, Node.js en Pi. Gebruik wifi als dat kan.</string>
+    <string name="onboarding_agent_download_pi">Downloadt eenmalig ongeveer 220 MB (BestBuddy\'s Linux, Node.js en Pi).</string>
+    <string name="signin_install_sub_pi">Draait Pi binnen BestBuddy met een aanbieder die je koppelt: je Claude-, ChatGPT- of GitHub Copilot-abonnement, of een API-sleutel.</string>
+    <string name="signin_install_size_pi">Downloadt eenmalig ongeveer 220 MB: BestBuddy\'s Linux, Node.js en Pi. Gebruik wifi als dat kan.</string>
     <string name="signin_pi_ready">Pi is klaar voor gebruik</string>
     <string name="signin_pi_connected">Gekoppeld: %1$s. Kies per chat bovenaan een model.</string>
     <string name="signin_pi_connect_title">Aanbieder koppelen</string>
@@ -2140,7 +2140,7 @@
     <string name="signin_pi_connect_note">Log hier in met je Claude-, ChatGPT- of GitHub Copilot-abonnement. Voor een andere aanbieder of een API-sleutel opent Pi’s eigen scherm: typ daar %1$s. %2$s daar verwijdert er een.</string>
     <string name="account_tagline_pi">Gebruikt een abonnement of API-sleutel die je koppelt</string>
     <string name="models_default_pi">Standaardmodel van Pi</string>
-    <string name="setup_step_install_pi">Buddy downloadt zijn eigen kleine Linux en %1$s (ongeveer 220 MB met Node.js).</string>
+    <string name="setup_step_install_pi">BestBuddy downloadt zijn eigen kleine Linux en %1$s (ongeveer 220 MB met Node.js).</string>
     <string name="setup_step_signin_pi">Koppel een aanbieder in het eigen scherm van Pi (daar /login): je Claude-, ChatGPT- of GitHub Copilot-abonnement, of een API-sleutel.</string>
 
     <!-- Agents and models (2.4.0): what new chats use, what's connected, Add a connection, Sign in with OpenRouter, one API service's screen. -->
@@ -2185,7 +2185,7 @@
     <string name="agents_add">Koppeling toevoegen</string>
     <string name="agents_installed">Geïnstalleerde agents</string>
     <string name="agents_not_installed">%1$s, niet geïnstalleerd</string>
-    <string name="agents_installed_info">Dit zijn de eigen programma\'s van de agents, die in Buddy draaien. Daarom werken je Claude- en ChatGPT-abonnementen hier.</string>
+    <string name="agents_installed_info">Dit zijn de eigen programma\'s van de agents, die in BestBuddy draaien. Daarom werken je Claude- en ChatGPT-abonnementen hier.</string>
     <string name="agents_more">Meer</string>
     <string name="agents_github_none">Niet gekoppeld</string>
     <plurals name="agents_defaults_set">
@@ -2218,14 +2218,14 @@
     <string name="conn_signed_in">Ingelogd</string>
     <string name="conn_ready">Klaar</string>
     <string name="conn_add_foot">Inloggen bij een abonnement installeert eerst de agent ervan als die er nog niet is.</string>
-    <string name="conn_or_choice_info">Log in en OpenRouter maakt een eigen sleutel voor Buddy: niets te kopiëren. Of plak een sleutel die je op OpenRouter hebt gemaakt.</string>
+    <string name="conn_or_choice_info">Log in en OpenRouter maakt een eigen sleutel voor BestBuddy: niets te kopiëren. Of plak een sleutel die je op OpenRouter hebt gemaakt.</string>
     <string name="conn_or_sign_in">Inloggen met OpenRouter</string>
     <string name="conn_or_paste">Sleutel plakken</string>
-    <string name="conn_or_needs_service_title">De service van Buddy staat uit</string>
-    <string name="conn_or_needs_service">OpenRouter stuurt je terug naar Buddy via een adres op deze telefoon, en dat antwoordt alleen zolang de toegankelijkheidsservice van Buddy aan staat. Zet die aan en probeer het opnieuw, of plak in plaats daarvan een sleutel.</string>
+    <string name="conn_or_needs_service_title">De service van BestBuddy staat uit</string>
+    <string name="conn_or_needs_service">OpenRouter stuurt je terug naar BestBuddy via een adres op deze telefoon, en dat antwoordt alleen zolang de toegankelijkheidsservice van BestBuddy aan staat. Zet die aan en probeer het opnieuw, of plak in plaats daarvan een sleutel.</string>
     <string name="conn_or_busy">Sleutel ophalen bij OpenRouter…</string>
-    <string name="conn_or_page_done">Je kunt teruggaan naar Buddy.</string>
-    <string name="conn_or_page_expired">Deze inlog is verlopen of al gebruikt. Begin opnieuw in Buddy.</string>
+    <string name="conn_or_page_done">Je kunt teruggaan naar BestBuddy.</string>
+    <string name="conn_or_page_expired">Deze inlog is verlopen of al gebruikt. Begin opnieuw in BestBuddy.</string>
     <string name="conn_or_failed">Inloggen bij OpenRouter mislukt: %1$s</string>
     <string name="conn_or_no_free">OpenRouter gaf zojuist geen gratis modellen, dus de kiezers tonen al zijn modellen. Gratis modellen eindigen op “:free”.</string>
     <string name="conn_status_signed_in">Ingelogd</string>
@@ -2237,16 +2237,16 @@
     <string name="conn_status_no_tools">Kan geen tools gebruiken</string>
     <string name="conn_balance_left">Nog %1$s over</string>
     <string name="conn_free_left">Nog %1$d verzoeken aan gratis modellen vandaag.</string>
-    <string name="conn_or_own_key">OpenRouter heeft een eigen sleutel voor Buddy gemaakt. Verwijder die op de Keys-pagina van OpenRouter om Buddy af te sluiten.</string>
+    <string name="conn_or_own_key">OpenRouter heeft een eigen sleutel voor BestBuddy gemaakt. Verwijder die op de Keys-pagina van OpenRouter om BestBuddy af te sluiten.</string>
     <string name="conn_checked">Gecontroleerd bij het koppelen</string>
     <string name="conn_checking">Controleren…</string>
     <string name="conn_not_checked">Nog niet gecontroleerd.</string>
     <string name="conn_check_answers">Het model antwoordt</string>
     <string name="conn_check_tools">Het kan een tool aanroepen, dus de telefoon gebruiken</string>
     <string name="conn_check_tools_failed">Het riep geen tool aan toen dat gevraagd werd</string>
-    <string name="conn_no_tools_warning">%1$s antwoordde, maar kon geen tool aanroepen toen Buddy het testte. Zo kan het de telefoon niet gebruiken.</string>
-    <string name="conn_check_fits">De tools en instructies van Buddy (ongeveer %1$s tokens) passen in zijn geheugen van %2$s. De eigen prompt van de agent komt daar nog bij.</string>
-    <string name="conn_check_fits_not">Alleen de tools en instructies van Buddy (ongeveer %1$s tokens) passen al niet in zijn geheugen van %2$s.</string>
+    <string name="conn_no_tools_warning">%1$s antwoordde, maar kon geen tool aanroepen toen BestBuddy het testte. Zo kan het de telefoon niet gebruiken.</string>
+    <string name="conn_check_fits">De tools en instructies van BestBuddy (ongeveer %1$s tokens) passen in zijn geheugen van %2$s. De eigen prompt van de agent komt daar nog bij.</string>
+    <string name="conn_check_fits_not">Alleen de tools en instructies van BestBuddy (ongeveer %1$s tokens) passen al niet in zijn geheugen van %2$s.</string>
     <string name="conn_check_no_model">Het geeft geen model om te controleren.</string>
     <string name="conn_check_no_call">Het antwoordde in woorden in plaats van de tool aan te roepen.</string>
     <string name="conn_checked_how">%1$s, gevraagd zoals %2$s dat doet, %3$s</string>
@@ -2275,18 +2275,18 @@
     <string name="signin_pi_paste_hint">De code die de pagina toont</string>
     <string name="signin_pi_send_code">Code sturen</string>
     <string name="signin_pi_enter_code">Voer deze code in op de pagina (hij wordt gekopieerd als je die opent):</string>
-    <string name="signin_pi_copy_code">Log in op de pagina, kopieer de code die je ziet en kom terug: Buddy doet de rest.</string>
+    <string name="signin_pi_copy_code">Log in op de pagina, kopieer de code die je ziet en kom terug: BestBuddy doet de rest.</string>
     <string name="signin_pi_checking">Controleren…</string>
     <string name="signin_pi_signed_in">Pi is ingelogd met %1$s</string>
     <string name="signin_pi_failed">Niet ingelogd:\n%1$s</string>
     <string name="debug_lock_ask_title">Draadloze foutopsporing op deze wifi toestaan</string>
     <string name="debug_lock_ask_text">Je telefoon heeft het op dit wifi-toegangspunt weer uitgezet (een mesh-netwerk heeft er meerdere). Tik hier en zet Draadloze foutopsporing aan: dan vraagt je telefoon het. Vink ‘Altijd toestaan op dit netwerk’ aan en tik op Toestaan.</string>
 
-    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in Buddy. -->
+    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in BestBuddy. -->
     <string name="api_keys_key_optional_hint">API-sleutel (optioneel)</string>
     <string name="conn_shown">Getoond in kiezers</string>
     <string name="conn_shown_count">%1$d van %2$d</string>
-    <string name="signin_services_also">Chats met %1$s kunnen ook de modellen gebruiken van de diensten die in Buddy zijn opgeslagen: kies er een in het modelmenu van de chat.</string>
+    <string name="signin_services_also">Chats met %1$s kunnen ook de modellen gebruiken van de diensten die in BestBuddy zijn opgeslagen: kies er een in het modelmenu van de chat.</string>
     <string name="chat_attach_files_linux_sub">Pdf’s, documenten, alles. Boven 25 MB gaat het rechtstreeks naar de Linux-tools van deze chat, in elke grootte.</string>
     <string name="chat_attach_big_to_linux">Te groot om bij te voegen: het gaat naar de Linux-tools van deze chat. Als het er staat, vind je het in Bestanden (chatopties).</string>
     <string name="chat_attach_in_linux">In Linux-tools</string>
@@ -2303,7 +2303,7 @@
     <string name="conn_fact_opencode_account">Geen account en niet inloggen: ze werken zodra OpenCode is geïnstalleerd.</string>
     <string name="conn_fact_opencode_privacy">Sommige gratis modellen bewaren wat je stuurt en gebruiken het om het model te verbeteren. Op de Zen-pagina van OpenCode staat welke.</string>
     <string name="conn_agy_free">Gratis abonnement van Antigravity</string>
-    <string name="conn_fact_agy_get">Het $0-abonnement van Google, met een quotum dat elke week wordt aangevuld. Bij Buddy’s eigen gebruik stopte het na ongeveer 300 verzoeken en kwam het ongeveer een week later terug. Google bepaalt het quotum en kan het wijzigen.</string>
+    <string name="conn_fact_agy_get">Het $0-abonnement van Google, met een quotum dat elke week wordt aangevuld. Bij BestBuddy’s eigen gebruik stopte het na ongeveer 300 verzoeken en kwam het ongeveer een week later terug. Google bepaalt het quotum en kan het wijzigen.</string>
     <string name="conn_fact_agy_account">Je logt in met een Google-account.</string>
     <string name="conn_fact_agy_privacy">Google gebruikt wat je stuurt om zijn producten te verbeteren, en mensen bij Google kunnen het lezen. Stuur niets vertrouwelijks.</string>
     <string name="conn_fact_or_get">Modellen waarvan de naam eindigt op “:free”: 50 verzoeken per dag, 20 per minuut. 1000 per dag zodra het account 10 credits heeft gekocht.</string>
@@ -2319,7 +2319,7 @@
     <string name="conn_fact_gemini_privacy">Google gebruikt wat je stuurt om zijn producten te verbeteren, en beoordelaars kunnen het lezen: niets persoonlijks of vertrouwelijks. In de EER, Zwitserland en het VK gelden de betaalde voorwaarden, en wordt het niet zo gebruikt.</string>
     <string name="conn_fact_gemini_region">Alleen in de landen die Google voor de Gemini API vermeldt.</string>
     <string name="conn_plans_lead">Log in met het abonnement waarvoor je al betaalt: geen API-sleutel en geen tweede rekening.</string>
-    <string name="conn_keys_lead">Een sleutel van een dienst die per gebruik afrekent, op het account van de sleutel. Buddy bewaart sleutels versleuteld op de telefoon, en de agents zien ze nooit.</string>
+    <string name="conn_keys_lead">Een sleutel van een dienst die per gebruik afrekent, op het account van de sleutel. BestBuddy bewaart sleutels versleuteld op de telefoon, en de agents zien ze nooit.</string>
     <string name="conn_keys_many">Veel modellen achter één sleutel</string>
     <string name="conn_keys_makers">Van het bedrijf dat de modellen maakt</string>
     <string name="conn_keys_fast">Snel</string>
@@ -2336,17 +2336,17 @@
     <string name="conn_servers_yours">Je servers</string>
     <string name="conn_servers_title">Je eigen modelserver</string>
     <string name="conn_servers_what">Elke server die het formaat van OpenAI spreekt: %1$s en andere.</string>
-    <string name="conn_servers_address">Vul het adres in en Buddy laadt de modellen die de server aanbiedt. Bij een server op een computer is dat het adres van de computer in je netwerk, niet localhost.</string>
+    <string name="conn_servers_address">Vul het adres in en BestBuddy laadt de modellen die de server aanbiedt. Bij een server op een computer is dat het adres van de computer in je netwerk, niet localhost.</string>
     <string name="conn_servers_private">Privé: wat je stuurt gaat naar je server en blijft in je netwerk.</string>
     <string name="conn_servers_key">Geen sleutel nodig, tenzij je server erom vraagt.</string>
     <string name="conn_servers_start">Met het gebruikelijke adres al ingevuld:</string>
     <string name="conn_servers_add">Server toevoegen</string>
-    <!-- Files (2.4.0): the browser of Buddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
+    <!-- Files (2.4.0): the browser of BestBuddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
     <string name="files_title">Bestanden</string>
-    <string name="files_row_info">Wat er in Buddy’s Linux staat: upload bestanden van elke grootte, open, deel of verwijder ze</string>
-    <string name="chat_files_row">Projecten en de bestanden van deze chat in Buddy’s Linux</string>
+    <string name="files_row_info">Wat er in BestBuddy’s Linux staat: upload bestanden van elke grootte, open, deel of verwijder ze</string>
+    <string name="chat_files_row">Projecten en de bestanden van deze chat in BestBuddy’s Linux</string>
     <string name="chat_files_row_size">Projecten en de bestanden van deze chat · %1$s naar deze chat gestuurd</string>
-    <string name="files_intro">Wat er in Buddy’s Linux staat, waar agents met Linux-tools werken. Upload een bestand naar een map voor hen, of haal eruit wat ze hebben gemaakt.</string>
+    <string name="files_intro">Wat er in BestBuddy’s Linux staat, waar agents met Linux-tools werken. Upload een bestand naar een map voor hen, of haal eruit wat ze hebben gemaakt.</string>
     <string name="files_projects">Werkruimte</string>
     <string name="files_projects_info">De werkruimte van de agents, één map per project</string>
     <string name="files_projects_shared_info">Deze chat werkt hier, net als elke chat zonder projectmap</string>
@@ -2397,7 +2397,7 @@
     <string name="files_show_more">Meer tonen (nog %1$d)</string>
     <string name="files_list_failed">Kan deze map niet tonen: %1$s</string>
     <string name="files_link">Koppeling naar %1$s</string>
-    <string name="files_link_info">Een koppeling die in Buddy’s Linux is gemaakt. Buddy opent of volgt koppelingen hier nooit: het doel kan buiten deze mappen liggen.</string>
+    <string name="files_link_info">Een koppeling die in BestBuddy’s Linux is gemaakt. BestBuddy opent of volgt koppelingen hier nooit: het doel kan buiten deze mappen liggen.</string>
     <string name="files_open">Openen</string>
     <string name="files_share">Delen</string>
     <string name="files_save">Opslaan in Downloads</string>
@@ -2423,8 +2423,8 @@
     <string name="files_delete_failed">Niet alles kon worden verwijderd. %1$s</string>
     <string name="files_saving">%1$s opslaan in Downloads… %2$s</string>
     <plurals name="files_saved_many">
-        <item quantity="one">%1$d bestand opgeslagen in Downloads/Buddy.</item>
-        <item quantity="other">%1$d bestanden opgeslagen in Downloads/Buddy.</item>
+        <item quantity="one">%1$d bestand opgeslagen in Downloads/BestBuddy.</item>
+        <item quantity="other">%1$d bestanden opgeslagen in Downloads/BestBuddy.</item>
     </plurals>
     <string name="files_save_failed">Kon %1$s niet opslaan: %2$s</string>
     <string name="files_rename_failed">Kon de naam van %1$s niet wijzigen: %2$s</string>
@@ -2436,7 +2436,7 @@
     <string name="files_attachments_hint">Dit zijn kopieën van wat je in deze chat hebt bijgevoegd. Wil je de agent nog een bestand geven, upload het dan naar de werkruimte of naar Naar Linux-tools gestuurd.</string>
     <string name="debug_lock_settings_text">De achtergrondmodus kan pas weer starten als het aan staat. Vraagt de telefoon het, vink dan “Altijd toestaan op dit netwerk” aan en tik op Toestaan.</string>
     <string name="debug_lock_turn_on">Aanzetten</string>
-    <string name="debug_lock_by_hand">Zet hier Draadloze foutopsporing aan en ga dan terug naar Buddy.</string>
+    <string name="debug_lock_by_hand">Zet hier Draadloze foutopsporing aan en ga dan terug naar BestBuddy.</string>
 
     <!-- A chat's team (Team): Chat options, the setup sheet, the chat -->
     <string name="chat_team">Team</string>
@@ -2513,7 +2513,7 @@
     <string name="team_card_change">Team wijzigen?</string>
     <string name="hub_tool_team_start">Team voorstellen</string>
     <string name="tool_team_start">Een team starten</string>
-    <string name="tool_team_start_info">De agent van de chat opent Buddy’s teaminstelling met wat je vroeg; het team start als je daar op ‘Team starten’ tikt</string>
+    <string name="tool_team_start_info">De agent van de chat opent BestBuddy’s teaminstelling met wat je vroeg; het team start als je daar op ‘Team starten’ tikt</string>
     <string name="team_card_add">%1$s toevoegen op %2$s</string>
     <string name="team_card_remove">%1$s verwijderen</string>
     <string name="team_card_rename">%1$s hernoemen naar %2$s</string>
@@ -2565,7 +2565,7 @@
     <string name="team_started_busy_agent">Het team staat aan. De leider werkte nog, dus de agent en het model die je koos zijn niet gewijzigd (wijzig ze bovenaan als hij klaar is).</string>
     <string name="team_changed_busy_agent">De leider werkte nog, dus de agent en het model die je koos zijn niet gewijzigd (wijzig ze bovenaan als hij klaar is).</string>
     <string name="team_carry_on">%1$s heeft geantwoord: de leider gaat verder.</string>
-    <string name="background_type_code">Buddy heeft de koppelcode niet opgepikt. Als ‘Apparaat koppelen met koppelingscode’ open is, laat het open en typ de 6-cijferige code hier.</string>
+    <string name="background_type_code">BestBuddy heeft de koppelcode niet opgepikt. Als ‘Apparaat koppelen met koppelingscode’ open is, laat het open en typ de 6-cijferige code hier.</string>
     <string name="background_no_code">Het is nog niet open</string>
     <string name="takeover_nothing">Er is niets open op zijn verborgen scherm.</string>
     <string name="takeover_bar_title">Je hebt het scherm van %1$s</string>
@@ -2606,16 +2606,16 @@
     <string name="signin_opencode_signed_in">Ingelogd bij OpenCode: %1$s</string>
     <string name="signin_opencode_account_note">Je OpenCode-account brengt de modellen van je Go-abonnement en de Zen-modellen die op je account worden afgerekend. Ze komen in het modelmenu. De instructies, skills en tools van je organisatie in OpenCode Console komen mee.</string>
     <string name="signin_opencode_needs_update">Inloggen vraagt OpenCode 2.3 of nieuwer. Zoek eerst naar updates.</string>
-    <string name="signin_approve_opencode">Controleer of de pagina %1$s toont en bevestig dan. Buddy komt vanzelf terug.</string>
-    <string name="signin_remote_opencode">Open op elk apparaat de link hieronder, log in bij OpenCode en bevestig de code. Buddy maakt het vanzelf af.</string>
+    <string name="signin_approve_opencode">Controleer of de pagina %1$s toont en bevestig dan. BestBuddy komt vanzelf terug.</string>
+    <string name="signin_remote_opencode">Open op elk apparaat de link hieronder, log in bij OpenCode en bevestig de code. BestBuddy maakt het vanzelf af.</string>
     <string name="signin_opencode_sign_out">Uitloggen bij OpenCode</string>
     <string name="signin_opencode_sign_out_title">Uitloggen bij OpenCode?</string>
-    <string name="signin_opencode_sign_out_text">De Zen-modellen, en die van Go zonder Go-sleutel, werken in Buddy niet meer tot je opnieuw inlogt. De gratis modellen blijven. Dit verwijdert ook een OpenCode-account dat in de terminal is toegevoegd.</string>
+    <string name="signin_opencode_sign_out_text">De Zen-modellen, en die van Go zonder Go-sleutel, werken in BestBuddy niet meer tot je opnieuw inlogt. De gratis modellen blijven. Dit verwijdert ook een OpenCode-account dat in de terminal is toegevoegd.</string>
     <string name="signin_opencode_sign_out_failed">Uitloggen is niet afgerond. %1$s</string>
     <string name="go_key_add">OpenCode Go-sleutel toevoegen</string>
     <string name="go_key_change">OpenCode Go-sleutel wijzigen</string>
     <string name="go_key_title">OpenCode Go-sleutel</string>
-    <string name="go_key_info">Plak de API-sleutel uit je OpenCode Console. Buddy geeft hem aan OpenCode, dat hem in Buddy\'s Linux bewaart: de Go-modellen werken alleen via OpenCode zelf. Buddy houdt geen kopie, en back-ups laten hem weg.</string>
+    <string name="go_key_info">Plak de API-sleutel uit je OpenCode Console. BestBuddy geeft hem aan OpenCode, dat hem in BestBuddy\'s Linux bewaart: de Go-modellen werken alleen via OpenCode zelf. BestBuddy houdt geen kopie, en back-ups laten hem weg.</string>
     <string name="go_key_hint">Je OpenCode-sleutel</string>
     <string name="go_key_wrong">Dat lijkt geen sleutel.</string>
     <string name="go_key_saving">Sleutel wordt aan OpenCode gegeven…</string>
@@ -2625,7 +2625,7 @@
     <string name="go_key_on">OpenCode Go-sleutel opgeslagen.</string>
     <string name="go_key_remove">Sleutel verwijderen</string>
     <string name="go_key_remove_title">OpenCode Go-sleutel verwijderen?</string>
-    <string name="go_key_remove_text">Buddy haalt zijn sleutel uit OpenCode. De Go-modellen hebben dan je OpenCode-account nodig, of een Go-sleutel die je in de terminal hebt toegevoegd.</string>
+    <string name="go_key_remove_text">BestBuddy haalt zijn sleutel uit OpenCode. De Go-modellen hebben dan je OpenCode-account nodig, of een Go-sleutel die je in de terminal hebt toegevoegd.</string>
     <string name="go_key_remove_failed">OpenCode heeft de sleutel niet verwijderd. %1$s</string>
     <string name="go_key_removed">OpenCode Go-sleutel verwijderd.</string>
     <string name="conn_opencode_go">OpenCode Go</string>
@@ -2633,12 +2633,12 @@
     <string name="conn_opencode_account_in">OpenCode-account ingelogd</string>
     <string name="models_opencode_zen">OpenCode Zen (afgerekend op je account)</string>
     <string name="agents_opencode_account">OpenCode-account</string>
-    <string name="backup_opencode_left_out">De gegevens van OpenCode over zijn chats zitten er niet in: Buddy kon de inloggegevens van OpenCode er niet uit halen.</string>
-    <string name="backup_opencode_kept">De gegevens van OpenCode over zijn chats zijn niet hersteld: Buddy kon de inloggegevens er niet uit halen. Installeer OpenCode en herstel dan opnieuw.</string>
-    <string name="backup_opencode_not_restored">De gegevens van OpenCode over zijn chats zijn niet hersteld: Buddy kon de inloggegevens er niet uit halen en tegelijk die van deze telefoon houden.</string>
+    <string name="backup_opencode_left_out">De gegevens van OpenCode over zijn chats zitten er niet in: BestBuddy kon de inloggegevens van OpenCode er niet uit halen.</string>
+    <string name="backup_opencode_kept">De gegevens van OpenCode over zijn chats zijn niet hersteld: BestBuddy kon de inloggegevens er niet uit halen. Installeer OpenCode en herstel dan opnieuw.</string>
+    <string name="backup_opencode_not_restored">De gegevens van OpenCode over zijn chats zijn niet hersteld: BestBuddy kon de inloggegevens er niet uit halen en tegelijk die van deze telefoon houden.</string>
     <string name="storage_title">Opslag</string>
-    <string name="storage_row">Wat Buddy op deze telefoon bewaart en wat je kunt vrijmaken</string>
-    <string name="storage_uses">Buddy gebruikt %1$s</string>
+    <string name="storage_row">Wat BestBuddy op deze telefoon bewaart en wat je kunt vrijmaken</string>
+    <string name="storage_uses">BestBuddy gebruikt %1$s</string>
     <string name="storage_free">%1$s vrij op de telefoon</string>
     <string name="storage_measuring">Meten… tot nu toe %1$s</string>
     <string name="storage_measuring_short">Meten…</string>
@@ -2656,19 +2656,19 @@
     <string name="storage_caches">Downloadcaches</string>
     <string name="storage_caches_info">Downloads van npm en pip. Ze worden opnieuw gedownload als dat nodig is.</string>
     <string name="storage_tmp">Tijdelijke Linux-bestanden</string>
-    <string name="storage_tmp_info">/tmp in Buddy\'s Linux</string>
+    <string name="storage_tmp_info">/tmp in BestBuddy\'s Linux</string>
     <string name="storage_steps">Stapafbeeldingen</string>
     <string name="storage_steps_info">Wat Stappen bekijken laat zien, voor de laatste 3 runs van elke chat</string>
     <string name="storage_backups">Back-ups</string>
     <plurals name="storage_backups_count">
-        <item quantity="one">%1$d back-up in Downloads/Buddy, hierboven niet meegeteld</item>
-        <item quantity="other">%1$d back-ups in Downloads/Buddy, hierboven niet meegeteld</item>
+        <item quantity="one">%1$d back-up in Downloads/BestBuddy, hierboven niet meegeteld</item>
+        <item quantity="other">%1$d back-ups in Downloads/BestBuddy, hierboven niet meegeteld</item>
     </plurals>
-    <string name="storage_backups_info">In Downloads/Buddy, gemaakt op deze telefoon</string>
+    <string name="storage_backups_info">In Downloads/BestBuddy, gemaakt op deze telefoon</string>
     <string name="storage_backup_delete">Deze back-up verwijderen?</string>
     <string name="storage_projects_info">Projecten en de eigen mappen van chats</string>
     <string name="storage_agent_info">Programma, instellingen en gesprekken</string>
-    <string name="storage_rest">Buddy\'s Linux en de rest</string>
+    <string name="storage_rest">BestBuddy\'s Linux en de rest</string>
     <string name="storage_rest_info">De app, zijn Linux, instellingen en alles wat hierboven niet staat. Wordt hier niet verwijderd.</string>
     <string name="storage_open">Openen</string>
     <string name="storage_clear">Legen</string>
@@ -2724,7 +2724,7 @@
     <string name="auto_state_no_time">aan zijn limiet, geen tijd opgegeven</string>
     <string name="auto_state_not_set_up">niet ingesteld</string>
     <string name="auto_sheet_title">Agents van Auto</string>
-    <string name="auto_sheet_footer">De tijden komen uit het eigen bericht van elke agent. Een agent zonder tijd wordt elk uur opnieuw geprobeerd zolang Buddy wacht.</string>
+    <string name="auto_sheet_footer">De tijden komen uit het eigen bericht van elke agent. Een agent zonder tijd wordt elk uur opnieuw geprobeerd zolang BestBuddy wacht.</string>
     <string name="auto_untick_running">%1$s maakt af waar het mee bezig is. Je volgende bericht gaat naar %2$s.</string>
     <string name="auto_untick_running_none">%1$s maakt af waar het mee bezig is. Vink een andere agent aan voor je volgende bericht.</string>
     <string name="auto_pick_model">Toch een model kiezen</string>
@@ -2732,11 +2732,11 @@
     <string name="auto_chip_waiting">Auto · wacht</string>
     <string name="auto_note_before">Auto: %1$s zit aan zijn limiet, terug over ongeveer %2$s. Verder met %3$s.</string>
     <string name="auto_note_before_no_time">Auto: %1$s zit aan zijn limiet. Verder met %2$s.</string>
-    <string name="auto_note_all_out">Auto: alle gratis agents zitten aan hun limiet. %1$s is over ongeveer %2$s terug, en Buddy gaat dan daarmee verder.</string>
-    <string name="auto_note_all_out_mixed">Auto: alle gratis agents zitten aan hun limiet. %1$s is over ongeveer %2$s terug, en Buddy probeert de andere elk uur. Het gaat verder met de eerste die terug is.</string>
-    <string name="auto_note_all_out_hourly">Auto: alle gratis agents zitten aan hun limiet. Geen enkele gaf een tijd, dus Buddy probeert ze elk uur en gaat verder met de eerste die terug is.</string>
+    <string name="auto_note_all_out">Auto: alle gratis agents zitten aan hun limiet. %1$s is over ongeveer %2$s terug, en BestBuddy gaat dan daarmee verder.</string>
+    <string name="auto_note_all_out_mixed">Auto: alle gratis agents zitten aan hun limiet. %1$s is over ongeveer %2$s terug, en BestBuddy probeert de andere elk uur. Het gaat verder met de eerste die terug is.</string>
+    <string name="auto_note_all_out_hourly">Auto: alle gratis agents zitten aan hun limiet. Geen enkele gaf een tijd, dus BestBuddy probeert ze elk uur en gaat verder met de eerste die terug is.</string>
     <string name="auto_note_busy">Auto: %1$s is nu overbelast. Verder met %2$s.</string>
-    <string name="auto_note_all_busy">Auto: alle gratis agents zijn nu overbelast of aan hun limiet. Buddy probeert het elke minuut opnieuw en gaat verder met de eerste die antwoordt.</string>
+    <string name="auto_note_all_busy">Auto: alle gratis agents zijn nu overbelast of aan hun limiet. BestBuddy probeert het elke minuut opnieuw en gaat verder met de eerste die antwoordt.</string>
     <string name="auto_waiting_card">Auto wacht op een gratis agent.</string>
     <string name="auto_last_tried">Laatst geprobeerd: %1$s.</string>
     <string name="auto_stop_waiting">Niet meer wachten</string>
@@ -2755,10 +2755,10 @@
     <string name="account_tagline_muse">Gebruikt je Meta-account of een API-sleutel</string>
     <string name="models_default_vibe">Standaardmodel van Vibe</string>
     <string name="models_default_muse">Standaardmodel van Muse Code</string>
-    <string name="setup_step_signin_vibe">Met je Mistral-account, of een Mistral-API-sleutel geplakt in Buddy. Het gratis abonnement van Mistral werkt ook.</string>
-    <string name="setup_step_signin_muse">Met je Meta-account (je browser opent; bevestig daar de code) of een Meta-API-sleutel die je in Buddy plakt.</string>
-    <string name="setup_step_install_vibe">Buddy downloadt zijn eigen kleine Linux en %1$s (ongeveer 180 MB met Python).</string>
-    <string name="setup_step_install_muse">Buddy downloadt zijn eigen kleine Linux en %1$s van Meta (ongeveer 420 MB).</string>
+    <string name="setup_step_signin_vibe">Met je Mistral-account, of een Mistral-API-sleutel geplakt in BestBuddy. Het gratis abonnement van Mistral werkt ook.</string>
+    <string name="setup_step_signin_muse">Met je Meta-account (je browser opent; bevestig daar de code) of een Meta-API-sleutel die je in BestBuddy plakt.</string>
+    <string name="setup_step_install_vibe">BestBuddy downloadt zijn eigen kleine Linux en %1$s (ongeveer 180 MB met Python).</string>
+    <string name="setup_step_install_muse">BestBuddy downloadt zijn eigen kleine Linux en %1$s van Meta (ongeveer 420 MB).</string>
     <string name="agents_on_vibe">Met je Mistral-API-sleutel</string>
     <string name="agents_on_mistral">Met je Mistral-account</string>
     <string name="agents_on_muse">Met je Meta-account</string>
@@ -2769,36 +2769,36 @@
     <string name="onboarding_brain_vibe">Gebruikt je Mistral-account of een API-sleutel (het gratis abonnement van Mistral werkt ook).</string>
     <string name="onboarding_brain_muse">Gebruikt je Meta-account of een Meta-API-sleutel.</string>
     <string name="onboarding_agent_sign_in_vibe">Log in met je Mistral-account of plak een Mistral-API-sleutel.</string>
-    <string name="onboarding_agent_sign_in_muse">Log in met je Meta-account: je browser opent; bevestig daar de code en Buddy komt vanzelf terug. Een Meta-API-sleutel werkt ook.</string>
-    <string name="onboarding_agent_download_vibe">Downloadt eenmalig ongeveer 180 MB (Buddy\'s Linux, Python en Mistral Vibe).</string>
-    <string name="onboarding_agent_download_muse">Downloadt eenmalig ongeveer 420 MB (Buddy\'s Linux en Muse Code van Meta).</string>
-    <string name="signin_install_sub_vibe">Draait Mistral Vibe in Buddy met je Mistral-API-sleutel (het gratis abonnement van Mistral werkt ook).</string>
-    <string name="signin_install_sub_muse">Draait Muse Code van Meta in Buddy met je Meta-account of een Meta-API-sleutel.</string>
-    <string name="signin_install_size_vibe">Downloadt eenmalig ongeveer 180 MB: Buddy\'s Linux, Python en Mistral Vibe. Geïnstalleerd neemt het ongeveer 600 MB in beslag. Gebruik wifi als dat kan.</string>
-    <string name="signin_install_size_muse">Downloadt eenmalig ongeveer 420 MB: Buddy\'s Linux en Muse Code van Meta. Gebruik wifi als dat kan.</string>
+    <string name="onboarding_agent_sign_in_muse">Log in met je Meta-account: je browser opent; bevestig daar de code en BestBuddy komt vanzelf terug. Een Meta-API-sleutel werkt ook.</string>
+    <string name="onboarding_agent_download_vibe">Downloadt eenmalig ongeveer 180 MB (BestBuddy\'s Linux, Python en Mistral Vibe).</string>
+    <string name="onboarding_agent_download_muse">Downloadt eenmalig ongeveer 420 MB (BestBuddy\'s Linux en Muse Code van Meta).</string>
+    <string name="signin_install_sub_vibe">Draait Mistral Vibe in BestBuddy met je Mistral-API-sleutel (het gratis abonnement van Mistral werkt ook).</string>
+    <string name="signin_install_sub_muse">Draait Muse Code van Meta in BestBuddy met je Meta-account of een Meta-API-sleutel.</string>
+    <string name="signin_install_size_vibe">Downloadt eenmalig ongeveer 180 MB: BestBuddy\'s Linux, Python en Mistral Vibe. Geïnstalleerd neemt het ongeveer 600 MB in beslag. Gebruik wifi als dat kan.</string>
+    <string name="signin_install_size_muse">Downloadt eenmalig ongeveer 420 MB: BestBuddy\'s Linux en Muse Code van Meta. Gebruik wifi als dat kan.</string>
     <string name="signin_title_vibe">Inloggen bij Mistral Vibe</string>
-    <string name="signin_sub_vibe">Gebruik je Mistral-account: de browser opent, je logt in en Buddy haalt zelf een API-sleutel voor Vibe op. Of plak een sleutel die je hebt gemaakt. Het gratis abonnement van Mistral werkt ook.</string>
-    <string name="signin_remote_vibe">Open de link hieronder op een willekeurig apparaat en log in bij je Mistral-account. Buddy maakt het vanzelf af.</string>
-    <string name="signin_approve_vibe">Log op de pagina in bij je Mistral-account. Buddy haalt de sleutel op en komt vanzelf terug.</string>
+    <string name="signin_sub_vibe">Gebruik je Mistral-account: de browser opent, je logt in en BestBuddy haalt zelf een API-sleutel voor Vibe op. Of plak een sleutel die je hebt gemaakt. Het gratis abonnement van Mistral werkt ook.</string>
+    <string name="signin_remote_vibe">Open de link hieronder op een willekeurig apparaat en log in bij je Mistral-account. BestBuddy maakt het vanzelf af.</string>
+    <string name="signin_approve_vibe">Log op de pagina in bij je Mistral-account. BestBuddy haalt de sleutel op en komt vanzelf terug.</string>
     <string name="signin_with_mistral">Inloggen met Mistral</string>
     <string name="signin_title_muse">Inloggen bij Muse Code</string>
-    <string name="signin_sub_muse">Gebruik je Meta-account: je browser opent met een code; bevestig die daar en Buddy komt vanzelf terug. Of plak een Meta-API-sleutel.</string>
+    <string name="signin_sub_muse">Gebruik je Meta-account: je browser opent met een code; bevestig die daar en BestBuddy komt vanzelf terug. Of plak een Meta-API-sleutel.</string>
     <string name="signin_with_meta">Inloggen met Meta</string>
     <string name="signin_key_add">Een API-sleutel toevoegen</string>
     <string name="signin_key_change">Een andere sleutel gebruiken</string>
-    <string name="signin_remote_muse">Open op een willekeurig apparaat de link hieronder, log in bij je Meta-account en bevestig de code. Buddy maakt het zelf af.</string>
+    <string name="signin_remote_muse">Open op een willekeurig apparaat de link hieronder, log in bij je Meta-account en bevestig de code. BestBuddy maakt het zelf af.</string>
     <string name="signin_key_title_vibe">Mistral-API-sleutel</string>
     <string name="signin_key_title_muse">Meta-API-sleutel</string>
-    <string name="signin_key_info_vibe">Maak een sleutel op de pagina die ‘Sleutel halen’ opent, kopieer hem en plak hem hier. Hij blijft in Buddy\'s Linux, in het eigen bestand van Vibe (~/.vibe/.env).</string>
-    <string name="signin_key_info_muse">Maak een sleutel op de pagina die ‘Sleutel halen’ opent (dev.meta.ai), kopieer hem en plak hem hier. Muse Code bewaart hem in Buddy\'s Linux (~/.config/muse/auth.json).</string>
+    <string name="signin_key_info_vibe">Maak een sleutel op de pagina die ‘Sleutel halen’ opent, kopieer hem en plak hem hier. Hij blijft in BestBuddy\'s Linux, in het eigen bestand van Vibe (~/.vibe/.env).</string>
+    <string name="signin_key_info_muse">Maak een sleutel op de pagina die ‘Sleutel halen’ opent (dev.meta.ai), kopieer hem en plak hem hier. Muse Code bewaart hem in BestBuddy\'s Linux (~/.config/muse/auth.json).</string>
     <string name="signin_key_get">Sleutel halen</string>
     <string name="signin_key_hint">Plak de sleutel</string>
     <string name="signin_key_wrong">Dat lijkt geen sleutel. Plak de hele sleutel, zonder spaties.</string>
     <string name="signin_key_busy">Rond het inloggen eerst af of annuleer het, en sla dan de sleutel op.</string>
     <string name="signin_key_failed">De sleutel is niet opgeslagen:\n%1$s</string>
-    <string name="signin_key_timeout">Het duurde langer dan een minuut, dus Buddy heeft het gestopt.</string>
+    <string name="signin_key_timeout">Het duurde langer dan een minuut, dus BestBuddy heeft het gestopt.</string>
     <string name="signin_key_saved_vibe">Draait op je Mistral-API-sleutel. Wat het kost hangt af van het abonnement van die sleutel bij Mistral.</string>
-    <string name="signin_vibe_account">Ingelogd met je Mistral-account: Buddy kreeg daarmee een API-sleutel voor Vibe. Wat het kost hangt af van je abonnement bij Mistral.</string>
+    <string name="signin_vibe_account">Ingelogd met je Mistral-account: BestBuddy kreeg daarmee een API-sleutel voor Vibe. Wat het kost hangt af van je abonnement bij Mistral.</string>
     <string name="signin_key_saved_muse">Draait op de Meta-API-sleutel die je hebt toegevoegd.</string>
     <string name="signin_muse_account">Draait op je Meta-account.</string>
 </resources>

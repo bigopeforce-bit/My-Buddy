@@ -4,7 +4,7 @@ Thanks for helping. Bug reports, ideas, translation fixes and code are all welco
 
 ## Reporting a bug
 
-Open an [issue](https://github.com/ghorbelhamdi/buddy-android/issues/new/choose) with the bug form. The most useful details are your phone and Android version, the agent and model (Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi), what you asked, and what happened instead. A screenshot of the chat (open its "N tool calls" line) usually shows where it went wrong.
+Open an [issue](https://github.com/bigopeforce-bit/My-Buddy/issues/new/choose) with the bug form. The most useful details are your phone and Android version, the agent and model (Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi), what you asked, and what happened instead. A screenshot of the chat (open its "N tool calls" line) usually shows where it went wrong.
 
 Found a way for an agent to act without your approval, or to approve for you? Please don't post it publicly: see [SECURITY.md](SECURITY.md).
 

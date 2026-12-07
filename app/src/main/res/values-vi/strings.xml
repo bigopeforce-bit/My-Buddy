@@ -415,7 +415,7 @@
     <string name="card_label_from">%1$s · TỪ %2$s</string>
     <string name="outside_terminal">Terminal của điện thoại này</string>
     <string name="outside_computer">Một máy tính</string>
-    <string name="monitor_outside">Ngoài Buddy</string>
+    <string name="monitor_outside">Ngoài BestBuddy</string>
     <string name="monitor_outside_hidden">Trên màn hình ẩn riêng · bước cuối %1$s</string>
     <string name="monitor_outside_screen">Trên màn hình của bạn · bước cuối %1$s</string>
     <string name="monitor_outside_bring">Đưa lên màn hình của tôi</string>
@@ -714,7 +714,7 @@
     <string name="chat_edited">đã sửa</string>
     <string name="setup_voice_pause">Ngừng nghe sau khoảng lặng</string>
     <string name="setup_voice_auto">Tự động</string>
-    <string name="setup_voice_pause_info">Buddy dừng và gửi khi những từ đã nghe không thay đổi trong khoảng đó, kể cả khi có nhạc hay tiếng xe xung quanh. Tự động: công cụ giọng nói quyết định và chờ lúc yên tĩnh.</string>
+    <string name="setup_voice_pause_info">BestBuddy dừng và gửi khi những từ đã nghe không thay đổi trong khoảng đó, kể cả khi có nhạc hay tiếng xe xung quanh. Tự động: công cụ giọng nói quyết định và chờ lúc yên tĩnh.</string>
     <string name="setup_voice_max">Ghi âm dài nhất</string>
     <string name="setup_voice_no_limit">Không giới hạn</string>
     <string name="chat_copy_whole_reply">Sao chép toàn bộ câu trả lời</string>
@@ -731,16 +731,16 @@
     <string name="hub_continuing">Đang tiếp tục một phiên %1$s trước đó. Nếu phiên đó vẫn mở trong terminal, hãy đóng nó ở đó trước.</string>
     <string name="hub_still_working_attachments">Cuộc trò chuyện này vẫn đang làm việc. Hãy gửi tệp đính kèm khi nó xong.</string>
     <string name="hub_service_off">%1$s đang tắt (Cài đặt → Tác nhân và mô hình). Hãy bật lại, hoặc chọn mô hình khác cho cuộc trò chuyện này.</string>
-    <string name="hub_accessibility_dead">Dịch vụ hỗ trợ tiếp cận của Buddy không chạy dù đang bật: Android đã dừng Buddy và không khởi động lại dịch vụ, nên các tác nhân không dùng được điện thoại. Hãy tắt rồi bật lại Buddy trong Cài đặt Android → Hỗ trợ tiếp cận. Để không lặp lại: cho phép Buddy tự khởi động trong cài đặt ứng dụng của điện thoại nếu có, và cấp micrô “Trong khi dùng ứng dụng”, không phải “Chỉ lần này”.</string>
-    <string name="hub_accessibility_off">Dịch vụ hỗ trợ tiếp cận của Buddy đang tắt, nên các tác nhân không dùng được điện thoại. Hãy bật Buddy trong Cài đặt Android → Hỗ trợ tiếp cận.</string>
-    <string name="voice_mic_while_using">Hãy chọn “Trong khi dùng ứng dụng”: với “Chỉ lần này”, Android dừng Buddy một phút sau khi bạn rời khỏi nó, kể cả giữa chừng một tác vụ.</string>
+    <string name="hub_accessibility_dead">Dịch vụ hỗ trợ tiếp cận của BestBuddy không chạy dù đang bật: Android đã dừng BestBuddy và không khởi động lại dịch vụ, nên các tác nhân không dùng được điện thoại. Hãy tắt rồi bật lại BestBuddy trong Cài đặt Android → Hỗ trợ tiếp cận. Để không lặp lại: cho phép BestBuddy tự khởi động trong cài đặt ứng dụng của điện thoại nếu có, và cấp micrô “Trong khi dùng ứng dụng”, không phải “Chỉ lần này”.</string>
+    <string name="hub_accessibility_off">Dịch vụ hỗ trợ tiếp cận của BestBuddy đang tắt, nên các tác nhân không dùng được điện thoại. Hãy bật BestBuddy trong Cài đặt Android → Hỗ trợ tiếp cận.</string>
+    <string name="voice_mic_while_using">Hãy chọn “Trong khi dùng ứng dụng”: với “Chỉ lần này”, Android dừng BestBuddy một phút sau khi bạn rời khỏi nó, kể cả giữa chừng một tác vụ.</string>
     <!-- Status right after a message is sent, until the agent's first step. -->
     <string name="hub_thinking">Đang suy nghĩ…</string>
     <string name="hub_still_waiting">Vẫn đang chờ mô hình trả lời…</string>
     <string name="hub_still_reading_local">Vẫn đang đọc… Mô hình chạy trên máy tính của bạn có thể mất vài phút, nhất là cho câu trả lời đầu tiên.</string>
     <!-- "the top of the chat" = the model chip under the chat title. -->
     <string name="hub_no_answer">Mô hình không trả lời. Có thể nó đang bận: hãy thử lại, hoặc chọn mô hình khác ở đầu cuộc trò chuyện.</string>
-    <string name="hub_helper_gone">Lần chạy này đã bị ngắt: trình trợ giúp chạy tác nhân trong Linux của Buddy đã dừng. Hãy gửi lại tin nhắn của bạn.</string>
+    <string name="hub_helper_gone">Lần chạy này đã bị ngắt: trình trợ giúp chạy tác nhân trong Linux của BestBuddy đã dừng. Hãy gửi lại tin nhắn của bạn.</string>
     <string name="hub_helper_killed">Android đã kết thúc các tiến trình của tác nhân. Một số điện thoại dừng tiến trình nền của ứng dụng khi có quá nhiều, ví dụ với nhiều tác nhân phụ. Để chúng tiếp tục chạy: Cài đặt → Hệ thống → Tùy chọn cho nhà phát triển → Tắt các hạn chế đối với tiến trình con.</string>
     <!-- After picking a model for the chat. %1$s = model name. -->
     <string name="hub_model_set">Mô hình: %1$s</string>
@@ -1292,7 +1292,7 @@
     <string name="setup_custom_colour">Màu tùy chỉnh</string>
     <string name="setup_mirror">Máy chủ tải xuống</string>
     <string name="setup_mirror_default">Mặc định</string>
-    <string name="setup_mirror_info">Nơi tải Linux của Buddy, các gói của nó và những tác nhân cài bằng npm (Codex, OpenCode). Hãy để Mặc định, trừ khi việc cài đặt ở chỗ bạn bị lỗi hoặc rất chậm. Khi dùng máy chủ khác, Linux của Buddy cũng dùng máy chủ DNS của chính mạng bạn.</string>
+    <string name="setup_mirror_info">Nơi tải Linux của BestBuddy, các gói của nó và những tác nhân cài bằng npm (Codex, OpenCode). Hãy để Mặc định, trừ khi việc cài đặt ở chỗ bạn bị lỗi hoặc rất chậm. Khi dùng máy chủ khác, Linux của BestBuddy cũng dùng máy chủ DNS của chính mạng bạn.</string>
     <string name="setup_mirror_default_sub">Máy chủ của chính Alpine và npm</string>
     <string name="setup_mirror_china">Trung Quốc đại lục</string>
     <string name="setup_mirror_russia">Nga</string>
@@ -1344,14 +1344,14 @@
     <string name="setup_tailnet_no_address">Tailscale chưa kết nối trên điện thoại này, nên máy tính hiện không truy cập được.</string>
     <string name="setup_tailnet_computer">Máy tính %1$d</string>
     <string name="setup_tailnet_pair_info">Trên máy tính, khi đã bật Tailscale, chạy lệnh này trong terminal. Điện thoại này sẽ hỏi bạn có đồng ý không, và Claude Code trên máy tính nhận công cụ điện thoại với khóa riêng.</string>
-    <string name="tools_card_pair">Ghép nối máy tính “%1$s” (Tailscale %2$s)? Máy tính sẽ nhận công cụ điện thoại của Buddy với khóa riêng, bạn có thể xóa khóa trong Cài đặt.</string>
+    <string name="tools_card_pair">Ghép nối máy tính “%1$s” (Tailscale %2$s)? Máy tính sẽ nhận công cụ điện thoại của BestBuddy với khóa riêng, bạn có thể xóa khóa trong Cài đặt.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Giọng nói</string>
-    <string name="setup_assist">Khi Buddy là trợ lý của điện thoại</string>
-    <string name="setup_assist_info">Chọn Buddy trong Cài đặt Android → Ứng dụng → Ứng dụng mặc định → Ứng dụng trợ lý kỹ thuật số. Nhấn giữ nút nguồn sẽ mở Buddy: Nói gửi một yêu cầu, Giọng nói trực tiếp bắt đầu cuộc trò chuyện bằng giọng (cần đăng nhập Codex; nếu không thì là Nói).</string>
+    <string name="setup_assist">Khi BestBuddy là trợ lý của điện thoại</string>
+    <string name="setup_assist_info">Chọn BestBuddy trong Cài đặt Android → Ứng dụng → Ứng dụng mặc định → Ứng dụng trợ lý kỹ thuật số. Nhấn giữ nút nguồn sẽ mở BestBuddy: Nói gửi một yêu cầu, Giọng nói trực tiếp bắt đầu cuộc trò chuyện bằng giọng (cần đăng nhập Codex; nếu không thì là Nói).</string>
     <string name="setup_assist_unlocked">Chỉ khi điện thoại đã mở khóa</string>
-    <string name="setup_assist_unlocked_info">Nhấn giữ nút nguồn sẽ không làm gì trên màn hình khóa hoặc khi máy đang ở chế độ chờ. Nút giọng nói của tai nghe hoặc xe Bluetooth vẫn mở Buddy.</string>
+    <string name="setup_assist_unlocked_info">Nhấn giữ nút nguồn sẽ không làm gì trên màn hình khóa hoặc khi máy đang ở chế độ chờ. Nút giọng nói của tai nghe hoặc xe Bluetooth vẫn mở BestBuddy.</string>
     <string name="setup_live_agent">Giọng nói trực tiếp dùng</string>
     <string name="setup_live_agent_default">Mặc định</string>
     <string name="setup_live_agent_info">Giọng nói trực tiếp khi giữ bong bóng hoặc nút nguồn sẽ mở cuộc trò chuyện mới với tác tử này. Mặc định là tác tử mặc định của bạn (hiện là %1$s).</string>
@@ -1363,9 +1363,9 @@
     <string name="setup_voice_input_claude">Tính năng đọc chính tả của Claude Code bằng gói Claude của bạn: rất chính xác. Hỗ trợ tiếng Anh, Pháp, Đức, Tây Ban Nha, Ý, Bồ Đào Nha, Hà Lan, Thổ Nhĩ Kỳ, Nga, Nhật và nhiều thứ tiếng khác, nhưng không có tiếng Ả Rập: với tiếng Ả Rập, BestBuddy dùng trình nhận dạng của điện thoại. Chữ sẽ hiện khi bạn ngừng nói.</string>
     <string name="setup_voice_input_chatgpt">Giọng nói ChatGPT qua Codex, bằng gói ChatGPT của bạn. Hiểu mọi ngôn ngữ, kể cả khi trộn trong một câu. Chỉ lời bạn nói được dùng: câu trả lời bằng giọng của ChatGPT bị tắt tiếng và nó không chạy được gì.</string>
     <string name="setup_voice_input_phone">Nhận dạng giọng nói của điện thoại (Google trên hầu hết điện thoại). Chữ hiện ngay khi bạn nói; tự nhận ra bạn đang nói ngôn ngữ nào trong các ngôn ngữ của bạn.</string>
-    <string name="setup_voice_input_parakeet">Mô hình giọng nói Parakeet của NVIDIA, chạy ngay trên điện thoại này: miễn phí, và những gì bạn nói không bao giờ rời khỏi điện thoại. Rất chính xác với tiếng Anh và 24 ngôn ngữ châu Âu khác, tự nhận ra bạn đang nói tiếng nào. Không dùng cho tiếng Ả Rập, Thổ Nhĩ Kỳ hay Nhật: với các tiếng này, Buddy dùng trình nhận dạng của điện thoại. Chữ sẽ hiện khi bạn ngừng nói.</string>
+    <string name="setup_voice_input_parakeet">Mô hình giọng nói Parakeet của NVIDIA, chạy ngay trên điện thoại này: miễn phí, và những gì bạn nói không bao giờ rời khỏi điện thoại. Rất chính xác với tiếng Anh và 24 ngôn ngữ châu Âu khác, tự nhận ra bạn đang nói tiếng nào. Không dùng cho tiếng Ả Rập, Thổ Nhĩ Kỳ hay Nhật: với các tiếng này, BestBuddy dùng trình nhận dạng của điện thoại. Chữ sẽ hiện khi bạn ngừng nói.</string>
     <string name="parakeet_low_memory">Điện thoại này có %1$s bộ nhớ. Parakeet dùng khoảng 1,2 GB trong lúc được tải: từ khi mở một cuộc trò chuyện hoặc bong bóng cho đến 5 phút sau lần dùng cuối. Vì vậy Android có thể đóng nó.</string>
-    <string name="parakeet_source">Mô hình giọng nói của NVIDIA (CC BY 4.0), từ Hugging Face. Chạy bằng sherpa-onnx %1$s (Apache-2.0) và ONNX Runtime (MIT), từ bản phát hành của sherpa-onnx trên GitHub. Buddy kiểm tra mỗi lần tải bằng mã checksum.</string>
+    <string name="parakeet_source">Mô hình giọng nói của NVIDIA (CC BY 4.0), từ Hugging Face. Chạy bằng sherpa-onnx %1$s (Apache-2.0) và ONNX Runtime (MIT), từ bản phát hành của sherpa-onnx trên GitHub. BestBuddy kiểm tra mỗi lần tải bằng mã checksum.</string>
     <string name="setup_voice_output">Đọc câu trả lời</string>
     <string name="setup_voice_output_chatgpt">Câu trả lời được đọc bằng giọng tự nhiên của ChatGPT (gói ChatGPT của bạn, qua Codex). Việc này tính vào hạn mức giọng nói ChatGPT của bạn; nếu không dùng được, giọng của điện thoại sẽ đọc thay.</string>
     <string name="setup_voice_output_phone">Giọng đọc văn bản của điện thoại, theo ngôn ngữ của câu trả lời.</string>
@@ -1373,15 +1373,15 @@
     <string name="voice_elevenlabs_sign_in">Đăng nhập ElevenLabs</string>
     <string name="voice_elevenlabs_signed_in">Đã đăng nhập ElevenLabs</string>
     <string name="voice_elevenlabs_cancel">Hủy đăng nhập</string>
-    <string name="voice_elevenlabs_signing_in">Trang ElevenLabs mở ra: phê duyệt ở đó rồi quay lại. Khóa được tạo nằm trong bộ nhớ mã hóa của Buddy.</string>
+    <string name="voice_elevenlabs_signing_in">Trang ElevenLabs mở ra: phê duyệt ở đó rồi quay lại. Khóa được tạo nằm trong bộ nhớ mã hóa của BestBuddy.</string>
     <string name="voice_elevenlabs_not_signed_in">Chưa đăng nhập ElevenLabs</string>
     <string name="voice_elevenlabs_paste_key">Dán khóa thay vào đó</string>
-    <string name="voice_elevenlabs_paste_info">Một khóa API từ elevenlabs.io → Developers → API keys. Buddy giữ nó được mã hóa, ngoài tầm với của các tác tử.</string>
+    <string name="voice_elevenlabs_paste_info">Một khóa API từ elevenlabs.io → Developers → API keys. BestBuddy giữ nó được mã hóa, ngoài tầm với của các tác tử.</string>
     <string name="voice_elevenlabs_save_key">Lưu khóa</string>
     <string name="voice_elevenlabs_voice">Giọng ElevenLabs</string>
     <string name="voice_elevenlabs_pick">Chọn giọng</string>
     <string name="voice_elevenlabs_sign_out">Đăng xuất ElevenLabs</string>
-    <string name="voice_elevenlabs_sign_out_info">Buddy quên khóa. Bản thân khóa vẫn ở trong tài khoản ElevenLabs của bạn cho đến khi bạn xóa nó ở đó.</string>
+    <string name="voice_elevenlabs_sign_out_info">BestBuddy quên khóa. Bản thân khóa vẫn ở trong tài khoản ElevenLabs của bạn cho đến khi bạn xóa nó ở đó.</string>
     <string name="voice_elevenlabs_failed">ElevenLabs không đọc được nội dung này: %1$s</string>
     <!-- Spoken aloud to preview the chosen ChatGPT voice. Mixing two languages is on purpose (it shows the voice switches languages): keep a greeting in another language. -->
     <string name="setup_voice_sample">Bonjour ! Xin chào, mình là BestBuddy. Giọng mình nghe thế này đây.</string>
@@ -1442,8 +1442,8 @@
     <string name="setup_chat_bubble">Bong bóng trò chuyện</string>
     <!-- ✕ is the close target that appears while dragging the bubble. -->
     <string name="setup_chat_bubble_info">Nổi trên các ứng dụng khác. Kéo nó vào dấu ✕ để ẩn; thẻ duyệt vẫn bật lên khi agent cần bạn đồng ý.</string>
-    <string name="setup_bubble_hide_in_app">Ẩn khi Buddy đang mở</string>
-    <string name="setup_bubble_hide_in_app_info">Không có bong bóng trên các màn hình của chính Buddy. Nó vẫn hiện ở đó khi có thẻ duyệt hoặc câu hỏi, và trở lại khi bạn rời Buddy.</string>
+    <string name="setup_bubble_hide_in_app">Ẩn khi BestBuddy đang mở</string>
+    <string name="setup_bubble_hide_in_app_info">Không có bong bóng trên các màn hình của chính BestBuddy. Nó vẫn hiện ở đó khi có thẻ duyệt hoặc câu hỏi, và trở lại khi bạn rời BestBuddy.</string>
     <!-- Setting: what a tap on the floating bubble does. Title above three short choices. -->
     <string name="setup_tap_action">Khi nhấn bong bóng</string>
     <!-- Choice: a tap opens the floating chat panel. Keep it short (it shares a row with two more). -->
@@ -1514,7 +1514,7 @@
     <!-- %1$s = SHA-256 checksum of the download. -->
     <string name="linux_download_corrupt">Tệp Alpine tải về bị hỏng (sha256 %1$s)</string>
     <string name="linux_move_failed">Không di chuyển được Alpine vào đúng chỗ</string>
-    <string name="linux_install_busy">Một lượt cài đặt khác vẫn đang chạy trong Linux của Buddy (ví dụ Chromium cho trình duyệt nền, hoặc công cụ của một agent). Hãy thử lại khi nó xong.</string>
+    <string name="linux_install_busy">Một lượt cài đặt khác vẫn đang chạy trong Linux của BestBuddy (ví dụ Chromium cho trình duyệt nền, hoặc công cụ của một agent). Hãy thử lại khi nó xong.</string>
     <!-- %1$d = HTTP status code, e.g. 404. -->
     <string name="linux_download_failed_http">Tải về thất bại: HTTP %1$d</string>
     <!-- %1$s = a file path inside the downloaded archive. -->
@@ -2091,34 +2091,34 @@
     <string name="background_title">Chế độ nền</string>
     <string name="background_row">Agent làm việc trên màn hình riêng trong khi bạn dùng điện thoại</string>
     <string name="background_intro">Ở chế độ nền, agent làm việc trên một màn hình riêng mà bạn không nhìn thấy. Màn hình, bàn phím và nút Quay lại vẫn là của bạn, và agent vẫn chạy tiếp khi điện thoại đã khóa.</string>
-    <string name="background_how">Android chỉ cho phép tính năng Gỡ lỗi qua Wi-Fi tạo màn hình như vậy, nên Buddy ghép nối với tính năng này một lần, ngay trên điện thoại này. Không cần máy tính.</string>
-    <string name="background_step1">1. Nhấn Thiết lập. Buddy mở Tuỳ chọn cho nhà phát triển và tìm Gỡ lỗi qua Wi-Fi giúp bạn.</string>
-    <string name="background_step2">2. Buddy bật Gỡ lỗi qua Wi-Fi (phải đang kết nối Wi-Fi) và mở “Ghép nối thiết bị bằng mã ghép nối”.</string>
-    <string name="background_step3">3. Buddy đọc mã, ghép nối rồi đưa bạn về lại đây. Nếu bị dừng ở đâu đó, bạn tự làm bước ấy và Buddy sẽ làm tiếp.</string>
+    <string name="background_how">Android chỉ cho phép tính năng Gỡ lỗi qua Wi-Fi tạo màn hình như vậy, nên BestBuddy ghép nối với tính năng này một lần, ngay trên điện thoại này. Không cần máy tính.</string>
+    <string name="background_step1">1. Nhấn Thiết lập. BestBuddy mở Tuỳ chọn cho nhà phát triển và tìm Gỡ lỗi qua Wi-Fi giúp bạn.</string>
+    <string name="background_step2">2. BestBuddy bật Gỡ lỗi qua Wi-Fi (phải đang kết nối Wi-Fi) và mở “Ghép nối thiết bị bằng mã ghép nối”.</string>
+    <string name="background_step3">3. BestBuddy đọc mã, ghép nối rồi đưa bạn về lại đây. Nếu bị dừng ở đâu đó, bạn tự làm bước ấy và BestBuddy sẽ làm tiếp.</string>
     <string name="background_setup">Thiết lập</string>
     <string name="background_open_options">Mở Tuỳ chọn cho nhà phát triển</string>
-    <string name="background_installing">Đang tải adb cho Linux của Buddy…</string>
+    <string name="background_installing">Đang tải adb cho Linux của BestBuddy…</string>
     <string name="background_waiting">Đang chờ “Ghép nối thiết bị bằng mã ghép nối” trong Gỡ lỗi qua Wi-Fi…</string>
     <string name="background_pairing">Đang ghép nối…</string>
     <string name="background_starting">Đang khởi động trình trợ giúp…</string>
-    <string name="background_using_screen">Buddy đang dùng màn hình trong chốc lát…</string>
+    <string name="background_using_screen">BestBuddy đang dùng màn hình trong chốc lát…</string>
     <string name="background_ready">Sẵn sàng</string>
     <string name="background_ready_info">Bật cho từng cuộc trò chuyện: Tùy chọn trò chuyện → Làm việc ở chế độ nền.</string>
     <string name="background_paired">Đã ghép nối</string>
-    <string name="background_asleep">Trình trợ giúp chưa chạy. Nó sẽ khởi động cùng việc chạy nền đầu tiên, hoặc ngay bây giờ. Sau khi khởi động lại điện thoại, hãy nhấn Khởi động ngay: Buddy sẽ bật Gỡ lỗi qua Wi-Fi để làm việc đó (phải đang kết nối Wi-Fi).</string>
+    <string name="background_asleep">Trình trợ giúp chưa chạy. Nó sẽ khởi động cùng việc chạy nền đầu tiên, hoặc ngay bây giờ. Sau khi khởi động lại điện thoại, hãy nhấn Khởi động ngay: BestBuddy sẽ bật Gỡ lỗi qua Wi-Fi để làm việc đó (phải đang kết nối Wi-Fi).</string>
     <string name="background_start_now">Khởi động ngay</string>
     <string name="background_failed">Không thành công: %1$s</string>
-    <string name="background_needs_linux">Chế độ nền cần Linux của Buddy. Hãy cài một agent trước.</string>
+    <string name="background_needs_linux">Chế độ nền cần Linux của BestBuddy. Hãy cài một agent trước.</string>
     <string name="background_needs_dev">Hãy bật Tuỳ chọn cho nhà phát triển trước: Cài đặt → Giới thiệu về thiết bị → nhấn Số bản dựng 7 lần.</string>
-    <string name="background_needs_service">Hãy bật dịch vụ hỗ trợ tiếp cận của Buddy trước.</string>
-    <string name="background_no_dialog">Buddy không kịp thấy hộp thoại ghép nối. Hãy thử lại.</string>
+    <string name="background_needs_service">Hãy bật dịch vụ hỗ trợ tiếp cận của BestBuddy trước.</string>
+    <string name="background_no_dialog">BestBuddy không kịp thấy hộp thoại ghép nối. Hãy thử lại.</string>
     <string name="background_remove">Gỡ</string>
-    <string name="background_remove_text">Buddy sẽ quên ghép nối và dừng trình trợ giúp. Các cuộc trò chuyện lại làm việc trên màn hình thật.</string>
+    <string name="background_remove_text">BestBuddy sẽ quên ghép nối và dừng trình trợ giúp. Các cuộc trò chuyện lại làm việc trên màn hình thật.</string>
     <string name="background_default">Cuộc trò chuyện mới làm việc ở chế độ nền</string>
     <string name="background_default_info">Mỗi cuộc trò chuyện vẫn có công tắc riêng trong Tùy chọn trò chuyện.</string>
     <string name="background_restart">Khởi động lại sau khi điện thoại khởi động lại</string>
-    <string name="background_restart_info">Sau khi điện thoại khởi động lại, Buddy tự bật Gỡ lỗi qua Wi-Fi và khởi động trình trợ giúp, ngay khi điện thoại được mở khóa. Việc này cần Wi-Fi sau khi khởi động lại, trên mạng luôn cho phép Gỡ lỗi qua Wi-Fi. Nếu không được, hãy nhấn Khởi động ngay.</string>
-    <string name="background_restart_cant">Điện thoại này không cho Buddy tự bật Gỡ lỗi qua Wi-Fi, nên tính năng này không dùng được ở đây: sau khi khởi động lại, hãy nhấn Khởi động ngay.</string>
+    <string name="background_restart_info">Sau khi điện thoại khởi động lại, BestBuddy tự bật Gỡ lỗi qua Wi-Fi và khởi động trình trợ giúp, ngay khi điện thoại được mở khóa. Việc này cần Wi-Fi sau khi khởi động lại, trên mạng luôn cho phép Gỡ lỗi qua Wi-Fi. Nếu không được, hãy nhấn Khởi động ngay.</string>
+    <string name="background_restart_cant">Điện thoại này không cho BestBuddy tự bật Gỡ lỗi qua Wi-Fi, nên tính năng này không dùng được ở đây: sau khi khởi động lại, hãy nhấn Khởi động ngay.</string>
     <string name="chat_bg_connected">Đã kết nối</string>
     <string name="chat_bg_disconnected">Chưa kết nối</string>
     <string name="chat_bg_not_set_up">Chưa thiết lập</string>
@@ -2136,20 +2136,20 @@
     <string name="helper_stopped">Đã dừng</string>
     <string name="helper_of">Tác nhân phụ của “%1$s”</string>
     <string name="helper_this_chat">Cuộc trò chuyện này</string>
-    <string name="background_security">Gỡ lỗi qua Wi-Fi cho phép các thiết bị đã ghép nối điều khiển điện thoại này. Buddy chỉ ghép nối chính nó, ngay trên điện thoại này, và trình trợ giúp của nó chỉ nhận kết nối tại đây.</string>
+    <string name="background_security">Gỡ lỗi qua Wi-Fi cho phép các thiết bị đã ghép nối điều khiển điện thoại này. BestBuddy chỉ ghép nối chính nó, ngay trên điện thoại này, và trình trợ giúp của nó chỉ nhận kết nối tại đây.</string>
     <string name="background_brought">Đã chuyển sang màn hình của bạn: bước này cần bạn. Chế độ nền hiện đã tắt cho cuộc trò chuyện này.</string>
     <string name="chat_background">Làm việc ở chế độ nền</string>
     <string name="chat_background_info">Agent dùng một màn hình riêng, còn bạn vẫn dùng điện thoại như thường. Bước nào cần bạn, như đăng nhập, sẽ hiện trên màn hình của bạn.</string>
     <string name="background_preview">Màn hình chạy nền</string>
     <string name="background_show">Hiện trên màn hình của tôi</string>
-    <string name="background_usb_note">Buddy cũng bật Gỡ lỗi qua USB. Nhờ đó, trình trợ giúp vẫn chạy khi mất Wi-Fi và Android tắt Gỡ lỗi qua Wi-Fi. Hãy cứ để bật.</string>
+    <string name="background_usb_note">BestBuddy cũng bật Gỡ lỗi qua USB. Nhờ đó, trình trợ giúp vẫn chạy khi mất Wi-Fi và Android tắt Gỡ lỗi qua Wi-Fi. Hãy cứ để bật.</string>
     <string name="background_shell">Lệnh trên điện thoại</string>
     <string name="background_shell_switch">Agent được chạy lệnh trên điện thoại</string>
     <string name="background_shell_info">Trong các cuộc trò chuyện có công cụ Linux, agent có thể chạy lệnh ngay trên điện thoại, giống như “adb shell”: cài và mở ứng dụng, đổi cài đặt, đọc nhật ký và tệp. Một tin nhắn hoặc trang web mà nó đọc có thể tìm cách lừa nó chạy lệnh.</string>
     <string name="background_shell_ask">Hỏi trước mỗi lệnh</string>
     <string name="background_shell_ask_info">Thẻ duyệt sẽ hiện lệnh trước. Nếu không có thẻ này, không gì ngăn giữa một agent bị lừa và điện thoại của bạn: một lệnh thậm chí có thể nhấn vào thẻ duyệt.</string>
     <string name="background_install">Cài ứng dụng không cần hộp thoại của Android</string>
-    <string name="background_install_info">Ứng dụng từ Linux của Buddy được trình trợ giúp cài khi bạn đồng ý trên thẻ của chính Buddy. Trình cài đặt của Android không mở, nên thẻ đó là câu hỏi duy nhất. Bản cập nhật của chính Buddy cũng được cài theo cách này sau khi bạn nhấn Cập nhật. Trình trợ giúp phải đang chạy.</string>
+    <string name="background_install_info">Ứng dụng từ Linux của BestBuddy được trình trợ giúp cài khi bạn đồng ý trên thẻ của chính BestBuddy. Trình cài đặt của Android không mở, nên thẻ đó là câu hỏi duy nhất. Bản cập nhật của chính BestBuddy cũng được cài theo cách này sau khi bạn nhấn Cập nhật. Trình trợ giúp phải đang chạy.</string>
     <string name="tools_card_install">Cài trên điện thoại này, không cần hộp thoại của chính Android?\n\n%1$s</string>
     <string name="chat_shell_ask_info">Chỉ cho cuộc trò chuyện này: một thẻ phê duyệt hiện từng lệnh điện thoại trước. Khi tắt, không còn gì ngăn một tác tử bị lừa trong cuộc trò chuyện này với điện thoại của bạn. Các cuộc khác theo Cài đặt → Chế độ nền.</string>
     <string name="tools_card_shell">Chạy trên điện thoại:\n%1$s</string>
@@ -2300,8 +2300,8 @@
     <string name="setup_step_signin_others">%1$s là agent mặc định của bạn, nhưng các agent này đã sẵn sàng: %2$s. Đặt một trong số đó làm mặc định là BestBuddy chạy được ngay.</string>
     <string name="setup_switch_default">Đổi mặc định</string>
     <string name="setup_switch_default_title">Agent mặc định</string>
-    <string name="signin_api_key_on">%1$s chạy bằng các dịch vụ đã lưu trong Buddy: chọn mô hình trong bảng mô hình của cuộc trò chuyện, hoặc mặc định của nó trong Cài đặt → Tác nhân và mô hình.</string>
-    <string name="signin_api_key_on_plan">Các cuộc trò chuyện cũng có thể dùng mô hình của các dịch vụ đã lưu trong Buddy (chọn trong bảng mô hình của cuộc trò chuyện). Giọng nói và các tính năng khác của gói vẫn dùng gói của bạn.</string>
+    <string name="signin_api_key_on">%1$s chạy bằng các dịch vụ đã lưu trong BestBuddy: chọn mô hình trong bảng mô hình của cuộc trò chuyện, hoặc mặc định của nó trong Cài đặt → Tác nhân và mô hình.</string>
+    <string name="signin_api_key_on_plan">Các cuộc trò chuyện cũng có thể dùng mô hình của các dịch vụ đã lưu trong BestBuddy (chọn trong bảng mô hình của cuộc trò chuyện). Giọng nói và các tính năng khác của gói vẫn dùng gói của bạn.</string>
     <string name="fdroid_download_note">Các tệp này tải trực tiếp từ nhà phát triển, không phải từ F-Droid, nên F-Droid chưa kiểm tra chúng.</string>
     <string name="api_keys_local_info">Với máy chủ của riêng bạn (Ollama, LM Studio, llama.cpp): để trống khóa API. Nếu chạy trên PC, hãy thay localhost bằng địa chỉ của PC trong Wi-Fi, ví dụ http://192.168.1.20:11434/v1.</string>
     <string name="main_section_pinned">Đã ghim</string>
@@ -2322,7 +2322,7 @@
     <string name="chat_rename_save">Lưu</string>
     <string name="onphone_title">Mô hình trên điện thoại này</string>
     <string name="onphone_row_none">Chạy mô hình ngay trên điện thoại, không cần mạng</string>
-    <string name="onphone_intro">Tải một mô hình về và Buddy chạy nó ngay trên điện thoại: không gì rời khỏi điện thoại và hoạt động không cần internet. Mô hình nhỏ làm được các yêu cầu đơn giản (pin, hẹn giờ, xem nhanh một ứng dụng) và hay sai ở việc dài hơn. Chọn nó trong menu mô hình của một cuộc trò chuyện OpenCode, mục \"Trên điện thoại này\"; các cuộc trò chuyện đó dùng chế độ nhẹ.</string>
+    <string name="onphone_intro">Tải một mô hình về và BestBuddy chạy nó ngay trên điện thoại: không gì rời khỏi điện thoại và hoạt động không cần internet. Mô hình nhỏ làm được các yêu cầu đơn giản (pin, hẹn giờ, xem nhanh một ứng dụng) và hay sai ở việc dài hơn. Chọn nó trong menu mô hình của một cuộc trò chuyện OpenCode, mục \"Trên điện thoại này\"; các cuộc trò chuyện đó dùng chế độ nhẹ.</string>
     <string name="onphone_runs_on">Chạy trên</string>
     <string name="onphone_dev_auto">Tự động</string>
     <string name="onphone_dev_npu">NPU</string>
@@ -2345,7 +2345,7 @@
     <string name="onphone_no_space">Không đủ chỗ: cần %1$s, còn trống %2$s.</string>
     <string name="onphone_delete_title">Xóa %s?</string>
     <string name="onphone_delete_text">Mô hình sẽ bị xóa khỏi điện thoại. Bạn có thể tải lại bất cứ lúc nào.</string>
-    <string name="onphone_source">Bộ máy là bản Android chính thức của llama.cpp (%s) trên GitHub; các mô hình lấy từ Hugging Face. Buddy kiểm tra mỗi lần tải bằng mã checksum.</string>
+    <string name="onphone_source">Bộ máy là bản Android chính thức của llama.cpp (%s) trên GitHub; các mô hình lấy từ Hugging Face. BestBuddy kiểm tra mỗi lần tải bằng mã checksum.</string>
     <string name="onphone_service">Trên điện thoại này</string>
     <string name="onphone_note_gemma_e2b">Của Google. Nhanh trên NPU Snapdragon: cho yêu cầu đơn giản, một bước.</string>
     <string name="onphone_note_gemma_e4b">Của Google. Lớn hơn và chậm khoảng một nửa so với E2B. Cần nhiều bộ nhớ trống.</string>
@@ -2405,13 +2405,13 @@
     <string name="tool_share">Chia sẻ</string>
     <string name="tool_share_info">Mở bảng chia sẻ của Android với một đoạn chữ hoặc một tệp</string>
     <string name="tool_save_to_downloads">Lưu vào Tải xuống</string>
-    <string name="tool_save_to_downloads_info">Sao chép tệp từ Linux của Buddy sang thư mục Tải xuống của bạn</string>
+    <string name="tool_save_to_downloads_info">Sao chép tệp từ Linux của BestBuddy sang thư mục Tải xuống của bạn</string>
     <string name="tool_install_apk">Cài ứng dụng</string>
     <string name="tool_install_apk_info">Mở trình cài đặt của Android cho ứng dụng do agent tạo; bạn nhấn Cài đặt</string>
     <string name="tool_wait_for_install">Chờ cài đặt</string>
     <string name="tool_wait_for_install_info">Chờ đến khi bạn đã cài hoặc cập nhật một ứng dụng</string>
-    <string name="tool_update_buddy">Cập nhật Buddy</string>
-    <string name="tool_update_buddy_info">Kiểm tra bản Buddy mới và mở bản cập nhật</string>
+    <string name="tool_update_buddy">Cập nhật BestBuddy</string>
+    <string name="tool_update_buddy_info">Kiểm tra bản BestBuddy mới và mở bản cập nhật</string>
     <string name="tool_device_status">Trạng thái điện thoại</string>
     <string name="tool_device_status_info">Pin, mạng, ngày giờ, bộ nhớ trống</string>
     <string name="tool_notifications">Đọc thông báo</string>
@@ -2427,7 +2427,7 @@
     <string name="tool_media">Điều khiển phát nhạc</string>
     <string name="tool_media_info">Phát, tạm dừng hoặc chuyển bài nhạc và video</string>
     <string name="tool_clipboard_read">Đọc bộ nhớ tạm</string>
-    <string name="tool_clipboard_read_info">Đọc nội dung bạn vừa sao chép; Buddy hỏi bạn mỗi lần</string>
+    <string name="tool_clipboard_read_info">Đọc nội dung bạn vừa sao chép; BestBuddy hỏi bạn mỗi lần</string>
     <string name="tool_clipboard_write">Sao chép vào bộ nhớ tạm</string>
     <string name="tool_clipboard_write_info">Đặt một đoạn chữ vào bộ nhớ tạm để bạn dán</string>
     <string name="tool_set_alarm">Đặt báo thức</string>
@@ -2491,7 +2491,7 @@
     <string name="hub_tool_call_log">Đang đọc nhật ký cuộc gọi</string>
     <string name="hub_tool_sms_list">Đang đọc SMS</string>
     <string name="setup_face_too_big">Ảnh động này lớn hơn 16 MB nên bong bóng hiển thị nó như ảnh tĩnh.</string>
-    <string name="background_older">Trình trợ giúp từ trước khi cập nhật vẫn đang chạy, nên các cuộc trò chuyện nền có thể vẫn hoạt động. Để khởi động cái mới, Buddy cần Gỡ lỗi không dây một lần: nhấn Khởi động ngay.</string>
+    <string name="background_older">Trình trợ giúp từ trước khi cập nhật vẫn đang chạy, nên các cuộc trò chuyện nền có thể vẫn hoạt động. Để khởi động cái mới, BestBuddy cần Gỡ lỗi không dây một lần: nhấn Khởi động ngay.</string>
 
     <!-- Routines: tasks saved as their steps, done again without the agent (RoutinesActivity, the routine tool). -->
     <string name="routines_title">Quy trình</string>
@@ -2521,13 +2521,13 @@
     <string name="routines_step_wait">Chờ</string>
     <string name="routines_blanks_info">Lần này nó nên gõ gì?</string>
     <string name="routines_blanks_need">Hãy điền mọi ô trống.</string>
-    <string name="routines_need_access">Dịch vụ hỗ trợ tiếp cận của Buddy đang tắt nên nó không dùng được màn hình.</string>
+    <string name="routines_need_access">Dịch vụ hỗ trợ tiếp cận của BestBuddy đang tắt nên nó không dùng được màn hình.</string>
     <string name="routines_done_title">“%1$s” đã xong</string>
     <string name="routines_done_text">Mọi bước đều thành công.</string>
     <string name="routines_stopped_title">“%1$s” đã dừng</string>
     <string name="routines_finish">Nhờ tác nhân làm nốt</string>
     <string name="shortcut_talk">Nói</string>
-    <string name="shortcut_talk_long">Nói với Buddy</string>
+    <string name="shortcut_talk_long">Nói với BestBuddy</string>
     <string name="shortcut_bubble">Bong bóng</string>
     <string name="shortcut_bubble_long">Hiện bong bóng</string>
     <string name="shortcut_routine_gone">Quy trình này đã bị xóa.</string>
@@ -2551,7 +2551,7 @@
         <item quantity="other">%d quy trình</item>
     </plurals>
 
-    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in Buddy's Linux. -->
+    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in BestBuddy's Linux. -->
     <string name="linux_file_sending">Đang gửi %1$s tới công cụ Linux</string>
     <string name="linux_file_progress">%1$s / %2$s</string>
     <string name="linux_file_done">%1$s, %2$s → %3$s</string>
@@ -2562,7 +2562,7 @@
     <string name="linux_file_write_failed">%1$s chưa được gửi tới công cụ Linux: %2$s. Phần đã chép đã bị xóa.</string>
     <string name="linux_file_gone">%1$s chưa được gửi tới công cụ Linux: tệp biến mất khi đang đọc (ứng dụng nguồn đã đóng hoặc tệp bị chuyển đi). Phần đã chép đã bị xóa.</string>
     <string name="share_linux_title">Quá lớn để đính kèm</string>
-    <string name="share_linux_text">%1$s: lớn hơn giới hạn 25 MB của tệp đính kèm. Gửi thẳng vào thư mục của cuộc trò chuyện này trong Linux của Buddy thay vào đó? Tác nhân nhận đường dẫn, cho các công cụ như unzip.</string>
+    <string name="share_linux_text">%1$s: lớn hơn giới hạn 25 MB của tệp đính kèm. Gửi thẳng vào thư mục của cuộc trò chuyện này trong Linux của BestBuddy thay vào đó? Tác nhân nhận đường dẫn, cho các công cụ như unzip.</string>
     <string name="share_linux_send">Gửi tới Linux</string>
     <string name="chat_linux_files_keep">Giữ tệp đã gửi tới công cụ Linux sau cuộc trò chuyện</string>
     <string name="chat_linux_files_keep_info">Khi xóa cuộc trò chuyện, chúng chuyển sang ~/.buddy/work/incoming thay vì bị xóa theo</string>
@@ -2598,23 +2598,23 @@
     <string name="computers_title">Máy tính mà tác nhân có thể làm việc</string>
     <string name="computers_intro">Tác nhân chạy lệnh trên máy tính của chính bạn qua SSH, như bạn làm trong terminal. Lệnh hiện trên một thẻ trước.</string>
     <string name="computers_mode_each">Hỏi trước mỗi lệnh</string>
-    <string name="computers_remove_text">Tác nhân không truy cập được máy đó nữa. Khóa của Buddy vẫn ở trong authorized_keys của máy cho đến khi bạn tự xóa ở đó.</string>
+    <string name="computers_remove_text">Tác nhân không truy cập được máy đó nữa. Khóa của BestBuddy vẫn ở trong authorized_keys của máy cho đến khi bạn tự xóa ở đó.</string>
     <string name="computers_add">Thêm máy tính</string>
-    <string name="computers_need_linux">Để thêm máy tính cần Công cụ Linux của Buddy: hãy cài trong Cài đặt trước.</string>
+    <string name="computers_need_linux">Để thêm máy tính cần Công cụ Linux của BestBuddy: hãy cài trong Cài đặt trước.</string>
     <string name="computers_name">Tên</string>
     <string name="computers_name_default">Máy tính của tôi</string>
     <string name="computers_host">Địa chỉ (tên Tailscale hoặc IP)</string>
     <string name="computers_user">Người dùng trên máy đó</string>
     <string name="computers_port">Cổng SSH</string>
     <string name="computers_key_info">Thêm dòng này vào ~/.ssh/authorized_keys của máy tính (trên Windows: bật OpenSSH Server, rồi dùng cùng tệp trong thư mục người dùng, hoặc administrators_authorized_keys cho tài khoản quản trị):</string>
-    <string name="computers_key_making">Đang tạo khóa của Buddy…</string>
-    <string name="computers_key_failed">Buddy không tạo được khóa: %1$s</string>
+    <string name="computers_key_making">Đang tạo khóa của BestBuddy…</string>
+    <string name="computers_key_failed">BestBuddy không tạo được khóa: %1$s</string>
     <string name="computers_copy_key">Sao chép khóa</string>
     <string name="computers_key_copied">Đã sao chép khóa</string>
     <string name="computers_check_add">Kiểm tra và thêm</string>
     <string name="computers_fill_in">Điền tên, địa chỉ và người dùng.</string>
-    <string name="computers_checking">Đang kiểm tra xem máy tính có cho Buddy vào không…</string>
-    <string name="computers_check_failed">Máy không cho Buddy vào:\n%1$s</string>
+    <string name="computers_checking">Đang kiểm tra xem máy tính có cho BestBuddy vào không…</string>
+    <string name="computers_check_failed">Máy không cho BestBuddy vào:\n%1$s</string>
     <string name="computers_added">Đã thêm %1$s</string>
     <string name="tools_card_computer">Chạy trên %1$s:\n%2$s</string>
     <string name="activity_computer">Trên %1$s</string>
@@ -2629,7 +2629,7 @@
     <string name="cmd_sheet_ended">Cuộc trò chuyện này hiện không làm việc.</string>
     <string name="cmd_sheet_processes">Đang chạy dưới %1$s</string>
     <string name="cmd_sheet_loading">Đang tìm…</string>
-    <string name="cmd_sheet_no_agent">%1$s hiện không chạy trong Linux của Buddy.</string>
+    <string name="cmd_sheet_no_agent">%1$s hiện không chạy trong Linux của BestBuddy.</string>
     <string name="cmd_sheet_none">Hiện không có gì chạy dưới %1$s.</string>
     <string name="cmd_sheet_proc_line">pid %1$d · thời gian chạy %2$s · CPU %3$s</string>
     <string name="cmd_sheet_proc_line_idle">pid %1$d · thời gian chạy %2$s</string>
@@ -2640,10 +2640,10 @@
     <string name="cmd_sheet_stop_text">Nó dừng cùng những gì nó đã khởi chạy. %1$s vẫn tiếp tục làm việc và thấy lệnh bị lỗi.</string>
     <string name="cmd_sheet_done">Lệnh này đã kết thúc.</string>
     <string name="walk_button">Thiết lập phần còn thiếu (%1$d)</string>
-    <string name="walk_step">%1$s (%2$d/%3$d): cho phép, rồi quay lại Buddy</string>
+    <string name="walk_step">%1$s (%2$d/%3$d): cho phép, rồi quay lại BestBuddy</string>
     <string name="walk_all_set">Đã xong hết</string>
     <string name="walk_left_title">Vẫn còn thiếu</string>
-    <string name="walk_left_text">Những quyền này vẫn tắt: %1$s. Buddy vẫn chạy được khi thiếu chúng, nhưng làm được ít hơn.</string>
+    <string name="walk_left_text">Những quyền này vẫn tắt: %1$s. BestBuddy vẫn chạy được khi thiếu chúng, nhưng làm được ít hơn.</string>
     <string name="walk_again">Làm lại từng bước</string>
     <string name="walk_notify">Thông báo</string>
     <string name="walk_exact">Chuông báo và lời nhắc</string>
@@ -2660,9 +2660,9 @@
     <string name="schedule_events_info">Tin nhắn cũng được gửi khi một trong các sự kiện này xảy ra, cách nhau ít nhất 10 phút.</string>
     <string name="schedule_wifi_any">Mạng bất kỳ</string>
     <string name="schedule_wifi_location">Cho phép vị trí để chọn mạng: Android chỉ cho các ứng dụng có quyền vị trí thấy tên Wi-Fi.</string>
-    <string name="schedule_wifi_named_note">Khi Buddy không đọc được tên mạng (vị trí đang tắt), mục này không chạy.</string>
+    <string name="schedule_wifi_named_note">Khi BestBuddy không đọc được tên mạng (vị trí đang tắt), mục này không chạy.</string>
     <string name="schedule_bt_any">Thiết bị bất kỳ</string>
-    <string name="schedule_bt_allow">Cho phép Thiết bị ở gần: Android chỉ báo cho Buddy về thiết bị Bluetooth khi có quyền này.</string>
+    <string name="schedule_bt_allow">Cho phép Thiết bị ở gần: Android chỉ báo cho BestBuddy về thiết bị Bluetooth khi có quyền này.</string>
     <string name="schedule_bt_none">Không có thiết bị đã ghép nối.</string>
     <string name="schedule_cap">Số lần chạy từ sự kiện mỗi ngày</string>
     <string name="schedule_cap_info">Tối đa chừng này lần, để Wi-Fi chập chờn không dùng hết hạn mức gói của bạn.</string>
@@ -2674,36 +2674,36 @@
     <string name="walk_bluetooth">Thiết bị ở gần</string>
     <string name="walk_location">Vị trí</string>
     <string name="background_mute">Tắt tiếng ứng dụng trên màn hình ẩn</string>
-    <string name="background_mute_info">Ứng dụng ở phía trước trên màn hình ẩn sẽ không phát ra âm thanh (ví dụ video tự phát), trừ khi nó cũng ở trên màn hình của bạn. Buddy trả lại âm thanh khi ứng dụng rời màn hình ẩn, và không bao giờ đụng đến ứng dụng mà bạn tự tắt tiếng. Cần trình trợ giúp đang chạy.</string>
+    <string name="background_mute_info">Ứng dụng ở phía trước trên màn hình ẩn sẽ không phát ra âm thanh (ví dụ video tự phát), trừ khi nó cũng ở trên màn hình của bạn. BestBuddy trả lại âm thanh khi ứng dụng rời màn hình ẩn, và không bao giờ đụng đến ứng dụng mà bạn tự tắt tiếng. Cần trình trợ giúp đang chạy.</string>
 
     <!-- Keep Wireless debugging on (DebugLock). -->
     <string name="debug_lock">Giữ gỡ lỗi không dây luôn bật</string>
-    <string name="debug_lock_info">Khi điện thoại tắt nó, Buddy bật lại (khi có Wi-Fi), để trình trợ giúp luôn khởi động lại được.</string>
+    <string name="debug_lock_info">Khi điện thoại tắt nó, BestBuddy bật lại (khi có Wi-Fi), để trình trợ giúp luôn khởi động lại được.</string>
     <string name="debug_lock_channel">Gỡ lỗi không dây</string>
     <string name="debug_lock_off_title">Gỡ lỗi không dây đang tắt</string>
-    <string name="debug_lock_off_text">Điện thoại đã tắt nó và Buddy không bật lại được. Chế độ nền tạm dừng cho đến khi nó bật lại: chạm để khởi động.</string>
+    <string name="debug_lock_off_text">Điện thoại đã tắt nó và BestBuddy không bật lại được. Chế độ nền tạm dừng cho đến khi nó bật lại: chạm để khởi động.</string>
 
     <!-- Copilot and Pi as agents: setup, sign-in, account and model strings. -->
     <string name="onboarding_brain_copilot">Dùng gói GitHub Copilot của bạn (Copilot Free cũng được).</string>
-    <string name="onboarding_agent_sign_in_copilot">Đăng nhập bằng tài khoản GitHub: Buddy hiện một mã, bạn nhập mã đó trên trang của GitHub, và Buddy sẽ tự hoàn tất.</string>
-    <string name="onboarding_agent_download_copilot">Tải về khoảng 190 MB một lần (Linux của Buddy, Node.js và GitHub Copilot CLI).</string>
-    <string name="signin_install_sub_copilot">Chạy GitHub Copilot CLI bên trong Buddy bằng gói GitHub Copilot của bạn (Copilot Free cũng được).</string>
-    <string name="signin_install_size_copilot">Tải về khoảng 190 MB một lần: Linux của Buddy, Node.js và GitHub Copilot CLI. Sau khi cài đặt sẽ chiếm khoảng 300 MB. Hãy dùng Wi-Fi nếu được.</string>
+    <string name="onboarding_agent_sign_in_copilot">Đăng nhập bằng tài khoản GitHub: BestBuddy hiện một mã, bạn nhập mã đó trên trang của GitHub, và BestBuddy sẽ tự hoàn tất.</string>
+    <string name="onboarding_agent_download_copilot">Tải về khoảng 190 MB một lần (Linux của BestBuddy, Node.js và GitHub Copilot CLI).</string>
+    <string name="signin_install_sub_copilot">Chạy GitHub Copilot CLI bên trong BestBuddy bằng gói GitHub Copilot của bạn (Copilot Free cũng được).</string>
+    <string name="signin_install_size_copilot">Tải về khoảng 190 MB một lần: Linux của BestBuddy, Node.js và GitHub Copilot CLI. Sau khi cài đặt sẽ chiếm khoảng 300 MB. Hãy dùng Wi-Fi nếu được.</string>
     <string name="signin_title_github">Đăng nhập GitHub</string>
-    <string name="signin_sub_copilot">Dùng tài khoản GitHub có Copilot của bạn. Buddy hiện một mã; nhập mã đó trên trang của GitHub và Buddy sẽ tự hoàn tất.</string>
+    <string name="signin_sub_copilot">Dùng tài khoản GitHub có Copilot của bạn. BestBuddy hiện một mã; nhập mã đó trên trang của GitHub và BestBuddy sẽ tự hoàn tất.</string>
     <string name="signin_with_github">Đăng nhập bằng GitHub</string>
-    <string name="signin_remote_copilot">Mở liên kết tại đây hoặc trên bất kỳ thiết bị nào, đăng nhập GitHub và nhập mã. “Mở tại đây” sẽ sao chép mã giúp bạn. Buddy sẽ tự hoàn tất.</string>
+    <string name="signin_remote_copilot">Mở liên kết tại đây hoặc trên bất kỳ thiết bị nào, đăng nhập GitHub và nhập mã. “Mở tại đây” sẽ sao chép mã giúp bạn. BestBuddy sẽ tự hoàn tất.</string>
     <string name="signin_copilot_via_gh">Copilot dùng thông tin đăng nhập GitHub trong Cài đặt → Tác nhân và mô hình → GitHub. Để đăng xuất Copilot, hãy đăng xuất GitHub ở đó.</string>
     <string name="account_tagline_copilot">Dùng gói GitHub Copilot của bạn</string>
     <string name="models_default_copilot">Mô hình mặc định của Copilot</string>
-    <string name="setup_step_install_copilot">Buddy tải về Linux nhỏ của riêng nó và %1$s từ GitHub (khoảng 190 MB kèm Node.js).</string>
-    <string name="setup_step_signin_copilot">Bằng tài khoản GitHub của bạn. Buddy hiện một mã để nhập trên trang của GitHub, rồi tự hoàn tất.</string>
+    <string name="setup_step_install_copilot">BestBuddy tải về Linux nhỏ của riêng nó và %1$s từ GitHub (khoảng 190 MB kèm Node.js).</string>
+    <string name="setup_step_signin_copilot">Bằng tài khoản GitHub của bạn. BestBuddy hiện một mã để nhập trên trang của GitHub, rồi tự hoàn tất.</string>
     <string name="onboarding_brain_pi">Dùng gói Claude, ChatGPT hoặc GitHub Copilot của bạn, hoặc một khóa API, mà bạn kết nối trong màn hình riêng của Pi.</string>
     <string name="onboarding_pi_provider">nhà cung cấp bạn kết nối với nó</string>
     <string name="onboarding_agent_sign_in_pi">Kết nối một nhà cung cấp trong màn hình riêng của Pi: gõ /login ở đó rồi chọn gói của bạn hoặc một khóa API.</string>
-    <string name="onboarding_agent_download_pi">Tải về khoảng 220 MB một lần (Linux của Buddy, Node.js và Pi).</string>
-    <string name="signin_install_sub_pi">Chạy Pi bên trong Buddy bằng nhà cung cấp bạn kết nối: gói Claude, ChatGPT hoặc GitHub Copilot của bạn, hoặc một khóa API.</string>
-    <string name="signin_install_size_pi">Tải về khoảng 220 MB một lần: Linux của Buddy, Node.js và Pi. Hãy dùng Wi-Fi nếu được.</string>
+    <string name="onboarding_agent_download_pi">Tải về khoảng 220 MB một lần (Linux của BestBuddy, Node.js và Pi).</string>
+    <string name="signin_install_sub_pi">Chạy Pi bên trong BestBuddy bằng nhà cung cấp bạn kết nối: gói Claude, ChatGPT hoặc GitHub Copilot của bạn, hoặc một khóa API.</string>
+    <string name="signin_install_size_pi">Tải về khoảng 220 MB một lần: Linux của BestBuddy, Node.js và Pi. Hãy dùng Wi-Fi nếu được.</string>
     <string name="signin_pi_ready">Pi đã sẵn sàng</string>
     <string name="signin_pi_connected">Đã kết nối: %1$s. Chọn một mô hình cho từng cuộc trò chuyện bằng nút mô hình.</string>
     <string name="signin_pi_connect_title">Kết nối nhà cung cấp</string>
@@ -2711,7 +2711,7 @@
     <string name="signin_pi_connect_note">Đăng nhập tại đây bằng gói Claude, ChatGPT hoặc GitHub Copilot. Với nhà cung cấp khác hoặc khóa API, màn hình của Pi sẽ mở: gõ %1$s ở đó. %2$s ở đó xóa một nhà cung cấp.</string>
     <string name="account_tagline_pi">Dùng gói hoặc khóa API bạn kết nối</string>
     <string name="models_default_pi">Mô hình mặc định của Pi</string>
-    <string name="setup_step_install_pi">Buddy tải về Linux nhỏ của riêng nó và %1$s (khoảng 220 MB kèm Node.js).</string>
+    <string name="setup_step_install_pi">BestBuddy tải về Linux nhỏ của riêng nó và %1$s (khoảng 220 MB kèm Node.js).</string>
     <string name="setup_step_signin_pi">Kết nối một nhà cung cấp trong màn hình riêng của Pi (/login ở đó): gói Claude, ChatGPT hoặc GitHub Copilot của bạn, hoặc một khóa API.</string>
 
     <!-- Agents and models (2.4.0): what new chats use, what's connected, Add a connection, Sign in with OpenRouter, one API service's screen. -->
@@ -2756,7 +2756,7 @@
     <string name="agents_add">Thêm kết nối</string>
     <string name="agents_installed">Tác nhân đã cài</string>
     <string name="agents_not_installed">%1$s, chưa cài</string>
-    <string name="agents_installed_info">Đây là chương trình riêng của các tác nhân, chạy bên trong Buddy. Vì vậy gói Claude và ChatGPT của bạn dùng được ở đây.</string>
+    <string name="agents_installed_info">Đây là chương trình riêng của các tác nhân, chạy bên trong BestBuddy. Vì vậy gói Claude và ChatGPT của bạn dùng được ở đây.</string>
     <string name="agents_more">Thêm</string>
     <string name="agents_github_none">Chưa kết nối</string>
     <plurals name="agents_defaults_set">
@@ -2788,14 +2788,14 @@
     <string name="conn_signed_in">Đã đăng nhập</string>
     <string name="conn_ready">Sẵn sàng</string>
     <string name="conn_add_foot">Đăng nhập một gói sẽ cài tác nhân của gói đó trước nếu chưa có.</string>
-    <string name="conn_or_choice_info">Đăng nhập và OpenRouter tạo cho Buddy một khóa riêng: không cần sao chép gì. Hoặc dán khóa bạn đã tạo trên OpenRouter.</string>
+    <string name="conn_or_choice_info">Đăng nhập và OpenRouter tạo cho BestBuddy một khóa riêng: không cần sao chép gì. Hoặc dán khóa bạn đã tạo trên OpenRouter.</string>
     <string name="conn_or_sign_in">Đăng nhập bằng OpenRouter</string>
     <string name="conn_or_paste">Dán khóa</string>
-    <string name="conn_or_needs_service_title">Dịch vụ của Buddy đang tắt</string>
-    <string name="conn_or_needs_service">OpenRouter đưa bạn trở lại Buddy qua một địa chỉ trên điện thoại này, địa chỉ đó chỉ phản hồi khi dịch vụ hỗ trợ tiếp cận của Buddy đang bật. Hãy bật nó rồi thử lại, hoặc dán khóa thay thế.</string>
+    <string name="conn_or_needs_service_title">Dịch vụ của BestBuddy đang tắt</string>
+    <string name="conn_or_needs_service">OpenRouter đưa bạn trở lại BestBuddy qua một địa chỉ trên điện thoại này, địa chỉ đó chỉ phản hồi khi dịch vụ hỗ trợ tiếp cận của BestBuddy đang bật. Hãy bật nó rồi thử lại, hoặc dán khóa thay thế.</string>
     <string name="conn_or_busy">Đang lấy khóa từ OpenRouter…</string>
-    <string name="conn_or_page_done">Bạn có thể quay lại Buddy.</string>
-    <string name="conn_or_page_expired">Lần đăng nhập này đã hết hạn hoặc đã được dùng. Hãy bắt đầu lại trong Buddy.</string>
+    <string name="conn_or_page_done">Bạn có thể quay lại BestBuddy.</string>
+    <string name="conn_or_page_expired">Lần đăng nhập này đã hết hạn hoặc đã được dùng. Hãy bắt đầu lại trong BestBuddy.</string>
     <string name="conn_or_failed">Đăng nhập OpenRouter thất bại: %1$s</string>
     <string name="conn_or_no_free">OpenRouter vừa rồi không liệt kê mô hình miễn phí nào, nên bộ chọn hiện tất cả mô hình của nó. Mô hình miễn phí có đuôi “:free”.</string>
     <string name="conn_status_signed_in">Đã đăng nhập</string>
@@ -2807,16 +2807,16 @@
     <string name="conn_status_no_tools">Không dùng được công cụ</string>
     <string name="conn_balance_left">Còn %1$s</string>
     <string name="conn_free_left">Hôm nay còn %1$d yêu cầu tới mô hình miễn phí.</string>
-    <string name="conn_or_own_key">OpenRouter đã tạo cho Buddy một khóa riêng. Xóa nó trên trang Keys của OpenRouter để chặn Buddy.</string>
+    <string name="conn_or_own_key">OpenRouter đã tạo cho BestBuddy một khóa riêng. Xóa nó trên trang Keys của OpenRouter để chặn BestBuddy.</string>
     <string name="conn_checked">Đã kiểm tra khi bạn kết nối</string>
     <string name="conn_checking">Đang kiểm tra…</string>
     <string name="conn_not_checked">Chưa kiểm tra.</string>
     <string name="conn_check_answers">Mô hình trả lời</string>
     <string name="conn_check_tools">Nó gọi được công cụ, nên dùng được điện thoại</string>
     <string name="conn_check_tools_failed">Nó không gọi công cụ khi được yêu cầu</string>
-    <string name="conn_no_tools_warning">%1$s đã trả lời, nhưng không gọi được công cụ khi Buddy thử. Như vậy nó không dùng được điện thoại.</string>
-    <string name="conn_check_fits">Công cụ và hướng dẫn của Buddy (khoảng %1$s token) vừa với bộ nhớ %2$s của nó. Prompt riêng của tác nhân còn cộng thêm vào.</string>
-    <string name="conn_check_fits_not">Chỉ riêng công cụ và hướng dẫn của Buddy (khoảng %1$s token) đã không vừa bộ nhớ %2$s của nó.</string>
+    <string name="conn_no_tools_warning">%1$s đã trả lời, nhưng không gọi được công cụ khi BestBuddy thử. Như vậy nó không dùng được điện thoại.</string>
+    <string name="conn_check_fits">Công cụ và hướng dẫn của BestBuddy (khoảng %1$s token) vừa với bộ nhớ %2$s của nó. Prompt riêng của tác nhân còn cộng thêm vào.</string>
+    <string name="conn_check_fits_not">Chỉ riêng công cụ và hướng dẫn của BestBuddy (khoảng %1$s token) đã không vừa bộ nhớ %2$s của nó.</string>
     <string name="conn_check_no_model">Nó không liệt kê mô hình nào để kiểm tra.</string>
     <string name="conn_check_no_call">Nó trả lời bằng lời thay vì gọi công cụ.</string>
     <string name="conn_checked_how">%1$s, hỏi theo cách của %2$s, %3$s</string>
@@ -2845,18 +2845,18 @@
     <string name="signin_pi_paste_hint">Mã trang hiển thị</string>
     <string name="signin_pi_send_code">Gửi mã</string>
     <string name="signin_pi_enter_code">Nhập mã này trên trang (mã được sao chép khi bạn mở trang):</string>
-    <string name="signin_pi_copy_code">Đăng nhập trên trang, sao chép mã hiển thị rồi quay lại: Buddy sẽ lo phần còn lại.</string>
+    <string name="signin_pi_copy_code">Đăng nhập trên trang, sao chép mã hiển thị rồi quay lại: BestBuddy sẽ lo phần còn lại.</string>
     <string name="signin_pi_checking">Đang kiểm tra…</string>
     <string name="signin_pi_signed_in">Pi đã đăng nhập bằng %1$s</string>
     <string name="signin_pi_failed">Chưa đăng nhập:\n%1$s</string>
     <string name="debug_lock_ask_title">Cho phép gỡ lỗi không dây trên Wi-Fi này</string>
     <string name="debug_lock_ask_text">Điện thoại đã tắt lại ở điểm truy cập Wi-Fi này (mạng mesh có nhiều điểm). Chạm vào đây và bật Gỡ lỗi không dây: khi đó điện thoại sẽ hỏi. Đánh dấu “Luôn cho phép trên mạng này” và chạm Cho phép.</string>
 
-    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in Buddy. -->
+    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in BestBuddy. -->
     <string name="api_keys_key_optional_hint">Khóa API (không bắt buộc)</string>
     <string name="conn_shown">Hiện trong bộ chọn</string>
     <string name="conn_shown_count">%1$d/%2$d</string>
-    <string name="signin_services_also">Các cuộc trò chuyện với %1$s cũng có thể dùng mô hình của các dịch vụ đã lưu trong Buddy: chọn một mô hình trong bảng mô hình của cuộc trò chuyện.</string>
+    <string name="signin_services_also">Các cuộc trò chuyện với %1$s cũng có thể dùng mô hình của các dịch vụ đã lưu trong BestBuddy: chọn một mô hình trong bảng mô hình của cuộc trò chuyện.</string>
     <string name="chat_attach_files_linux_sub">PDF, tài liệu, bất cứ gì. Trên 25 MB, tệp đi thẳng vào công cụ Linux của cuộc trò chuyện này, mọi kích thước.</string>
     <string name="chat_attach_big_to_linux">Quá lớn để đính kèm: đang gửi tới công cụ Linux của cuộc trò chuyện này. Khi tệp đã ở đó, hãy xem trong Tệp (tùy chọn trò chuyện).</string>
     <string name="chat_attach_in_linux">Trong công cụ Linux</string>
@@ -2873,7 +2873,7 @@
     <string name="conn_fact_opencode_account">Không cần tài khoản, không cần đăng nhập: dùng được ngay khi OpenCode được cài.</string>
     <string name="conn_fact_opencode_privacy">Một số mô hình miễn phí lưu lại những gì bạn gửi và dùng để cải thiện mô hình. Trang Zen của OpenCode cho biết mô hình nào.</string>
     <string name="conn_agy_free">Gói miễn phí của Antigravity</string>
-    <string name="conn_fact_agy_get">Gói $0 của Google, với hạn mức được nạp lại mỗi tuần. Khi chính Buddy dùng, nó dừng sau khoảng 300 yêu cầu và hoạt động lại sau khoảng một tuần. Google đặt hạn mức và có thể thay đổi.</string>
+    <string name="conn_fact_agy_get">Gói $0 của Google, với hạn mức được nạp lại mỗi tuần. Khi chính BestBuddy dùng, nó dừng sau khoảng 300 yêu cầu và hoạt động lại sau khoảng một tuần. Google đặt hạn mức và có thể thay đổi.</string>
     <string name="conn_fact_agy_account">Bạn đăng nhập bằng tài khoản Google.</string>
     <string name="conn_fact_agy_privacy">Google dùng những gì bạn gửi để cải thiện sản phẩm của họ, và người ở Google có thể đọc. Đừng gửi bất cứ điều gì bí mật.</string>
     <string name="conn_fact_or_get">Các mô hình có tên kết thúc bằng “:free”: 50 yêu cầu mỗi ngày, 20 mỗi phút. 1000 mỗi ngày khi tài khoản đã mua 10 tín dụng.</string>
@@ -2889,7 +2889,7 @@
     <string name="conn_fact_gemini_privacy">Google dùng những gì bạn gửi để cải thiện sản phẩm của họ, và người đánh giá có thể đọc: đừng gửi gì mang tính cá nhân hay bí mật. Ở EEA, Thụy Sĩ và Vương quốc Anh, điều khoản trả phí được áp dụng, và dữ liệu không bị dùng theo cách đó.</string>
     <string name="conn_fact_gemini_region">Chỉ ở những quốc gia Google liệt kê cho Gemini API.</string>
     <string name="conn_plans_lead">Đăng nhập bằng gói bạn đang trả tiền: không cần khóa API và không thêm hóa đơn thứ hai.</string>
-    <string name="conn_keys_lead">Một khóa từ dịch vụ tính tiền theo mức dùng, vào tài khoản của khóa đó. Buddy lưu khóa được mã hóa trên điện thoại, và các tác nhân không bao giờ thấy chúng.</string>
+    <string name="conn_keys_lead">Một khóa từ dịch vụ tính tiền theo mức dùng, vào tài khoản của khóa đó. BestBuddy lưu khóa được mã hóa trên điện thoại, và các tác nhân không bao giờ thấy chúng.</string>
     <string name="conn_keys_many">Nhiều mô hình sau một khóa</string>
     <string name="conn_keys_makers">Từ công ty làm ra mô hình</string>
     <string name="conn_keys_fast">Nhanh</string>
@@ -2906,17 +2906,17 @@
     <string name="conn_servers_yours">Máy chủ của bạn</string>
     <string name="conn_servers_title">Máy chủ mô hình của riêng bạn</string>
     <string name="conn_servers_what">Bất kỳ máy chủ nào dùng định dạng của OpenAI: %1$s và các máy chủ khác.</string>
-    <string name="conn_servers_address">Nhập địa chỉ của nó và Buddy tải các mô hình nó cung cấp. Với máy chủ trên máy tính, đó là địa chỉ của máy tính trong mạng của bạn, không phải localhost.</string>
+    <string name="conn_servers_address">Nhập địa chỉ của nó và BestBuddy tải các mô hình nó cung cấp. Với máy chủ trên máy tính, đó là địa chỉ của máy tính trong mạng của bạn, không phải localhost.</string>
     <string name="conn_servers_private">Riêng tư: những gì bạn gửi đi tới máy chủ của bạn và ở lại trong mạng của bạn.</string>
     <string name="conn_servers_key">Không cần khóa, trừ khi máy chủ của bạn yêu cầu.</string>
     <string name="conn_servers_start">Với địa chỉ thông thường đã điền sẵn:</string>
     <string name="conn_servers_add">Thêm máy chủ</string>
-    <!-- Files (2.4.0): the browser of Buddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
+    <!-- Files (2.4.0): the browser of BestBuddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
     <string name="files_title">Tệp</string>
-    <string name="files_row_info">Những gì có trong Linux của Buddy: tải lên tệp mọi kích thước, mở, chia sẻ hoặc xóa</string>
-    <string name="chat_files_row">Dự án và tệp của cuộc trò chuyện này trong Linux của Buddy</string>
+    <string name="files_row_info">Những gì có trong Linux của BestBuddy: tải lên tệp mọi kích thước, mở, chia sẻ hoặc xóa</string>
+    <string name="chat_files_row">Dự án và tệp của cuộc trò chuyện này trong Linux của BestBuddy</string>
     <string name="chat_files_row_size">Dự án và tệp của cuộc trò chuyện này · đã gửi %1$s tới cuộc trò chuyện này</string>
-    <string name="files_intro">Những gì có trong Linux của Buddy, nơi các agent có công cụ Linux làm việc. Tải tệp lên một thư mục cho chúng, hoặc lấy ra những gì chúng đã tạo.</string>
+    <string name="files_intro">Những gì có trong Linux của BestBuddy, nơi các agent có công cụ Linux làm việc. Tải tệp lên một thư mục cho chúng, hoặc lấy ra những gì chúng đã tạo.</string>
     <string name="files_projects">Không gian làm việc</string>
     <string name="files_projects_info">Không gian làm việc của các agent, mỗi dự án một thư mục</string>
     <string name="files_projects_shared_info">Cuộc trò chuyện này làm việc ở đây, như mọi cuộc trò chuyện không có thư mục dự án</string>
@@ -2966,7 +2966,7 @@
     <string name="files_show_more">Hiện thêm (còn %1$d)</string>
     <string name="files_list_failed">Không thể hiển thị thư mục này: %1$s</string>
     <string name="files_link">Liên kết tới %1$s</string>
-    <string name="files_link_info">Một liên kết được tạo bên trong Linux của Buddy. Buddy không bao giờ mở hay đi theo liên kết ở đây: nơi nó trỏ tới có thể nằm ngoài các thư mục này.</string>
+    <string name="files_link_info">Một liên kết được tạo bên trong Linux của BestBuddy. BestBuddy không bao giờ mở hay đi theo liên kết ở đây: nơi nó trỏ tới có thể nằm ngoài các thư mục này.</string>
     <string name="files_open">Mở</string>
     <string name="files_share">Chia sẻ</string>
     <string name="files_save">Lưu vào Tải xuống</string>
@@ -2989,7 +2989,7 @@
     <string name="files_delete_failed">Không xóa được hết. %1$s</string>
     <string name="files_saving">Đang lưu %1$s vào Tải xuống… %2$s</string>
     <plurals name="files_saved_many">
-        <item quantity="other">Đã lưu %1$d tệp vào Downloads/Buddy.</item>
+        <item quantity="other">Đã lưu %1$d tệp vào Downloads/BestBuddy.</item>
     </plurals>
     <string name="files_save_failed">Không lưu được %1$s: %2$s</string>
     <string name="files_rename_failed">Không đổi tên được %1$s: %2$s</string>
@@ -3001,7 +3001,7 @@
     <string name="files_attachments_hint">Đây là bản sao của những gì bạn đã đính kèm trong cuộc trò chuyện này. Để đưa tệp khác cho tác nhân, hãy tải tệp lên không gian làm việc hoặc mục đã gửi tới công cụ Linux.</string>
     <string name="debug_lock_settings_text">Chế độ nền không thể khởi động lại cho đến khi nó được bật. Nếu điện thoại hỏi, chọn “Luôn cho phép trên mạng này” rồi chạm Cho phép.</string>
     <string name="debug_lock_turn_on">Bật</string>
-    <string name="debug_lock_by_hand">Bật Gỡ lỗi không dây ở đây, rồi quay lại Buddy.</string>
+    <string name="debug_lock_by_hand">Bật Gỡ lỗi không dây ở đây, rồi quay lại BestBuddy.</string>
 
     <!-- A chat's team (Team): Chat options, the setup sheet, the chat -->
     <string name="chat_team">Nhóm</string>
@@ -3077,7 +3077,7 @@
     <string name="team_card_change">Thay đổi nhóm?</string>
     <string name="hub_tool_team_start">Đang đề xuất một nhóm</string>
     <string name="tool_team_start">Bắt đầu một nhóm</string>
-    <string name="tool_team_start_info">Agent của cuộc trò chuyện mở phần thiết lập nhóm của Buddy với những gì bạn yêu cầu; nhóm bắt đầu khi bạn chạm “Bắt đầu nhóm” ở đó</string>
+    <string name="tool_team_start_info">Agent của cuộc trò chuyện mở phần thiết lập nhóm của BestBuddy với những gì bạn yêu cầu; nhóm bắt đầu khi bạn chạm “Bắt đầu nhóm” ở đó</string>
     <string name="team_card_add">Thêm %1$s trên %2$s</string>
     <string name="team_card_remove">Gỡ %1$s</string>
     <string name="team_card_rename">Đổi tên %1$s thành %2$s</string>
@@ -3128,7 +3128,7 @@
     <string name="team_started_busy_agent">Nhóm đã bật. Trưởng nhóm vẫn đang làm, nên tác tử và mô hình bạn chọn chưa được đổi (đổi ở phía trên khi xong).</string>
     <string name="team_changed_busy_agent">Trưởng nhóm vẫn đang làm, nên tác tử và mô hình bạn chọn chưa được đổi (đổi ở phía trên khi xong).</string>
     <string name="team_carry_on">%1$s đã trả lời: trưởng nhóm tiếp tục.</string>
-    <string name="background_type_code">Buddy chưa lấy được mã ghép nối. Nếu “Ghép nối thiết bị bằng mã ghép nối” đang mở, hãy giữ nó mở và nhập mã 6 chữ số vào đây.</string>
+    <string name="background_type_code">BestBuddy chưa lấy được mã ghép nối. Nếu “Ghép nối thiết bị bằng mã ghép nối” đang mở, hãy giữ nó mở và nhập mã 6 chữ số vào đây.</string>
     <string name="background_no_code">Chưa mở</string>
     <string name="takeover_nothing">Màn hình ẩn của nó không mở gì.</string>
     <string name="takeover_bar_title">Bạn đang giữ màn hình của %1$s</string>
@@ -3169,16 +3169,16 @@
     <string name="signin_opencode_signed_in">Đã đăng nhập OpenCode: %1$s</string>
     <string name="signin_opencode_account_note">Tài khoản OpenCode mang đến các mô hình của gói Go và các mô hình Zen tính phí vào tài khoản của bạn. Chúng được thêm vào menu mô hình. Hướng dẫn, kỹ năng và công cụ của tổ chức bạn trong OpenCode Console cũng đi kèm.</string>
     <string name="signin_opencode_needs_update">Đăng nhập cần OpenCode 2.3 trở lên. Hãy kiểm tra bản cập nhật trước.</string>
-    <string name="signin_approve_opencode">Kiểm tra trang hiển thị %1$s, rồi phê duyệt. Buddy sẽ tự quay lại.</string>
-    <string name="signin_remote_opencode">Trên bất kỳ thiết bị nào, mở liên kết bên dưới, đăng nhập OpenCode và phê duyệt mã. Buddy sẽ tự hoàn tất.</string>
+    <string name="signin_approve_opencode">Kiểm tra trang hiển thị %1$s, rồi phê duyệt. BestBuddy sẽ tự quay lại.</string>
+    <string name="signin_remote_opencode">Trên bất kỳ thiết bị nào, mở liên kết bên dưới, đăng nhập OpenCode và phê duyệt mã. BestBuddy sẽ tự hoàn tất.</string>
     <string name="signin_opencode_sign_out">Đăng xuất khỏi OpenCode</string>
     <string name="signin_opencode_sign_out_title">Đăng xuất khỏi OpenCode?</string>
-    <string name="signin_opencode_sign_out_text">Các mô hình Zen, và mô hình Go khi không có khóa Go, sẽ ngừng hoạt động trong Buddy cho đến khi bạn đăng nhập lại. Các mô hình miễn phí vẫn còn. Việc này cũng xóa tài khoản OpenCode đã thêm trong terminal.</string>
+    <string name="signin_opencode_sign_out_text">Các mô hình Zen, và mô hình Go khi không có khóa Go, sẽ ngừng hoạt động trong BestBuddy cho đến khi bạn đăng nhập lại. Các mô hình miễn phí vẫn còn. Việc này cũng xóa tài khoản OpenCode đã thêm trong terminal.</string>
     <string name="signin_opencode_sign_out_failed">Đăng xuất chưa hoàn tất. %1$s</string>
     <string name="go_key_add">Thêm khóa OpenCode Go</string>
     <string name="go_key_change">Đổi khóa OpenCode Go</string>
     <string name="go_key_title">Khóa OpenCode Go</string>
-    <string name="go_key_info">Dán khóa API từ OpenCode Console của bạn. Buddy đưa khóa cho OpenCode, và OpenCode giữ nó trong Linux của Buddy: các mô hình Go chỉ hoạt động qua chính OpenCode. Buddy không giữ bản sao, và bản sao lưu không chứa nó.</string>
+    <string name="go_key_info">Dán khóa API từ OpenCode Console của bạn. BestBuddy đưa khóa cho OpenCode, và OpenCode giữ nó trong Linux của BestBuddy: các mô hình Go chỉ hoạt động qua chính OpenCode. BestBuddy không giữ bản sao, và bản sao lưu không chứa nó.</string>
     <string name="go_key_hint">Khóa OpenCode của bạn</string>
     <string name="go_key_wrong">Trông không giống một khóa.</string>
     <string name="go_key_saving">Đang đưa khóa cho OpenCode…</string>
@@ -3188,7 +3188,7 @@
     <string name="go_key_on">Đã lưu khóa OpenCode Go.</string>
     <string name="go_key_remove">Xóa khóa</string>
     <string name="go_key_remove_title">Xóa khóa OpenCode Go?</string>
-    <string name="go_key_remove_text">Buddy gỡ khóa của mình khỏi OpenCode. Sau đó các mô hình Go cần tài khoản OpenCode của bạn hoặc một khóa Go bạn đã thêm trong terminal.</string>
+    <string name="go_key_remove_text">BestBuddy gỡ khóa của mình khỏi OpenCode. Sau đó các mô hình Go cần tài khoản OpenCode của bạn hoặc một khóa Go bạn đã thêm trong terminal.</string>
     <string name="go_key_remove_failed">OpenCode không xóa khóa. %1$s</string>
     <string name="go_key_removed">Đã xóa khóa OpenCode Go.</string>
     <string name="conn_opencode_go">OpenCode Go</string>
@@ -3196,12 +3196,12 @@
     <string name="conn_opencode_account_in">Đã đăng nhập tài khoản OpenCode</string>
     <string name="models_opencode_zen">OpenCode Zen (tính phí vào tài khoản của bạn)</string>
     <string name="agents_opencode_account">Tài khoản OpenCode</string>
-    <string name="backup_opencode_left_out">Bản ghi các cuộc trò chuyện của OpenCode không có trong đó: Buddy không thể gỡ thông tin đăng nhập của OpenCode khỏi chúng.</string>
-    <string name="backup_opencode_kept">Bản ghi các cuộc trò chuyện của OpenCode chưa được khôi phục: Buddy không thể gỡ thông tin đăng nhập khỏi chúng. Hãy cài OpenCode, rồi khôi phục lại.</string>
-    <string name="backup_opencode_not_restored">Bản ghi các cuộc trò chuyện của OpenCode chưa được khôi phục: Buddy không thể gỡ thông tin đăng nhập khỏi chúng mà vẫn giữ thông tin đăng nhập của điện thoại này.</string>
+    <string name="backup_opencode_left_out">Bản ghi các cuộc trò chuyện của OpenCode không có trong đó: BestBuddy không thể gỡ thông tin đăng nhập của OpenCode khỏi chúng.</string>
+    <string name="backup_opencode_kept">Bản ghi các cuộc trò chuyện của OpenCode chưa được khôi phục: BestBuddy không thể gỡ thông tin đăng nhập khỏi chúng. Hãy cài OpenCode, rồi khôi phục lại.</string>
+    <string name="backup_opencode_not_restored">Bản ghi các cuộc trò chuyện của OpenCode chưa được khôi phục: BestBuddy không thể gỡ thông tin đăng nhập khỏi chúng mà vẫn giữ thông tin đăng nhập của điện thoại này.</string>
     <string name="storage_title">Bộ nhớ</string>
-    <string name="storage_row">Những gì Buddy giữ trên điện thoại này và những gì bạn có thể giải phóng</string>
-    <string name="storage_uses">Buddy dùng %1$s</string>
+    <string name="storage_row">Những gì BestBuddy giữ trên điện thoại này và những gì bạn có thể giải phóng</string>
+    <string name="storage_uses">BestBuddy dùng %1$s</string>
     <string name="storage_free">Còn trống %1$s trên điện thoại</string>
     <string name="storage_measuring">Đang đo… đến giờ %1$s</string>
     <string name="storage_measuring_short">Đang đo…</string>
@@ -3218,18 +3218,18 @@
     <string name="storage_caches">Bộ nhớ đệm tải xuống</string>
     <string name="storage_caches_info">Các tệp tải xuống của npm và pip. Chúng được tải lại khi cần.</string>
     <string name="storage_tmp">Tệp tạm của Linux</string>
-    <string name="storage_tmp_info">/tmp trong Linux của Buddy</string>
+    <string name="storage_tmp_info">/tmp trong Linux của BestBuddy</string>
     <string name="storage_steps">Ảnh các bước</string>
     <string name="storage_steps_info">Những gì Xem các bước hiển thị, cho 3 lần chạy gần nhất của mỗi cuộc trò chuyện</string>
     <string name="storage_backups">Bản sao lưu</string>
     <plurals name="storage_backups_count">
-        <item quantity="other">%1$d bản sao lưu trong Downloads/Buddy, không tính ở trên</item>
+        <item quantity="other">%1$d bản sao lưu trong Downloads/BestBuddy, không tính ở trên</item>
     </plurals>
-    <string name="storage_backups_info">Trong Downloads/Buddy, tạo trên điện thoại này</string>
+    <string name="storage_backups_info">Trong Downloads/BestBuddy, tạo trên điện thoại này</string>
     <string name="storage_backup_delete">Xóa bản sao lưu này?</string>
     <string name="storage_projects_info">Dự án và thư mục riêng của các cuộc trò chuyện</string>
     <string name="storage_agent_info">Chương trình, cài đặt và cuộc hội thoại</string>
-    <string name="storage_rest">Linux của Buddy và phần còn lại</string>
+    <string name="storage_rest">Linux của BestBuddy và phần còn lại</string>
     <string name="storage_rest_info">Ứng dụng, Linux của nó, cài đặt và mọi thứ không có ở trên. Không xóa ở đây.</string>
     <string name="storage_open">Mở</string>
     <string name="storage_clear">Dọn</string>
@@ -3285,7 +3285,7 @@
     <string name="auto_state_no_time">chạm giới hạn, không cho biết thời gian</string>
     <string name="auto_state_not_set_up">chưa thiết lập</string>
     <string name="auto_sheet_title">Các agent của Tự động</string>
-    <string name="auto_sheet_footer">Thời gian lấy từ chính thông báo của từng agent. Agent không cho biết thời gian sẽ được thử lại mỗi giờ trong lúc Buddy chờ.</string>
+    <string name="auto_sheet_footer">Thời gian lấy từ chính thông báo của từng agent. Agent không cho biết thời gian sẽ được thử lại mỗi giờ trong lúc BestBuddy chờ.</string>
     <string name="auto_untick_running">%1$s sẽ làm xong việc đang làm. Tin nhắn tiếp theo của bạn sẽ đến %2$s.</string>
     <string name="auto_untick_running_none">%1$s sẽ làm xong việc đang làm. Hãy chọn một tác tử khác cho tin nhắn tiếp theo.</string>
     <string name="auto_pick_model">Chọn một mô hình thay vào đó</string>
@@ -3293,11 +3293,11 @@
     <string name="auto_chip_waiting">Tự động · đang chờ</string>
     <string name="auto_note_before">Tự động: %1$s đã chạm giới hạn, quay lại sau khoảng %2$s. Tiếp tục với %3$s.</string>
     <string name="auto_note_before_no_time">Tự động: %1$s đã chạm giới hạn. Tiếp tục với %2$s.</string>
-    <string name="auto_note_all_out">Tự động: mọi agent miễn phí đều đã chạm giới hạn. %1$s quay lại sau khoảng %2$s, và khi đó Buddy làm tiếp với nó.</string>
-    <string name="auto_note_all_out_mixed">Tự động: mọi agent miễn phí đều đã chạm giới hạn. %1$s quay lại sau khoảng %2$s, còn các agent khác được Buddy thử mỗi giờ. Buddy làm tiếp với agent quay lại đầu tiên.</string>
-    <string name="auto_note_all_out_hourly">Tự động: mọi agent miễn phí đều đã chạm giới hạn. Không agent nào cho biết thời gian, nên Buddy thử chúng mỗi giờ và làm tiếp với agent quay lại đầu tiên.</string>
+    <string name="auto_note_all_out">Tự động: mọi agent miễn phí đều đã chạm giới hạn. %1$s quay lại sau khoảng %2$s, và khi đó BestBuddy làm tiếp với nó.</string>
+    <string name="auto_note_all_out_mixed">Tự động: mọi agent miễn phí đều đã chạm giới hạn. %1$s quay lại sau khoảng %2$s, còn các agent khác được BestBuddy thử mỗi giờ. BestBuddy làm tiếp với agent quay lại đầu tiên.</string>
+    <string name="auto_note_all_out_hourly">Tự động: mọi agent miễn phí đều đã chạm giới hạn. Không agent nào cho biết thời gian, nên BestBuddy thử chúng mỗi giờ và làm tiếp với agent quay lại đầu tiên.</string>
     <string name="auto_note_busy">Tự động: %1$s đang quá tải. Tiếp tục với %2$s.</string>
-    <string name="auto_note_all_busy">Tự động: mọi tác nhân miễn phí đang quá tải hoặc chạm giới hạn. Buddy thử lại mỗi phút và tiếp tục với tác nhân đầu tiên trả lời.</string>
+    <string name="auto_note_all_busy">Tự động: mọi tác nhân miễn phí đang quá tải hoặc chạm giới hạn. BestBuddy thử lại mỗi phút và tiếp tục với tác nhân đầu tiên trả lời.</string>
     <string name="auto_waiting_card">Tự động đang chờ một agent miễn phí.</string>
     <string name="auto_last_tried">Lần thử gần nhất: %1$s.</string>
     <string name="auto_stop_waiting">Ngừng chờ</string>
@@ -3314,10 +3314,10 @@
     <string name="account_tagline_muse">Dùng tài khoản Meta hoặc khóa API của bạn</string>
     <string name="models_default_vibe">Mô hình mặc định của Vibe</string>
     <string name="models_default_muse">Mô hình mặc định của Muse Code</string>
-    <string name="setup_step_signin_vibe">Bằng tài khoản Mistral, hoặc khóa API Mistral dán vào Buddy. Gói miễn phí của Mistral cũng dùng được.</string>
-    <string name="setup_step_signin_muse">Bằng tài khoản Meta (trình duyệt sẽ mở; xác nhận mã ở đó) hoặc khóa API Meta dán vào Buddy.</string>
-    <string name="setup_step_install_vibe">Buddy tải về Linux nhỏ của riêng nó và %1$s (khoảng 180 MB kèm Python).</string>
-    <string name="setup_step_install_muse">Buddy tải về Linux nhỏ của riêng nó và %1$s từ Meta (khoảng 420 MB).</string>
+    <string name="setup_step_signin_vibe">Bằng tài khoản Mistral, hoặc khóa API Mistral dán vào BestBuddy. Gói miễn phí của Mistral cũng dùng được.</string>
+    <string name="setup_step_signin_muse">Bằng tài khoản Meta (trình duyệt sẽ mở; xác nhận mã ở đó) hoặc khóa API Meta dán vào BestBuddy.</string>
+    <string name="setup_step_install_vibe">BestBuddy tải về Linux nhỏ của riêng nó và %1$s (khoảng 180 MB kèm Python).</string>
+    <string name="setup_step_install_muse">BestBuddy tải về Linux nhỏ của riêng nó và %1$s từ Meta (khoảng 420 MB).</string>
     <string name="agents_on_vibe">Bằng khóa API Mistral của bạn</string>
     <string name="agents_on_mistral">Bằng tài khoản Mistral của bạn</string>
     <string name="agents_on_muse">Bằng tài khoản Meta của bạn</string>
@@ -3328,36 +3328,36 @@
     <string name="onboarding_brain_vibe">Dùng tài khoản Mistral hoặc khóa API (gói miễn phí của Mistral cũng dùng được).</string>
     <string name="onboarding_brain_muse">Dùng tài khoản Meta hoặc khóa API Meta của bạn.</string>
     <string name="onboarding_agent_sign_in_vibe">Đăng nhập bằng tài khoản Mistral, hoặc dán khóa API Mistral.</string>
-    <string name="onboarding_agent_sign_in_muse">Đăng nhập bằng tài khoản Meta: trình duyệt sẽ mở; xác nhận mã ở đó và Buddy sẽ tự quay lại. Khóa API Meta cũng dùng được.</string>
-    <string name="onboarding_agent_download_vibe">Tải về khoảng 180 MB một lần (Linux của Buddy, Python và Mistral Vibe).</string>
-    <string name="onboarding_agent_download_muse">Tải về khoảng 420 MB một lần (Linux của Buddy và Muse Code từ Meta).</string>
-    <string name="signin_install_sub_vibe">Chạy Mistral Vibe trong Buddy bằng khóa API Mistral của bạn (gói miễn phí của Mistral cũng dùng được).</string>
-    <string name="signin_install_sub_muse">Chạy Muse Code của Meta trong Buddy bằng tài khoản Meta hoặc khóa API Meta của bạn.</string>
-    <string name="signin_install_size_vibe">Tải về khoảng 180 MB một lần: Linux của Buddy, Python và Mistral Vibe. Sau khi cài đặt sẽ chiếm khoảng 600 MB. Hãy dùng Wi-Fi nếu được.</string>
-    <string name="signin_install_size_muse">Tải về khoảng 420 MB một lần: Linux của Buddy và Muse Code từ Meta. Hãy dùng Wi-Fi nếu được.</string>
+    <string name="onboarding_agent_sign_in_muse">Đăng nhập bằng tài khoản Meta: trình duyệt sẽ mở; xác nhận mã ở đó và BestBuddy sẽ tự quay lại. Khóa API Meta cũng dùng được.</string>
+    <string name="onboarding_agent_download_vibe">Tải về khoảng 180 MB một lần (Linux của BestBuddy, Python và Mistral Vibe).</string>
+    <string name="onboarding_agent_download_muse">Tải về khoảng 420 MB một lần (Linux của BestBuddy và Muse Code từ Meta).</string>
+    <string name="signin_install_sub_vibe">Chạy Mistral Vibe trong BestBuddy bằng khóa API Mistral của bạn (gói miễn phí của Mistral cũng dùng được).</string>
+    <string name="signin_install_sub_muse">Chạy Muse Code của Meta trong BestBuddy bằng tài khoản Meta hoặc khóa API Meta của bạn.</string>
+    <string name="signin_install_size_vibe">Tải về khoảng 180 MB một lần: Linux của BestBuddy, Python và Mistral Vibe. Sau khi cài đặt sẽ chiếm khoảng 600 MB. Hãy dùng Wi-Fi nếu được.</string>
+    <string name="signin_install_size_muse">Tải về khoảng 420 MB một lần: Linux của BestBuddy và Muse Code từ Meta. Hãy dùng Wi-Fi nếu được.</string>
     <string name="signin_title_vibe">Đăng nhập vào Mistral Vibe</string>
-    <string name="signin_sub_vibe">Dùng tài khoản Mistral của bạn: trình duyệt mở ra, bạn đăng nhập, và Buddy tự lấy một khóa API cho Vibe. Hoặc dán khóa bạn đã tạo. Gói miễn phí của Mistral cũng dùng được.</string>
-    <string name="signin_remote_vibe">Trên bất kỳ thiết bị nào, mở liên kết bên dưới và đăng nhập tài khoản Mistral. Buddy tự hoàn tất.</string>
-    <string name="signin_approve_vibe">Đăng nhập tài khoản Mistral của bạn trên trang. Buddy lấy khóa và tự quay lại.</string>
+    <string name="signin_sub_vibe">Dùng tài khoản Mistral của bạn: trình duyệt mở ra, bạn đăng nhập, và BestBuddy tự lấy một khóa API cho Vibe. Hoặc dán khóa bạn đã tạo. Gói miễn phí của Mistral cũng dùng được.</string>
+    <string name="signin_remote_vibe">Trên bất kỳ thiết bị nào, mở liên kết bên dưới và đăng nhập tài khoản Mistral. BestBuddy tự hoàn tất.</string>
+    <string name="signin_approve_vibe">Đăng nhập tài khoản Mistral của bạn trên trang. BestBuddy lấy khóa và tự quay lại.</string>
     <string name="signin_with_mistral">Đăng nhập bằng Mistral</string>
     <string name="signin_title_muse">Đăng nhập Muse Code</string>
-    <string name="signin_sub_muse">Dùng tài khoản Meta: trình duyệt sẽ mở kèm một mã; xác nhận ở đó và Buddy sẽ tự quay lại. Hoặc dán khóa API Meta.</string>
+    <string name="signin_sub_muse">Dùng tài khoản Meta: trình duyệt sẽ mở kèm một mã; xác nhận ở đó và BestBuddy sẽ tự quay lại. Hoặc dán khóa API Meta.</string>
     <string name="signin_with_meta">Đăng nhập bằng Meta</string>
     <string name="signin_key_add">Thêm khóa API</string>
     <string name="signin_key_change">Dùng khóa khác</string>
-    <string name="signin_remote_muse">Trên bất kỳ thiết bị nào, mở liên kết bên dưới, đăng nhập tài khoản Meta và xác nhận mã. Buddy sẽ tự hoàn tất.</string>
+    <string name="signin_remote_muse">Trên bất kỳ thiết bị nào, mở liên kết bên dưới, đăng nhập tài khoản Meta và xác nhận mã. BestBuddy sẽ tự hoàn tất.</string>
     <string name="signin_key_title_vibe">Khóa API Mistral</string>
     <string name="signin_key_title_muse">Khóa API Meta</string>
-    <string name="signin_key_info_vibe">Tạo khóa trên trang mà “Lấy khóa” mở ra, sao chép rồi dán vào đây. Khóa nằm trong Linux của Buddy, trong tệp riêng của Vibe (~/.vibe/.env).</string>
-    <string name="signin_key_info_muse">Tạo khóa trên trang mà “Lấy khóa” mở ra (dev.meta.ai), sao chép rồi dán vào đây. Muse Code giữ khóa trong Linux của Buddy (~/.config/muse/auth.json).</string>
+    <string name="signin_key_info_vibe">Tạo khóa trên trang mà “Lấy khóa” mở ra, sao chép rồi dán vào đây. Khóa nằm trong Linux của BestBuddy, trong tệp riêng của Vibe (~/.vibe/.env).</string>
+    <string name="signin_key_info_muse">Tạo khóa trên trang mà “Lấy khóa” mở ra (dev.meta.ai), sao chép rồi dán vào đây. Muse Code giữ khóa trong Linux của BestBuddy (~/.config/muse/auth.json).</string>
     <string name="signin_key_get">Lấy khóa</string>
     <string name="signin_key_hint">Dán khóa</string>
     <string name="signin_key_wrong">Đây có vẻ không phải là khóa. Hãy dán toàn bộ khóa, không có khoảng trắng.</string>
     <string name="signin_key_busy">Hãy hoàn tất hoặc hủy đăng nhập trước, rồi lưu khóa.</string>
     <string name="signin_key_failed">Chưa lưu được khóa:\n%1$s</string>
-    <string name="signin_key_timeout">Việc này mất hơn một phút nên Buddy đã dừng lại.</string>
+    <string name="signin_key_timeout">Việc này mất hơn một phút nên BestBuddy đã dừng lại.</string>
     <string name="signin_key_saved_vibe">Chạy bằng khóa API Mistral của bạn. Chi phí tùy gói của khóa đó tại Mistral.</string>
-    <string name="signin_vibe_account">Đã đăng nhập bằng tài khoản Mistral: Buddy đã lấy từ đó một khóa API cho Vibe. Chi phí tùy gói của bạn tại Mistral.</string>
+    <string name="signin_vibe_account">Đã đăng nhập bằng tài khoản Mistral: BestBuddy đã lấy từ đó một khóa API cho Vibe. Chi phí tùy gói của bạn tại Mistral.</string>
     <string name="signin_key_saved_muse">Chạy bằng khóa API Meta bạn đã thêm.</string>
     <string name="signin_muse_account">Chạy bằng tài khoản Meta của bạn.</string>
 </resources>

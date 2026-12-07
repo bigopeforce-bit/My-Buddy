@@ -305,7 +305,7 @@
     <string name="card_label_from">%1$s · %2$s KAYNAKLI</string>
     <string name="outside_terminal">Bu telefonun terminali</string>
     <string name="outside_computer">Bir bilgisayar</string>
-    <string name="monitor_outside">Buddy dışında</string>
+    <string name="monitor_outside">BestBuddy dışında</string>
     <string name="monitor_outside_hidden">Kendi gizli ekranında · son adım %1$s</string>
     <string name="monitor_outside_screen">Sizin ekranınızda · son adım %1$s</string>
     <string name="monitor_outside_bring">Ekranıma getir</string>
@@ -362,7 +362,7 @@
     <string name="chat_approvals_info">Bu sohbetin, ajanı bir şey yapmadan önce size nasıl sorduğu. Siz değiştirene kadar böyle kalır; yeni sohbetler Sor ile başlar.</string>
     <string name="chat_approvals_ask">Sor</string>
     <string name="chat_approvals_ask_info">Her uygulama, %1$s bölümünde kendisi için belirleneni izler.</string>
-    <string name="chat_approvals_strict_info">%1$s olarak ayarlı uygulamalarda da Buddy göndermeden, paylaşmadan, satın almadan veya silmeden önce sorar.</string>
+    <string name="chat_approvals_strict_info">%1$s olarak ayarlı uygulamalarda da BestBuddy göndermeden, paylaşmadan, satın almadan veya silmeden önce sorar.</string>
     <string name="chat_approvals_apps_set">Ajanın işlem yaptığı yerler ve her uygulamanın %1$s bölümündeki ayarı. Burada yapılan değişiklik tüm sohbetlerde geçerli olur.</string>
     <string name="chat_approvals_routine">Rutin serbest</string>
     <string name="chat_approvals_routine_info">Rutin adımlar her uygulamada kart olmadan ilerler: mesaj göndermek veya denetçinin soracağı bir adım. Her biri sohbete not edilir. Ödeme, satın alma, silme, yükleme, parolalar ve güvenlik ayarları yine size sorar; bankacılık ve ödeme uygulamalarındaki, Ayarlar\'daki ve uygulama mağazalarındaki her şey de öyle.</string>
@@ -508,7 +508,7 @@
     <string name="chat_edited">düzenlendi</string>
     <string name="setup_voice_pause">Şu kadar duraklamadan sonra dinlemeyi bitir</string>
     <string name="setup_voice_auto">Otomatik</string>
-    <string name="setup_voice_pause_info">Duyduğu kelimeler o süre boyunca değişmezse Buddy durur ve gönderir; çevrede müzik veya trafik olsa bile. Otomatik: ses motoru karar verir ve sessizliği bekler.</string>
+    <string name="setup_voice_pause_info">Duyduğu kelimeler o süre boyunca değişmezse BestBuddy durur ve gönderir; çevrede müzik veya trafik olsa bile. Otomatik: ses motoru karar verir ve sessizliği bekler.</string>
     <string name="setup_voice_max">En uzun kayıt</string>
     <string name="setup_voice_no_limit">Sınır yok</string>
     <string name="chat_copy_whole_reply">Yanıtın tamamını kopyala</string>
@@ -524,14 +524,14 @@
     <string name="hub_continuing">Daha önceki bir %1$s oturumuna devam ediliyor. Hâlâ bir terminalde açıksa önce orada kapatın.</string>
     <string name="hub_still_working_attachments">Bu sohbet hâlâ çalışıyor. Ekleri iş bitince gönderin.</string>
     <string name="hub_service_off">%1$s kapalı (Ayarlar → Ajanlar ve modeller). Açın veya bu sohbet için başka bir model seçin.</string>
-    <string name="hub_accessibility_dead">Buddy\'nin erişilebilirlik hizmeti açık olduğu hâlde çalışmıyor: Android Buddy\'yi durdurdu ve hizmeti yeniden başlatmadı, bu yüzden ajanlar telefona erişemiyor. Android Ayarlar → Erişilebilirlik\'te Buddy\'yi kapatıp yeniden açın. Tekrar olmaması için: telefonun uygulama ayarlarında varsa Buddy\'nin otomatik başlamasına izin verin ve mikrofona “Yalnızca bu sefer” değil “Uygulama kullanılırken” izni verin.</string>
-    <string name="hub_accessibility_off">Buddy\'nin erişilebilirlik hizmeti kapalı, bu yüzden ajanlar telefona erişemiyor. Android Ayarlar → Erişilebilirlik\'te Buddy\'yi açın.</string>
-    <string name="voice_mic_while_using">“Uygulama kullanılırken” seçeneğini seçin: “Yalnızca bu sefer” ile Android, Buddy\'den çıktıktan bir dakika sonra onu durdurur, bir görevin ortasında bile.</string>
+    <string name="hub_accessibility_dead">BestBuddy\'nin erişilebilirlik hizmeti açık olduğu hâlde çalışmıyor: Android BestBuddy\'yi durdurdu ve hizmeti yeniden başlatmadı, bu yüzden ajanlar telefona erişemiyor. Android Ayarlar → Erişilebilirlik\'te BestBuddy\'yi kapatıp yeniden açın. Tekrar olmaması için: telefonun uygulama ayarlarında varsa BestBuddy\'nin otomatik başlamasına izin verin ve mikrofona “Yalnızca bu sefer” değil “Uygulama kullanılırken” izni verin.</string>
+    <string name="hub_accessibility_off">BestBuddy\'nin erişilebilirlik hizmeti kapalı, bu yüzden ajanlar telefona erişemiyor. Android Ayarlar → Erişilebilirlik\'te BestBuddy\'yi açın.</string>
+    <string name="voice_mic_while_using">“Uygulama kullanılırken” seçeneğini seçin: “Yalnızca bu sefer” ile Android, BestBuddy\'den çıktıktan bir dakika sonra onu durdurur, bir görevin ortasında bile.</string>
     <string name="hub_thinking">Düşünüyor…</string>
     <string name="hub_still_waiting">Modelin yanıtı hâlâ bekleniyor…</string>
     <string name="hub_still_reading_local">Hâlâ okuyor… Kendi bilgisayarındaki bir model, özellikle ilk yanıtta birkaç dakika sürebilir.</string>
     <string name="hub_no_answer">Model yanıt vermedi. Meşgul olabilir: tekrar deneyin veya sohbetin üst kısmından başka bir model seçin.</string>
-    <string name="hub_helper_gone">Bu çalıştırma yarıda kesildi: Buddy\'nin Linux\'unda ajanı çalıştıran yardımcı durdu. Mesajınızı tekrar gönderin.</string>
+    <string name="hub_helper_gone">Bu çalıştırma yarıda kesildi: BestBuddy\'nin Linux\'unda ajanı çalıştıran yardımcı durdu. Mesajınızı tekrar gönderin.</string>
     <string name="hub_helper_killed">Android, ajanın işlemlerini sonlandırdı. Bazı telefonlar, sayıları çok olduğunda bir uygulamanın arka plan işlemlerini durdurur, örneğin birkaç alt ajanla. Çalışmalarına izin vermek için: Ayarlar → Sistem → Geliştirici seçenekleri → Alt işlem kısıtlamalarını devre dışı bırak.</string>
     <string name="hub_model_set">Model: %1$s</string>
     <string name="hub_effort_set">Çaba: %1$s</string>
@@ -935,7 +935,7 @@
     <string name="setup_custom_colour">Özel renk</string>
     <string name="setup_mirror">İndirme sunucusu</string>
     <string name="setup_mirror_default">Varsayılan</string>
-    <string name="setup_mirror_info">Buddy\'nin Linux\'unun, paketlerinin ve npm ile kurulan ajanların (Codex, OpenCode) nereden indirileceği. Bulunduğunuz yerde kurulumlar başarısız olmadıkça veya çok yavaş ilerlemedikçe Varsayılan\'da bırakın. Başka bir sunucuyla Buddy\'nin Linux\'u ağınızın kendi DNS sunucularını da kullanır.</string>
+    <string name="setup_mirror_info">BestBuddy\'nin Linux\'unun, paketlerinin ve npm ile kurulan ajanların (Codex, OpenCode) nereden indirileceği. Bulunduğunuz yerde kurulumlar başarısız olmadıkça veya çok yavaş ilerlemedikçe Varsayılan\'da bırakın. Başka bir sunucuyla BestBuddy\'nin Linux\'u ağınızın kendi DNS sunucularını da kullanır.</string>
     <string name="setup_mirror_default_sub">Alpine ve npm\'in kendi sunucuları</string>
     <string name="setup_mirror_china">Çin ana karası</string>
     <string name="setup_mirror_russia">Rusya</string>
@@ -979,14 +979,14 @@
     <string name="setup_tailnet_no_address">Bu telefonda Tailscale bağlı değil, bilgisayarlar şu an ona ulaşamaz.</string>
     <string name="setup_tailnet_computer">Bilgisayar %1$d</string>
     <string name="setup_tailnet_pair_info">Bilgisayarda, Tailscale açıkken bunu bir terminalde çalıştır. Bu telefon ardından onayını ister ve bilgisayardaki Claude Code telefon araçlarını kendi anahtarıyla alır.</string>
-    <string name="tools_card_pair">“%1$s” bilgisayarı (Tailscale %2$s) eşlensin mi? Buddy\'nin telefon araçlarını kendi anahtarıyla alır; anahtarı Ayarlar\'dan kaldırabilirsin.</string>
+    <string name="tools_card_pair">“%1$s” bilgisayarı (Tailscale %2$s) eşlensin mi? BestBuddy\'nin telefon araçlarını kendi anahtarıyla alır; anahtarı Ayarlar\'dan kaldırabilirsin.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Ses</string>
-    <string name="setup_assist">Buddy telefonun asistanı olduğunda</string>
-    <string name="setup_assist_info">Android Ayarları → Uygulamalar → Varsayılan uygulamalar → Dijital asistan uygulaması\'ndan Buddy\'yi seç. Güç tuşuna uzun basınca Buddy başlar: Konuş tek bir istek gönderir, Canlı ses sesli bir sohbet başlatır (Codex\'te oturum açık olmalı, yoksa Konuş).</string>
+    <string name="setup_assist">BestBuddy telefonun asistanı olduğunda</string>
+    <string name="setup_assist_info">Android Ayarları → Uygulamalar → Varsayılan uygulamalar → Dijital asistan uygulaması\'ndan BestBuddy\'yi seç. Güç tuşuna uzun basınca BestBuddy başlar: Konuş tek bir istek gönderir, Canlı ses sesli bir sohbet başlatır (Codex\'te oturum açık olmalı, yoksa Konuş).</string>
     <string name="setup_assist_unlocked">Yalnızca telefonun kilidi açıkken</string>
-    <string name="setup_assist_unlocked_info">Güç düğmesine uzun basmak kilit ekranında veya bekleme modunda hiçbir şey yapmaz. Bluetooth kulaklığın ya da arabanın ses düğmesi Buddy\'yi yine de başlatır.</string>
+    <string name="setup_assist_unlocked_info">Güç düğmesine uzun basmak kilit ekranında veya bekleme modunda hiçbir şey yapmaz. Bluetooth kulaklığın ya da arabanın ses düğmesi BestBuddy\'yi yine de başlatır.</string>
     <string name="setup_live_agent">Canlı ses şunu kullanır</string>
     <string name="setup_live_agent_default">Varsayılan</string>
     <string name="setup_live_agent_info">Baloncuğa veya güç tuşuna uzun basarak başlatılan canlı ses bu ajanla yeni bir sohbet açar. Varsayılan, varsayılan ajanındır (şu an %1$s).</string>
@@ -997,9 +997,9 @@
     <string name="setup_voice_input_claude">Claude planınızla Claude Code\'un dikte özelliği: çok doğru. İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Portekizce, Felemenkçe, Türkçe, Rusça, Japonca ve daha fazlasını destekler, ancak Arapçayı desteklemez: Arapça için BestBuddy telefonun tanıyıcısını kullanır. Siz duraklayınca kelimeler görünür.</string>
     <string name="setup_voice_input_chatgpt">ChatGPT planınızla, Codex üzerinden ChatGPT\'nin sesi. Her dili, hatta tek cümlede karışık dilleri bile anlar. Yalnızca sözleriniz kullanılır: ChatGPT\'nin sesli yanıtları kapalıdır ve hiçbir şey çalıştıramaz.</string>
     <string name="setup_voice_input_phone">Telefonunuzun konuşma tanıması (çoğu telefonda Google). Siz konuşurken metin canlı görünür; dillerinizden hangisini konuştuğunuzu algılar.</string>
-    <string name="setup_voice_input_parakeet">NVIDIA\'nın Parakeet konuşma modeli, bu telefonda çalışır: ücretsizdir ve söyledikleriniz telefondan hiç çıkmaz. İngilizcede ve diğer 24 Avrupa dilinde çok doğrudur, dilleri kendisi ayırt eder. Arapça, Türkçe ve Japonca için değil: bu diller için Buddy telefonun tanıyıcısını kullanır. Konuşmayı bırakınca kelimeler görünür.</string>
+    <string name="setup_voice_input_parakeet">NVIDIA\'nın Parakeet konuşma modeli, bu telefonda çalışır: ücretsizdir ve söyledikleriniz telefondan hiç çıkmaz. İngilizcede ve diğer 24 Avrupa dilinde çok doğrudur, dilleri kendisi ayırt eder. Arapça, Türkçe ve Japonca için değil: bu diller için BestBuddy telefonun tanıyıcısını kullanır. Konuşmayı bırakınca kelimeler görünür.</string>
     <string name="parakeet_low_memory">Bu telefonda %1$s bellek var. Parakeet yüklü olduğu sürece bunun yaklaşık 1,2 GB\'ını kullanır: bir sohbet ya da baloncuk açıldığı andan son kullanımından 5 dakika sonrasına kadar. Bu yüzden Android onu kapatabilir.</string>
-    <string name="parakeet_source">NVIDIA\'nın konuşma modeli (CC BY 4.0), Hugging Face\'ten. sherpa-onnx %1$s (Apache-2.0) ve ONNX Runtime (MIT) ile çalışır; bunlar sherpa-onnx\'in GitHub sürümünden gelir. Buddy her indirmeyi sağlama toplamıyla kontrol eder.</string>
+    <string name="parakeet_source">NVIDIA\'nın konuşma modeli (CC BY 4.0), Hugging Face\'ten. sherpa-onnx %1$s (Apache-2.0) ve ONNX Runtime (MIT) ile çalışır; bunlar sherpa-onnx\'in GitHub sürümünden gelir. BestBuddy her indirmeyi sağlama toplamıyla kontrol eder.</string>
     <string name="setup_voice_output">Sesli yanıt</string>
     <string name="setup_voice_output_chatgpt">Yanıtlar ChatGPT\'nin doğal sesiyle okunur (ChatGPT planınızla, Codex üzerinden). ChatGPT ses kullanımınızdan düşülür; kullanılamıyorsa telefonun sesi okur.</string>
     <string name="setup_voice_output_phone">Telefonunuzun metin okuma sesleri, yanıtın dilinde.</string>
@@ -1061,8 +1061,8 @@
     <!-- Settings screen: Experience. -->
     <string name="setup_chat_bubble">Sohbet baloncuğu</string>
     <string name="setup_chat_bubble_info">Diğer uygulamaların üzerinde durur. Gizlemek için ✕ işaretine sürükleyin; bir ajanın onayınıza ihtiyacı olduğunda onay kartları yine de açılır.</string>
-    <string name="setup_bubble_hide_in_app">Buddy açıkken gizle</string>
-    <string name="setup_bubble_hide_in_app_info">Buddy\'nin kendi ekranlarının üzerinde baloncuk olmaz. Bir onay kartı ya da soru için orada yine de belirir ve Buddy\'den çıktığınızda geri gelir.</string>
+    <string name="setup_bubble_hide_in_app">BestBuddy açıkken gizle</string>
+    <string name="setup_bubble_hide_in_app_info">BestBuddy\'nin kendi ekranlarının üzerinde baloncuk olmaz. Bir onay kartı ya da soru için orada yine de belirir ve BestBuddy\'den çıktığınızda geri gelir.</string>
     <string name="setup_tap_action">Baloncuğa dokununca</string>
     <string name="setup_tap_panel">Panel</string>
     <string name="setup_tap_talk">Konuş</string>
@@ -1111,7 +1111,7 @@
     <!-- Errors while installing BestBuddy's built-in Linux (Alpine). Shown after "Install failed:". -->
     <string name="linux_download_corrupt">Alpine indirmesi bozuk (sha256 %1$s)</string>
     <string name="linux_move_failed">Alpine yerine taşınamadı</string>
-    <string name="linux_install_busy">Buddy\'nin Linux\'unda başka bir kurulum hâlâ sürüyor (örneğin arka plan tarayıcısı için Chromium veya bir ajanın araçları). Bittiğinde yeniden deneyin.</string>
+    <string name="linux_install_busy">BestBuddy\'nin Linux\'unda başka bir kurulum hâlâ sürüyor (örneğin arka plan tarayıcısı için Chromium veya bir ajanın araçları). Bittiğinde yeniden deneyin.</string>
     <string name="linux_download_failed_http">İndirme başarısız: HTTP %1$d</string>
     <string name="linux_unsafe_path">Arşivde güvenli olmayan yol: %1$s</string>
     <string name="linux_symlink_failed">symlink %1$s: %2$s</string>
@@ -1518,34 +1518,34 @@
     <string name="background_title">Arka plan modu</string>
     <string name="background_row">Siz telefonunuzu kullanırken ajanlar kendi ekranlarında çalışır</string>
     <string name="background_intro">Arka plan modunda ajan, sizin görmediğiniz kendi ekranında çalışır. Ekranınız, klavyeniz ve Geri tuşunuz sizde kalır; telefon kilitliyken de çalışmaya devam eder.</string>
-    <string name="background_how">Android böyle bir ekranı oluşturmaya yalnızca Kablosuz hata ayıklama ile izin verir; bu yüzden Buddy onunla bir kez, bu telefonun üzerinde eşleşir. Bilgisayar gerekmez.</string>
-    <string name="background_step1">1. Kur\'a dokunun. Buddy, Geliştirici seçenekleri\'ni açar ve Kablosuz hata ayıklama\'yı sizin için bulur.</string>
+    <string name="background_how">Android böyle bir ekranı oluşturmaya yalnızca Kablosuz hata ayıklama ile izin verir; bu yüzden BestBuddy onunla bir kez, bu telefonun üzerinde eşleşir. Bilgisayar gerekmez.</string>
+    <string name="background_step1">1. Kur\'a dokunun. BestBuddy, Geliştirici seçenekleri\'ni açar ve Kablosuz hata ayıklama\'yı sizin için bulur.</string>
     <string name="background_step2">2. Kablosuz hata ayıklama\'yı etkinleştirir (Wi-Fi bağlı olmalı) ve “Eşleme kodu ile cihaz eşle” seçeneğini açar.</string>
-    <string name="background_step3">3. Kodu okur, eşleşir ve sizi buraya geri getirir. Bir yerde durursa o adımı kendiniz yapın, Buddy devam eder.</string>
+    <string name="background_step3">3. Kodu okur, eşleşir ve sizi buraya geri getirir. Bir yerde durursa o adımı kendiniz yapın, BestBuddy devam eder.</string>
     <string name="background_setup">Kur</string>
     <string name="background_open_options">Geliştirici seçeneklerini aç</string>
-    <string name="background_installing">Buddy\'nin Linux\'u için adb indiriliyor…</string>
+    <string name="background_installing">BestBuddy\'nin Linux\'u için adb indiriliyor…</string>
     <string name="background_waiting">Kablosuz hata ayıklama\'da “Eşleme kodu ile cihaz eşle” bekleniyor…</string>
     <string name="background_pairing">Eşleniyor…</string>
     <string name="background_starting">Yardımcı başlatılıyor…</string>
-    <string name="background_using_screen">Buddy kısa bir süre ekranı kullanıyor…</string>
+    <string name="background_using_screen">BestBuddy kısa bir süre ekranı kullanıyor…</string>
     <string name="background_ready">Hazır</string>
     <string name="background_ready_info">Her sohbet için ayrı açın: Sohbet seçenekleri → Arka planda çalış.</string>
     <string name="background_paired">Eşlendi</string>
-    <string name="background_asleep">Yardımcısı çalışmıyor. İlk arka plan göreviyle birlikte ya da şimdi başlar. Telefon yeniden başlatıldıktan sonra Şimdi başlat\'a dokunun: Buddy bunun için Kablosuz hata ayıklama\'yı açar (Wi-Fi bağlı olmalı).</string>
+    <string name="background_asleep">Yardımcısı çalışmıyor. İlk arka plan göreviyle birlikte ya da şimdi başlar. Telefon yeniden başlatıldıktan sonra Şimdi başlat\'a dokunun: BestBuddy bunun için Kablosuz hata ayıklama\'yı açar (Wi-Fi bağlı olmalı).</string>
     <string name="background_start_now">Şimdi başlat</string>
     <string name="background_failed">Olmadı: %1$s</string>
-    <string name="background_needs_linux">Arka plan modu için Buddy\'nin Linux\'u gerekir. Önce bir ajan yükleyin.</string>
+    <string name="background_needs_linux">Arka plan modu için BestBuddy\'nin Linux\'u gerekir. Önce bir ajan yükleyin.</string>
     <string name="background_needs_dev">Önce Geliştirici seçenekleri\'ni açın: Ayarlar → Cihaz hakkında → Derleme numarası\'na 7 kez dokunun.</string>
-    <string name="background_needs_service">Önce Buddy\'nin erişilebilirlik hizmetini açın.</string>
-    <string name="background_no_dialog">Buddy eşleme penceresini zamanında göremedi. Tekrar deneyin.</string>
+    <string name="background_needs_service">Önce BestBuddy\'nin erişilebilirlik hizmetini açın.</string>
+    <string name="background_no_dialog">BestBuddy eşleme penceresini zamanında göremedi. Tekrar deneyin.</string>
     <string name="background_remove">Kaldır</string>
-    <string name="background_remove_text">Buddy eşlemeyi unutur ve yardımcısını durdurur. Sohbetler yeniden gerçek ekranda çalışır.</string>
+    <string name="background_remove_text">BestBuddy eşlemeyi unutur ve yardımcısını durdurur. Sohbetler yeniden gerçek ekranda çalışır.</string>
     <string name="background_default">Yeni sohbetler arka planda çalışır</string>
     <string name="background_default_info">Her sohbetin Sohbet seçenekleri\'nde yine kendi anahtarı vardır.</string>
     <string name="background_restart">Yeniden başlatmadan sonra tekrar başlat</string>
-    <string name="background_restart_info">Telefon yeniden başlatıldıktan sonra, telefonun kilidi açılınca Buddy Kablosuz hata ayıklama\'yı kendisi açar ve yardımcıyı başlatır. Yeniden başlatmadan sonra Wi-Fi gerekir; Kablosuz hata ayıklama\'ya her zaman izin verilen bir ağ olmalıdır. İşe yaramadıysa Şimdi başlat\'a dokunun.</string>
-    <string name="background_restart_cant">Bu telefon Buddy\'nin Kablosuz hata ayıklama\'yı kendisinin açmasına izin vermiyor, bu yüzden burada çalışamaz: yeniden başlatmadan sonra Şimdi başlat\'a dokunun.</string>
+    <string name="background_restart_info">Telefon yeniden başlatıldıktan sonra, telefonun kilidi açılınca BestBuddy Kablosuz hata ayıklama\'yı kendisi açar ve yardımcıyı başlatır. Yeniden başlatmadan sonra Wi-Fi gerekir; Kablosuz hata ayıklama\'ya her zaman izin verilen bir ağ olmalıdır. İşe yaramadıysa Şimdi başlat\'a dokunun.</string>
+    <string name="background_restart_cant">Bu telefon BestBuddy\'nin Kablosuz hata ayıklama\'yı kendisinin açmasına izin vermiyor, bu yüzden burada çalışamaz: yeniden başlatmadan sonra Şimdi başlat\'a dokunun.</string>
     <string name="chat_bg_connected">Bağlı</string>
     <string name="chat_bg_disconnected">Bağlı değil</string>
     <string name="chat_bg_not_set_up">Kurulmadı</string>
@@ -1563,20 +1563,20 @@
     <string name="helper_stopped">Durduruldu</string>
     <string name="helper_of">“%1$s” için alt ajan</string>
     <string name="helper_this_chat">Bu sohbet</string>
-    <string name="background_security">Kablosuz hata ayıklama, eşlenen cihazların bu telefonu kontrol etmesine izin verir. Buddy yalnızca kendini, bu telefonun üzerinde eşler ve yardımcısı yalnızca burayı dinler.</string>
+    <string name="background_security">Kablosuz hata ayıklama, eşlenen cihazların bu telefonu kontrol etmesine izin verir. BestBuddy yalnızca kendini, bu telefonun üzerinde eşler ve yardımcısı yalnızca burayı dinler.</string>
     <string name="background_brought">Ekranınıza taşındı: bu adımı sizin yapmanız gerekiyor. Arka plan modu bu sohbet için artık kapalı.</string>
     <string name="chat_background">Arka planda çalış</string>
     <string name="chat_background_info">Ajan kendi ekranını kullanır, siz de telefonunuzu kullanmaya devam edersiniz. Oturum açma gibi sizin yapmanız gereken bir adım ekranınıza gelir.</string>
     <string name="background_preview">Arka plan ekranı</string>
     <string name="background_show">Ekranımda göster</string>
-    <string name="background_usb_note">Buddy, USB hata ayıklama\'yı da açar. Böylece Wi-Fi kesilip Android Kablosuz hata ayıklama\'yı kapattığında yardımcı çalışmaya devam eder. Açık bırakın.</string>
+    <string name="background_usb_note">BestBuddy, USB hata ayıklama\'yı da açar. Böylece Wi-Fi kesilip Android Kablosuz hata ayıklama\'yı kapattığında yardımcı çalışmaya devam eder. Açık bırakın.</string>
     <string name="background_shell">Telefon komutları</string>
     <string name="background_shell_switch">Ajanlar telefonda komut çalıştırabilir</string>
     <string name="background_shell_info">Linux araçları açık olan sohbetlerde ajan, “adb shell” gibi doğrudan telefonda komut çalıştırabilir: uygulama yükleyip başlatabilir, ayarları değiştirebilir, günlükleri ve dosyaları okuyabilir. Okuduğu bir mesaj veya web sayfası, onu komut çalıştırmaya kandırmaya çalışabilir.</string>
     <string name="background_shell_ask">Her komuttan önce sor</string>
     <string name="background_shell_ask_info">Önce bir onay kartı komutu gösterir. Bu olmadan, kandırılmış bir ajanla telefonunuz arasında hiçbir engel kalmaz: bir komut, onay kartına bile dokunabilir.</string>
     <string name="background_install">Uygulamaları Android\'in penceresi olmadan yükle</string>
-    <string name="background_install_info">Buddy\'nin Linux\'undaki bir uygulamayı, Buddy\'nin kendi kartında evet dediğinizde yardımcı yükler. Android\'in yükleyicisi açılmaz, yani tek soru o karttır. Buddy\'nin kendi güncellemeleri de Güncelle\'ye dokunduktan sonra aynı şekilde yüklenir. Yardımcının çalışıyor olması gerekir.</string>
+    <string name="background_install_info">BestBuddy\'nin Linux\'undaki bir uygulamayı, BestBuddy\'nin kendi kartında evet dediğinizde yardımcı yükler. Android\'in yükleyicisi açılmaz, yani tek soru o karttır. BestBuddy\'nin kendi güncellemeleri de Güncelle\'ye dokunduktan sonra aynı şekilde yüklenir. Yardımcının çalışıyor olması gerekir.</string>
     <string name="tools_card_install">Bu telefona, Android\'in kendi penceresi olmadan yüklensin mi?\n\n%1$s</string>
     <string name="chat_shell_ask_info">Yalnızca bu sohbet için: bir onay kartı her telefon komutunu önce gösterir. Kapalıyken, bu sohbette kandırılmış bir ajanla telefonunuz arasında hiçbir şey kalmaz. Diğer sohbetler Ayarlar → Arka plan modu’nu izler.</string>
     <string name="tools_card_shell">Telefonda çalıştır:\n%1$s</string>
@@ -1727,8 +1727,8 @@
     <string name="setup_step_signin_others">Varsayılan beynin %1$s, ama şunlar hazır: %2$s. Birini varsayılan yap, BestBuddy hemen çalışsın.</string>
     <string name="setup_switch_default">Varsayılanı değiştir</string>
     <string name="setup_switch_default_title">Varsayılan beyin</string>
-    <string name="signin_api_key_on">%1$s Buddy\'de kayıtlı hizmetlerle çalışıyor: bir sohbetin model menüsünden model seç ya da varsayılanını Ayarlar → Ajanlar ve modeller altında belirle.</string>
-    <string name="signin_api_key_on_plan">Sohbetler Buddy\'de kayıtlı hizmetlerin modellerini de kullanabilir (bir sohbetin model menüsünden seç). Ses ve diğer plan özellikleri planını kullanır.</string>
+    <string name="signin_api_key_on">%1$s BestBuddy\'de kayıtlı hizmetlerle çalışıyor: bir sohbetin model menüsünden model seç ya da varsayılanını Ayarlar → Ajanlar ve modeller altında belirle.</string>
+    <string name="signin_api_key_on_plan">Sohbetler BestBuddy\'de kayıtlı hizmetlerin modellerini de kullanabilir (bir sohbetin model menüsünden seç). Ses ve diğer plan özellikleri planını kullanır.</string>
     <string name="fdroid_download_note">Bunlar F-Droid\'den değil, doğrudan yapımcılarından indirilir; bu yüzden F-Droid bunları denetlemedi.</string>
     <string name="api_keys_local_info">Kendi sunucun için (Ollama, LM Studio, llama.cpp): API anahtarını boş bırak. Bilgisayardaysa localhost yerine Wi-Fi\'deki adresini yaz, örneğin http://192.168.1.20:11434/v1.</string>
     <string name="main_section_pinned">Sabitlenenler</string>
@@ -1749,7 +1749,7 @@
     <string name="chat_rename_save">Kaydet</string>
     <string name="onphone_title">Bu telefondaki modeller</string>
     <string name="onphone_row_none">Bir modeli telefonun kendisinde, çevrimdışı çalıştır</string>
-    <string name="onphone_intro">Bir model indir, Buddy onu telefonun kendisinde çalıştırsın: hiçbir şey telefondan çıkmaz ve internet olmadan çalışır. Küçük modeller basit istekleri halleder (pil, bir zamanlayıcı, bir uygulamaya hızlı bakış) ve uzun görevlerde hata yapar. Bir OpenCode sohbetinin model menüsünde \"Bu telefonda\" altından seç; bu sohbetler hafif modu kullanır.</string>
+    <string name="onphone_intro">Bir model indir, BestBuddy onu telefonun kendisinde çalıştırsın: hiçbir şey telefondan çıkmaz ve internet olmadan çalışır. Küçük modeller basit istekleri halleder (pil, bir zamanlayıcı, bir uygulamaya hızlı bakış) ve uzun görevlerde hata yapar. Bir OpenCode sohbetinin model menüsünde \"Bu telefonda\" altından seç; bu sohbetler hafif modu kullanır.</string>
     <string name="onphone_runs_on">Çalıştığı yer</string>
     <string name="onphone_dev_auto">Otomatik</string>
     <string name="onphone_dev_npu">NPU</string>
@@ -1772,7 +1772,7 @@
     <string name="onphone_no_space">Yeterli alan yok: %1$s gerekli, %2$s boş.</string>
     <string name="onphone_delete_title">%s kaldırılsın mı?</string>
     <string name="onphone_delete_text">Telefondan silinir. İstediğin zaman yeniden indirebilirsin.</string>
-    <string name="onphone_source">Motor, llama.cpp\'nin GitHub\'daki resmi Android sürümüdür (%s); modeller Hugging Face\'ten gelir. Buddy her indirmeyi sağlama toplamıyla kontrol eder.</string>
+    <string name="onphone_source">Motor, llama.cpp\'nin GitHub\'daki resmi Android sürümüdür (%s); modeller Hugging Face\'ten gelir. BestBuddy her indirmeyi sağlama toplamıyla kontrol eder.</string>
     <string name="onphone_service">Bu telefonda</string>
     <string name="onphone_note_gemma_e2b">Google\'dan. Snapdragon NPU\'da hızlı: basit, tek adımlı istekler için.</string>
     <string name="onphone_note_gemma_e4b">Google\'dan. Daha büyük ve E2B\'nin yaklaşık yarı hızında. Bolca boş bellek ister.</string>
@@ -1832,13 +1832,13 @@
     <string name="tool_share">Paylaşma</string>
     <string name="tool_share_info">Android\'in paylaşım menüsünü bir metin veya dosyayla açar</string>
     <string name="tool_save_to_downloads">Downloads\'a kaydetme</string>
-    <string name="tool_save_to_downloads_info">Buddy\'nin Linux\'undan Downloads klasörünüze bir dosya kopyalar</string>
+    <string name="tool_save_to_downloads_info">BestBuddy\'nin Linux\'undan Downloads klasörünüze bir dosya kopyalar</string>
     <string name="tool_install_apk">Uygulama yükleme</string>
     <string name="tool_install_apk_info">Bir ajanın oluşturduğu uygulama için Android yükleyicisini açar; Yükle\'ye siz dokunursunuz</string>
     <string name="tool_wait_for_install">Yüklemeyi bekleme</string>
     <string name="tool_wait_for_install_info">Bir uygulamayı yükleyene veya güncelleyene kadar bekler</string>
-    <string name="tool_update_buddy">Buddy\'yi güncelleme</string>
-    <string name="tool_update_buddy_info">Yeni bir Buddy olup olmadığına bakar ve güncellemesini açar</string>
+    <string name="tool_update_buddy">BestBuddy\'yi güncelleme</string>
+    <string name="tool_update_buddy_info">Yeni bir BestBuddy olup olmadığına bakar ve güncellemesini açar</string>
     <string name="tool_device_status">Telefon durumu</string>
     <string name="tool_device_status_info">Pil, ağ, tarih ve saat, boş depolama alanı</string>
     <string name="tool_notifications">Bildirimleri okuma</string>
@@ -1854,7 +1854,7 @@
     <string name="tool_media">Medya kontrolleri</string>
     <string name="tool_media_info">Müzik ve videoları oynatır, duraklatır veya atlar</string>
     <string name="tool_clipboard_read">Panoyu okuma</string>
-    <string name="tool_clipboard_read_info">En son kopyaladığınızı okur; Buddy her seferinde size sorar</string>
+    <string name="tool_clipboard_read_info">En son kopyaladığınızı okur; BestBuddy her seferinde size sorar</string>
     <string name="tool_clipboard_write">Panoya kopyalama</string>
     <string name="tool_clipboard_write_info">Yapıştırmanız için panoya bir metin koyar</string>
     <string name="tool_set_alarm">Alarm kurma</string>
@@ -1918,7 +1918,7 @@
     <string name="hub_tool_call_log">Arama kaydını okuyor</string>
     <string name="hub_tool_sms_list">SMS\'leri okuyor</string>
     <string name="setup_face_too_big">Bu animasyon 16 MB\'tan büyük, bu yüzden baloncuk onu sabit resim olarak gösterir.</string>
-    <string name="background_older">Güncellemeden önceki yardımcı hâlâ çalışıyor, bu yüzden arka plan sohbetleri çalışabilir. Yenisini başlatmak için Buddy\'nin bir kez Kablosuz hata ayıklamaya ihtiyacı var: Şimdi başlat\'a dokunun.</string>
+    <string name="background_older">Güncellemeden önceki yardımcı hâlâ çalışıyor, bu yüzden arka plan sohbetleri çalışabilir. Yenisini başlatmak için BestBuddy\'nin bir kez Kablosuz hata ayıklamaya ihtiyacı var: Şimdi başlat\'a dokunun.</string>
 
     <!-- Routines: tasks saved as their steps, done again without the agent (RoutinesActivity, the routine tool). -->
     <string name="routines_title">Rutinler</string>
@@ -1948,13 +1948,13 @@
     <string name="routines_step_wait">Bekle</string>
     <string name="routines_blanks_info">Bu sefer ne yazsın?</string>
     <string name="routines_blanks_need">Her boşluğu doldur.</string>
-    <string name="routines_need_access">Buddy’nin erişilebilirlik hizmeti kapalı, bu yüzden ekranı kullanamıyor.</string>
+    <string name="routines_need_access">BestBuddy’nin erişilebilirlik hizmeti kapalı, bu yüzden ekranı kullanamıyor.</string>
     <string name="routines_done_title">“%1$s” tamamlandı</string>
     <string name="routines_done_text">Tüm adımlar başarılı oldu.</string>
     <string name="routines_stopped_title">“%1$s” durdu</string>
     <string name="routines_finish">Bir ajandan bitirmesini iste</string>
     <string name="shortcut_talk">Konuş</string>
-    <string name="shortcut_talk_long">Buddy ile konuş</string>
+    <string name="shortcut_talk_long">BestBuddy ile konuş</string>
     <string name="shortcut_bubble">Baloncuk</string>
     <string name="shortcut_bubble_long">Baloncuğu göster</string>
     <string name="shortcut_routine_gone">Bu rutin silindi.</string>
@@ -1980,7 +1980,7 @@
         <item quantity="other">%d rutin</item>
     </plurals>
 
-    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in Buddy's Linux. -->
+    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in BestBuddy's Linux. -->
     <string name="linux_file_sending">%1$s Linux araçlarına gönderiliyor</string>
     <string name="linux_file_progress">%1$s / %2$s</string>
     <string name="linux_file_done">%1$s, %2$s → %3$s</string>
@@ -1991,7 +1991,7 @@
     <string name="linux_file_write_failed">%1$s Linux araçlarına gönderilmedi: %2$s. Kopyalanan kısım silindi.</string>
     <string name="linux_file_gone">%1$s Linux araçlarına gönderilmedi: dosya okunurken kayboldu (geldiği uygulama kapattı ya da taşındı). Kopyalanan kısım silindi.</string>
     <string name="share_linux_title">Eklemek için çok büyük</string>
-    <string name="share_linux_text">%1$s: bir ekin olabileceği 25 MB’tan büyük. Bunun yerine doğrudan Buddy’nin Linux’undaki bu sohbetin klasörüne gönderilsin mi? Ajan, unzip gibi araçlar için yolunu alır.</string>
+    <string name="share_linux_text">%1$s: bir ekin olabileceği 25 MB’tan büyük. Bunun yerine doğrudan BestBuddy’nin Linux’undaki bu sohbetin klasörüne gönderilsin mi? Ajan, unzip gibi araçlar için yolunu alır.</string>
     <string name="share_linux_send">Linux’a gönder</string>
     <string name="chat_linux_files_keep">Linux araçlarına gönderilen dosyaları sohbetten sonra sakla</string>
     <string name="chat_linux_files_keep_info">Sohbet silinince onunla gitmek yerine ~/.buddy/work/incoming klasörüne taşınırlar</string>
@@ -2029,23 +2029,23 @@
     <string name="computers_title">Ajanların çalışabileceği bilgisayarlar</string>
     <string name="computers_intro">Ajanlar kendi bilgisayarlarınızda SSH üzerinden, sizin bir terminalde yapacağınız gibi komut çalıştırır. Komutlar önce bir kartta gösterilir.</string>
     <string name="computers_mode_each">Her komuttan önce sorar</string>
-    <string name="computers_remove_text">Ajanlar artık ona ulaşamaz. Buddy\'nin anahtarı, siz oradan silene kadar authorized_keys dosyasında kalır.</string>
+    <string name="computers_remove_text">Ajanlar artık ona ulaşamaz. BestBuddy\'nin anahtarı, siz oradan silene kadar authorized_keys dosyasında kalır.</string>
     <string name="computers_add">Bilgisayar ekle</string>
-    <string name="computers_need_linux">Bilgisayar eklemek için Buddy\'nin Linux araçları gerekir: önce Ayarlar\'dan yükleyin.</string>
+    <string name="computers_need_linux">Bilgisayar eklemek için BestBuddy\'nin Linux araçları gerekir: önce Ayarlar\'dan yükleyin.</string>
     <string name="computers_name">Ad</string>
     <string name="computers_name_default">Bilgisayarım</string>
     <string name="computers_host">Adres (Tailscale adı veya IP)</string>
     <string name="computers_user">O bilgisayardaki kullanıcı</string>
     <string name="computers_port">SSH bağlantı noktası</string>
     <string name="computers_key_info">Bu satırı bilgisayarın ~/.ssh/authorized_keys dosyasına ekleyin (Windows\'ta: OpenSSH Server\'ı açın, sonra kullanıcı klasörünüzdeki aynı dosyaya ya da yönetici hesabı için administrators_authorized_keys dosyasına):</string>
-    <string name="computers_key_making">Buddy\'nin anahtarı oluşturuluyor…</string>
-    <string name="computers_key_failed">Buddy anahtarını oluşturamadı: %1$s</string>
+    <string name="computers_key_making">BestBuddy\'nin anahtarı oluşturuluyor…</string>
+    <string name="computers_key_failed">BestBuddy anahtarını oluşturamadı: %1$s</string>
     <string name="computers_copy_key">Anahtarı kopyala</string>
     <string name="computers_key_copied">Anahtar kopyalandı</string>
     <string name="computers_check_add">Kontrol et ve ekle</string>
     <string name="computers_fill_in">Adı, adresi ve kullanıcıyı doldurun.</string>
-    <string name="computers_checking">Bilgisayarın Buddy\'yi içeri aldığı kontrol ediliyor…</string>
-    <string name="computers_check_failed">Buddy\'yi içeri almadı:\n%1$s</string>
+    <string name="computers_checking">Bilgisayarın BestBuddy\'yi içeri aldığı kontrol ediliyor…</string>
+    <string name="computers_check_failed">BestBuddy\'yi içeri almadı:\n%1$s</string>
     <string name="computers_added">%1$s eklendi</string>
     <string name="tools_card_computer">%1$s üzerinde çalıştır:\n%2$s</string>
     <string name="activity_computer">%1$s üzerinde</string>
@@ -2060,7 +2060,7 @@
     <string name="cmd_sheet_ended">Bu sohbet şu an çalışmıyor.</string>
     <string name="cmd_sheet_processes">%1$s altında çalışanlar</string>
     <string name="cmd_sheet_loading">Bakılıyor…</string>
-    <string name="cmd_sheet_no_agent">%1$s şu an Buddy\'nin Linux\'unda çalışmıyor.</string>
+    <string name="cmd_sheet_no_agent">%1$s şu an BestBuddy\'nin Linux\'unda çalışmıyor.</string>
     <string name="cmd_sheet_none">Şu an %1$s altında çalışan bir şey yok.</string>
     <string name="cmd_sheet_proc_line">pid %1$d · çalışma süresi %2$s · CPU %3$s</string>
     <string name="cmd_sheet_proc_line_idle">pid %1$d · çalışma süresi %2$s</string>
@@ -2071,10 +2071,10 @@
     <string name="cmd_sheet_stop_text">Başlattıklarıyla birlikte durur. %1$s çalışmaya devam eder ve komutun başarısız olduğunu görür.</string>
     <string name="cmd_sheet_done">Bu komut bitti.</string>
     <string name="walk_button">Eksikleri ayarla (%1$d)</string>
-    <string name="walk_step">%1$s (%2$d/%3$d): izin verin, sonra Buddy\'ye dönün</string>
+    <string name="walk_step">%1$s (%2$d/%3$d): izin verin, sonra BestBuddy\'ye dönün</string>
     <string name="walk_all_set">Her şey hazır</string>
     <string name="walk_left_title">Hâlâ eksik</string>
-    <string name="walk_left_text">Bunlar hâlâ kapalı: %1$s. Buddy onlarsız da çalışır, ama daha az şey yapabilir.</string>
+    <string name="walk_left_text">Bunlar hâlâ kapalı: %1$s. BestBuddy onlarsız da çalışır, ama daha az şey yapabilir.</string>
     <string name="walk_again">Hepsinden yeniden geç</string>
     <string name="walk_notify">Bildirimler</string>
     <string name="walk_exact">Alarmlar ve hatırlatıcılar</string>
@@ -2091,9 +2091,9 @@
     <string name="schedule_events_info">Mesaj, bunlardan biri olduğunda da gönderilir; aralarında en az 10 dakika olur.</string>
     <string name="schedule_wifi_any">Herhangi bir ağ</string>
     <string name="schedule_wifi_location">Ağ seçmek için konuma izin verin: Android, Wi-Fi adlarını yalnızca konum erişimi olan uygulamalara gösterir.</string>
-    <string name="schedule_wifi_named_note">Buddy ağın adını okuyamadığında (konum kapalı), bu çalışmaz.</string>
+    <string name="schedule_wifi_named_note">BestBuddy ağın adını okuyamadığında (konum kapalı), bu çalışmaz.</string>
     <string name="schedule_bt_any">Herhangi bir cihaz</string>
-    <string name="schedule_bt_allow">Yakındaki cihazlar iznini verin: Android, Bluetooth cihazlarını Buddy\'ye yalnızca bu izinle bildirir.</string>
+    <string name="schedule_bt_allow">Yakındaki cihazlar iznini verin: Android, Bluetooth cihazlarını BestBuddy\'ye yalnızca bu izinle bildirir.</string>
     <string name="schedule_bt_none">Eşlenmiş cihaz yok.</string>
     <string name="schedule_cap">Günlük olaylardan çalıştırma sayısı</string>
     <string name="schedule_cap_info">En fazla bu kadar; böylece gidip gelen bir Wi-Fi planınızı tüketemez.</string>
@@ -2105,36 +2105,36 @@
     <string name="walk_bluetooth">Yakındaki cihazlar</string>
     <string name="walk_location">Konum</string>
     <string name="background_mute">Gizli ekranlardaki uygulamaların sesini kapat</string>
-    <string name="background_mute_info">Gizli bir ekranda öndeki bir uygulama ses çıkarmaz (kendiliğinden başlayan bir video gibi), sizin ekranınızda da açık değilse. Buddy, uygulama gizli ekrandan ayrılınca sesini geri açar ve sizin kendiniz sessize aldığınız bir uygulamaya asla dokunmaz. Yardımcının çalışıyor olması gerekir.</string>
+    <string name="background_mute_info">Gizli bir ekranda öndeki bir uygulama ses çıkarmaz (kendiliğinden başlayan bir video gibi), sizin ekranınızda da açık değilse. BestBuddy, uygulama gizli ekrandan ayrılınca sesini geri açar ve sizin kendiniz sessize aldığınız bir uygulamaya asla dokunmaz. Yardımcının çalışıyor olması gerekir.</string>
 
     <!-- Keep Wireless debugging on (DebugLock). -->
     <string name="debug_lock">Kablosuz hata ayıklamayı açık tut</string>
-    <string name="debug_lock_info">Telefon kapatırsa Buddy onu yeniden açar (Wi-Fi’de), böylece yardımcı her zaman yeniden başlayabilir.</string>
+    <string name="debug_lock_info">Telefon kapatırsa BestBuddy onu yeniden açar (Wi-Fi’de), böylece yardımcı her zaman yeniden başlayabilir.</string>
     <string name="debug_lock_channel">Kablosuz hata ayıklama</string>
     <string name="debug_lock_off_title">Kablosuz hata ayıklama kapalı</string>
-    <string name="debug_lock_off_text">Telefon onu kapattı ve Buddy yeniden açamadı. Arka plan modu, yeniden açılana kadar durur: başlatmak için dokunun.</string>
+    <string name="debug_lock_off_text">Telefon onu kapattı ve BestBuddy yeniden açamadı. Arka plan modu, yeniden açılana kadar durur: başlatmak için dokunun.</string>
 
     <!-- Copilot and Pi as agents: setup, sign-in, account and model strings. -->
     <string name="onboarding_brain_copilot">GitHub Copilot planınızı kullanır (Copilot Free de olur).</string>
-    <string name="onboarding_agent_sign_in_copilot">GitHub hesabınızla giriş yapın: Buddy bir kod gösterir, siz bu kodu GitHub sayfasına girersiniz ve Buddy işlemi kendisi tamamlar.</string>
-    <string name="onboarding_agent_download_copilot">Bir kerelik yaklaşık 190 MB indirir (Buddy\'nin Linux\'u, Node.js ve GitHub Copilot CLI).</string>
-    <string name="signin_install_sub_copilot">GitHub Copilot CLI aracını Buddy içinde GitHub Copilot planınızla çalıştırır (Copilot Free de olur).</string>
-    <string name="signin_install_size_copilot">Bir kerelik yaklaşık 190 MB indirir: Buddy\'nin Linux\'u, Node.js ve GitHub Copilot CLI. Kurulduktan sonra yaklaşık 300 MB yer kaplar. Mümkünse Wi-Fi kullanın.</string>
+    <string name="onboarding_agent_sign_in_copilot">GitHub hesabınızla giriş yapın: BestBuddy bir kod gösterir, siz bu kodu GitHub sayfasına girersiniz ve BestBuddy işlemi kendisi tamamlar.</string>
+    <string name="onboarding_agent_download_copilot">Bir kerelik yaklaşık 190 MB indirir (BestBuddy\'nin Linux\'u, Node.js ve GitHub Copilot CLI).</string>
+    <string name="signin_install_sub_copilot">GitHub Copilot CLI aracını BestBuddy içinde GitHub Copilot planınızla çalıştırır (Copilot Free de olur).</string>
+    <string name="signin_install_size_copilot">Bir kerelik yaklaşık 190 MB indirir: BestBuddy\'nin Linux\'u, Node.js ve GitHub Copilot CLI. Kurulduktan sonra yaklaşık 300 MB yer kaplar. Mümkünse Wi-Fi kullanın.</string>
     <string name="signin_title_github">GitHub\'a giriş yapın</string>
-    <string name="signin_sub_copilot">Copilot\'a sahip olduğunuz GitHub hesabını kullanın. Buddy bir kod gösterir; kodu GitHub sayfasına girin, Buddy işlemi kendisi tamamlar.</string>
+    <string name="signin_sub_copilot">Copilot\'a sahip olduğunuz GitHub hesabını kullanın. BestBuddy bir kod gösterir; kodu GitHub sayfasına girin, BestBuddy işlemi kendisi tamamlar.</string>
     <string name="signin_with_github">GitHub ile giriş yap</string>
-    <string name="signin_remote_copilot">Bağlantıyı burada veya herhangi bir cihazda açın, GitHub\'a giriş yapın ve kodu girin. “Burada aç” kodu sizin için kopyalar. Buddy işlemi kendisi tamamlar.</string>
+    <string name="signin_remote_copilot">Bağlantıyı burada veya herhangi bir cihazda açın, GitHub\'a giriş yapın ve kodu girin. “Burada aç” kodu sizin için kopyalar. BestBuddy işlemi kendisi tamamlar.</string>
     <string name="signin_copilot_via_gh">Copilot, Ayarlar → Ajanlar ve modeller → GitHub bölümündeki GitHub girişini kullanır. Copilot\'tan çıkış yapmak için orada GitHub\'dan çıkış yapın.</string>
     <string name="account_tagline_copilot">GitHub Copilot planınızı kullanır</string>
     <string name="models_default_copilot">Copilot\'un varsayılan modeli</string>
-    <string name="setup_step_install_copilot">Buddy kendi küçük Linux\'unu ve GitHub\'dan %1$s ajanını indirir (Node.js ile yaklaşık 190 MB).</string>
-    <string name="setup_step_signin_copilot">GitHub hesabınızla. Buddy, GitHub sayfasına girilecek bir kod gösterir ve ardından işlemi kendisi tamamlar.</string>
+    <string name="setup_step_install_copilot">BestBuddy kendi küçük Linux\'unu ve GitHub\'dan %1$s ajanını indirir (Node.js ile yaklaşık 190 MB).</string>
+    <string name="setup_step_signin_copilot">GitHub hesabınızla. BestBuddy, GitHub sayfasına girilecek bir kod gösterir ve ardından işlemi kendisi tamamlar.</string>
     <string name="onboarding_brain_pi">Pi\'nin kendi ekranında bağladığınız Claude, ChatGPT veya GitHub Copilot planınızı ya da bir API anahtarını kullanır.</string>
     <string name="onboarding_pi_provider">ona bağladığınız sağlayıcı</string>
     <string name="onboarding_agent_sign_in_pi">Pi\'nin kendi ekranında bir sağlayıcı bağlayın: orada /login yazın ve planınızı veya bir API anahtarını seçin.</string>
-    <string name="onboarding_agent_download_pi">Bir kerelik yaklaşık 220 MB indirir (Buddy\'nin Linux\'u, Node.js ve Pi).</string>
-    <string name="signin_install_sub_pi">Pi\'yi Buddy içinde bağladığınız bir sağlayıcıyla çalıştırır: Claude, ChatGPT veya GitHub Copilot planınız ya da bir API anahtarı.</string>
-    <string name="signin_install_size_pi">Bir kerelik yaklaşık 220 MB indirir: Buddy\'nin Linux\'u, Node.js ve Pi. Mümkünse Wi-Fi kullanın.</string>
+    <string name="onboarding_agent_download_pi">Bir kerelik yaklaşık 220 MB indirir (BestBuddy\'nin Linux\'u, Node.js ve Pi).</string>
+    <string name="signin_install_sub_pi">Pi\'yi BestBuddy içinde bağladığınız bir sağlayıcıyla çalıştırır: Claude, ChatGPT veya GitHub Copilot planınız ya da bir API anahtarı.</string>
+    <string name="signin_install_size_pi">Bir kerelik yaklaşık 220 MB indirir: BestBuddy\'nin Linux\'u, Node.js ve Pi. Mümkünse Wi-Fi kullanın.</string>
     <string name="signin_pi_ready">Pi hazır</string>
     <string name="signin_pi_connected">Bağlı: %1$s. Model çipiyle her sohbet için bir model seçin.</string>
     <string name="signin_pi_connect_title">Sağlayıcı bağla</string>
@@ -2142,7 +2142,7 @@
     <string name="signin_pi_connect_note">Claude, ChatGPT veya GitHub Copilot planınızla buradan giriş yapın. Başka bir sağlayıcı veya API anahtarı için Pi’nin kendi ekranı açılır: orada %1$s yazın. %2$s orada birini kaldırır.</string>
     <string name="account_tagline_pi">Bağladığınız bir plan veya API anahtarını kullanır</string>
     <string name="models_default_pi">Pi\'nin varsayılan modeli</string>
-    <string name="setup_step_install_pi">Buddy kendi küçük Linux\'unu ve %1$s ajanını indirir (Node.js ile yaklaşık 220 MB).</string>
+    <string name="setup_step_install_pi">BestBuddy kendi küçük Linux\'unu ve %1$s ajanını indirir (Node.js ile yaklaşık 220 MB).</string>
     <string name="setup_step_signin_pi">Pi\'nin kendi ekranında bir sağlayıcı bağlayın (orada /login): Claude, ChatGPT veya GitHub Copilot planınız ya da bir API anahtarı.</string>
 
     <!-- Agents and models (2.4.0): what new chats use, what's connected, Add a connection, Sign in with OpenRouter, one API service's screen. -->
@@ -2187,7 +2187,7 @@
     <string name="agents_add">Bağlantı ekle</string>
     <string name="agents_installed">Yüklü ajanlar</string>
     <string name="agents_not_installed">%1$s, yüklü değil</string>
-    <string name="agents_installed_info">Bunlar ajanların Buddy içinde çalışan kendi programlarıdır. Claude ve ChatGPT planlarınızın burada çalışmasının nedeni budur.</string>
+    <string name="agents_installed_info">Bunlar ajanların BestBuddy içinde çalışan kendi programlarıdır. Claude ve ChatGPT planlarınızın burada çalışmasının nedeni budur.</string>
     <string name="agents_more">Daha fazla</string>
     <string name="agents_github_none">Bağlı değil</string>
     <plurals name="agents_defaults_set">
@@ -2220,14 +2220,14 @@
     <string name="conn_signed_in">Giriş yapıldı</string>
     <string name="conn_ready">Hazır</string>
     <string name="conn_add_foot">Bir plana giriş yapmak, ajanı henüz yoksa önce onu yükler.</string>
-    <string name="conn_or_choice_info">Giriş yapın, OpenRouter Buddy\'ye ayrı bir anahtar oluştursun: kopyalanacak bir şey yok. Ya da OpenRouter\'da oluşturduğunuz bir anahtarı yapıştırın.</string>
+    <string name="conn_or_choice_info">Giriş yapın, OpenRouter BestBuddy\'ye ayrı bir anahtar oluştursun: kopyalanacak bir şey yok. Ya da OpenRouter\'da oluşturduğunuz bir anahtarı yapıştırın.</string>
     <string name="conn_or_sign_in">OpenRouter ile giriş yap</string>
     <string name="conn_or_paste">Anahtar yapıştır</string>
-    <string name="conn_or_needs_service_title">Buddy\'nin hizmeti kapalı</string>
-    <string name="conn_or_needs_service">OpenRouter sizi bu telefondaki bir adres üzerinden Buddy\'ye geri gönderir; bu adres yalnızca Buddy\'nin erişilebilirlik hizmeti açıkken yanıt verir. Hizmeti açıp yeniden deneyin ya da bunun yerine bir anahtar yapıştırın.</string>
+    <string name="conn_or_needs_service_title">BestBuddy\'nin hizmeti kapalı</string>
+    <string name="conn_or_needs_service">OpenRouter sizi bu telefondaki bir adres üzerinden BestBuddy\'ye geri gönderir; bu adres yalnızca BestBuddy\'nin erişilebilirlik hizmeti açıkken yanıt verir. Hizmeti açıp yeniden deneyin ya da bunun yerine bir anahtar yapıştırın.</string>
     <string name="conn_or_busy">Anahtar OpenRouter\'dan alınıyor…</string>
-    <string name="conn_or_page_done">Buddy\'ye geri dönebilirsiniz.</string>
-    <string name="conn_or_page_expired">Bu giriş süresi doldu veya zaten kullanıldı. Buddy\'de yeniden başlayın.</string>
+    <string name="conn_or_page_done">BestBuddy\'ye geri dönebilirsiniz.</string>
+    <string name="conn_or_page_expired">Bu giriş süresi doldu veya zaten kullanıldı. BestBuddy\'de yeniden başlayın.</string>
     <string name="conn_or_failed">OpenRouter girişi başarısız oldu: %1$s</string>
     <string name="conn_or_no_free">OpenRouter şu anda hiç ücretsiz model listelemedi, bu yüzden seçicilerde tüm modelleri görünüyor. Ücretsiz olanlar “:free” ile biter.</string>
     <string name="conn_status_signed_in">Giriş yapıldı</string>
@@ -2239,16 +2239,16 @@
     <string name="conn_status_no_tools">Araç kullanamıyor</string>
     <string name="conn_balance_left">%1$s kaldı</string>
     <string name="conn_free_left">Bugün kalan ücretsiz model isteği: %1$d.</string>
-    <string name="conn_or_own_key">OpenRouter, Buddy\'ye ayrı bir anahtar oluşturdu. Buddy\'nin erişimini kesmek için anahtarı OpenRouter\'ın Keys sayfasından silin.</string>
+    <string name="conn_or_own_key">OpenRouter, BestBuddy\'ye ayrı bir anahtar oluşturdu. BestBuddy\'nin erişimini kesmek için anahtarı OpenRouter\'ın Keys sayfasından silin.</string>
     <string name="conn_checked">Bağlanırken kontrol edildi</string>
     <string name="conn_checking">Kontrol ediliyor…</string>
     <string name="conn_not_checked">Henüz kontrol edilmedi.</string>
     <string name="conn_check_answers">Model yanıt veriyor</string>
     <string name="conn_check_tools">Bir aracı çağırabiliyor, yani telefonu kullanabilir</string>
     <string name="conn_check_tools_failed">İstendiğinde bir araç çağırmadı</string>
-    <string name="conn_no_tools_warning">%1$s yanıt verdi ama Buddy test ettiğinde bir araç çağıramadı. Bu hâliyle telefonu kullanamaz.</string>
-    <string name="conn_check_fits">Buddy\'nin araçları ve talimatları (yaklaşık %1$s token), modelin %2$s boyutundaki belleğine sığıyor. Ajanın kendi istemi bunun üstüne eklenir.</string>
-    <string name="conn_check_fits_not">Buddy\'nin araçları ve talimatları tek başına (yaklaşık %1$s token) modelin %2$s boyutundaki belleğine sığmıyor.</string>
+    <string name="conn_no_tools_warning">%1$s yanıt verdi ama BestBuddy test ettiğinde bir araç çağıramadı. Bu hâliyle telefonu kullanamaz.</string>
+    <string name="conn_check_fits">BestBuddy\'nin araçları ve talimatları (yaklaşık %1$s token), modelin %2$s boyutundaki belleğine sığıyor. Ajanın kendi istemi bunun üstüne eklenir.</string>
+    <string name="conn_check_fits_not">BestBuddy\'nin araçları ve talimatları tek başına (yaklaşık %1$s token) modelin %2$s boyutundaki belleğine sığmıyor.</string>
     <string name="conn_check_no_model">Kontrol edilecek bir model listelemiyor.</string>
     <string name="conn_check_no_call">Aracı çağırmak yerine kelimelerle yanıt verdi.</string>
     <string name="conn_checked_how">%1$s, %2$s gibi sorularak, %3$s</string>
@@ -2277,18 +2277,18 @@
     <string name="signin_pi_paste_hint">Sayfanın gösterdiği kod</string>
     <string name="signin_pi_send_code">Kodu gönder</string>
     <string name="signin_pi_enter_code">Bu kodu sayfaya girin (açtığınızda kopyalanır):</string>
-    <string name="signin_pi_copy_code">Sayfada giriş yapın, gösterilen kodu kopyalayıp geri dönün: gerisini Buddy halleder.</string>
+    <string name="signin_pi_copy_code">Sayfada giriş yapın, gösterilen kodu kopyalayıp geri dönün: gerisini BestBuddy halleder.</string>
     <string name="signin_pi_checking">Kontrol ediliyor…</string>
     <string name="signin_pi_signed_in">Pi, %1$s ile giriş yaptı</string>
     <string name="signin_pi_failed">Giriş yapılmadı:\n%1$s</string>
     <string name="debug_lock_ask_title">Bu Wi-Fi’de kablosuz hata ayıklamaya izin verin</string>
     <string name="debug_lock_ask_text">Telefonunuz bunu bu Wi-Fi erişim noktasında yine kapattı (mesh ağda birkaç tane vardır). Buraya dokunun ve Kablosuz hata ayıklamayı açın: telefonunuz o zaman sorar. “Bu ağda her zaman izin ver”i işaretleyip İzin ver\'e dokunun.</string>
 
-    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in Buddy. -->
+    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in BestBuddy. -->
     <string name="api_keys_key_optional_hint">API anahtarı (isteğe bağlı)</string>
     <string name="conn_shown">Seçicilerde gösterilen</string>
     <string name="conn_shown_count">%1$d / %2$d</string>
-    <string name="signin_services_also">%1$s sohbetleri Buddy\'de kayıtlı hizmetlerin modellerini de kullanabilir: sohbetin model menüsünden birini seç.</string>
+    <string name="signin_services_also">%1$s sohbetleri BestBuddy\'de kayıtlı hizmetlerin modellerini de kullanabilir: sohbetin model menüsünden birini seç.</string>
     <string name="chat_attach_files_linux_sub">PDF, belge, her şey. 25 MB’tan büyükse doğrudan bu sohbetin Linux araçlarına gider, boyutu ne olursa olsun.</string>
     <string name="chat_attach_big_to_linux">Eklemek için çok büyük: bu sohbetin Linux araçlarına gönderiliyor. Oraya ulaşınca Dosyalar’da (sohbet seçenekleri) görebilirsiniz.</string>
     <string name="chat_attach_in_linux">Linux araçlarında</string>
@@ -2305,7 +2305,7 @@
     <string name="conn_fact_opencode_account">Hesap yok, giriş yok: OpenCode yüklenir yüklenmez çalışırlar.</string>
     <string name="conn_fact_opencode_privacy">Ücretsiz modellerin bazıları gönderdiklerinizi saklar ve modeli geliştirmek için kullanır. Hangileri olduğunu OpenCode\'un Zen sayfası söyler.</string>
     <string name="conn_agy_free">Antigravity\'nin ücretsiz planı</string>
-    <string name="conn_fact_agy_get">Google\'ın $0 planı; kotası her hafta yenilenir. Buddy\'nin kendi kullanımında yaklaşık 300 istekten sonra durdu ve yaklaşık bir hafta sonra geri geldi. Kotayı Google belirler ve değiştirebilir.</string>
+    <string name="conn_fact_agy_get">Google\'ın $0 planı; kotası her hafta yenilenir. BestBuddy\'nin kendi kullanımında yaklaşık 300 istekten sonra durdu ve yaklaşık bir hafta sonra geri geldi. Kotayı Google belirler ve değiştirebilir.</string>
     <string name="conn_fact_agy_account">Bir Google hesabıyla giriş yaparsınız.</string>
     <string name="conn_fact_agy_privacy">Google, gönderdiklerinizi ürünlerini geliştirmek için kullanır ve Google\'daki kişiler bunları okuyabilir. Gizli hiçbir şey göndermeyin.</string>
     <string name="conn_fact_or_get">Adı “:free” ile biten modeller: günde 50, dakikada 20 istek. Hesap 10 kredi satın aldıktan sonra günde 1000.</string>
@@ -2321,7 +2321,7 @@
     <string name="conn_fact_gemini_privacy">Google, gönderdiklerinizi ürünlerini geliştirmek için kullanır ve inceleyiciler bunları okuyabilir: kişisel veya gizli hiçbir şey göndermeyin. AEA, İsviçre ve Birleşik Krallık\'ta ücretli hizmet koşulları geçerlidir ve bu şekilde kullanılmaz.</string>
     <string name="conn_fact_gemini_region">Yalnızca Google\'ın Gemini API için listelediği ülkelerde.</string>
     <string name="conn_plans_lead">Zaten parasını ödediğiniz planla giriş yapın: API anahtarı yok, ikinci bir fatura yok.</string>
-    <string name="conn_keys_lead">Kullanıma göre ücret alan ve bunu anahtarın hesabına yansıtan bir hizmetten bir anahtar. Buddy anahtarları telefonda şifreli tutar ve ajanlar onları asla görmez.</string>
+    <string name="conn_keys_lead">Kullanıma göre ücret alan ve bunu anahtarın hesabına yansıtan bir hizmetten bir anahtar. BestBuddy anahtarları telefonda şifreli tutar ve ajanlar onları asla görmez.</string>
     <string name="conn_keys_many">Tek anahtarın ardında birçok model</string>
     <string name="conn_keys_makers">Modelleri yapan şirketten</string>
     <string name="conn_keys_fast">Hızlı</string>
@@ -2338,17 +2338,17 @@
     <string name="conn_servers_yours">Sunucularınız</string>
     <string name="conn_servers_title">Kendi model sunucunuz</string>
     <string name="conn_servers_what">OpenAI biçimini konuşan herhangi bir sunucu: %1$s ve diğerleri.</string>
-    <string name="conn_servers_address">Adresini girin, Buddy sunduğu modelleri yüklesin. Bilgisayardaki bir sunucu için bu, localhost değil, bilgisayarın ağınızdaki adresidir.</string>
+    <string name="conn_servers_address">Adresini girin, BestBuddy sunduğu modelleri yüklesin. Bilgisayardaki bir sunucu için bu, localhost değil, bilgisayarın ağınızdaki adresidir.</string>
     <string name="conn_servers_private">Gizli: gönderdikleriniz sunucunuza gider ve ağınızda kalır.</string>
     <string name="conn_servers_key">Sunucunuz istemediği sürece anahtar gerekmez.</string>
     <string name="conn_servers_start">Her zamanki adresi doldurulmuş olarak:</string>
     <string name="conn_servers_add">Sunucu ekle</string>
-    <!-- Files (2.4.0): the browser of Buddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
+    <!-- Files (2.4.0): the browser of BestBuddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
     <string name="files_title">Dosyalar</string>
-    <string name="files_row_info">Buddy’nin Linux’unda ne var: her boyutta dosya yükleyin, açın, paylaşın veya silin</string>
-    <string name="chat_files_row">Projeler ve bu sohbetin Buddy’nin Linux’undaki dosyaları</string>
+    <string name="files_row_info">BestBuddy’nin Linux’unda ne var: her boyutta dosya yükleyin, açın, paylaşın veya silin</string>
+    <string name="chat_files_row">Projeler ve bu sohbetin BestBuddy’nin Linux’undaki dosyaları</string>
     <string name="chat_files_row_size">Projeler ve bu sohbetin dosyaları · bu sohbete %1$s gönderildi</string>
-    <string name="files_intro">Linux araçlarını kullanan ajanların çalıştığı Buddy’nin Linux’unda ne var. Onlar için bir klasöre dosya yükleyin veya yaptıklarını dışarı alın.</string>
+    <string name="files_intro">Linux araçlarını kullanan ajanların çalıştığı BestBuddy’nin Linux’unda ne var. Onlar için bir klasöre dosya yükleyin veya yaptıklarını dışarı alın.</string>
     <string name="files_projects">Çalışma alanı</string>
     <string name="files_projects_info">Ajanların çalışma alanı, her proje için bir klasör</string>
     <string name="files_projects_shared_info">Bu sohbet, proje klasörü olmayan her sohbet gibi burada çalışır</string>
@@ -2399,7 +2399,7 @@
     <string name="files_show_more">Daha fazla göster (%1$d kaldı)</string>
     <string name="files_list_failed">Bu klasör gösterilemiyor: %1$s</string>
     <string name="files_link">%1$s konumuna bağlantı</string>
-    <string name="files_link_info">Buddy’nin Linux’unda oluşturulmuş bir bağlantı. Buddy buradaki bağlantıları asla açmaz ve izlemez: gösterdikleri yer bu klasörlerin dışında olabilir.</string>
+    <string name="files_link_info">BestBuddy’nin Linux’unda oluşturulmuş bir bağlantı. BestBuddy buradaki bağlantıları asla açmaz ve izlemez: gösterdikleri yer bu klasörlerin dışında olabilir.</string>
     <string name="files_open">Aç</string>
     <string name="files_share">Paylaş</string>
     <string name="files_save">Downloads’a kaydet</string>
@@ -2425,8 +2425,8 @@
     <string name="files_delete_failed">Her şey silinemedi. %1$s</string>
     <string name="files_saving">%1$s, Downloads klasörüne kaydediliyor… %2$s</string>
     <plurals name="files_saved_many">
-        <item quantity="one">%1$d dosya Downloads/Buddy konumuna kaydedildi.</item>
-        <item quantity="other">%1$d dosya Downloads/Buddy konumuna kaydedildi.</item>
+        <item quantity="one">%1$d dosya Downloads/BestBuddy konumuna kaydedildi.</item>
+        <item quantity="other">%1$d dosya Downloads/BestBuddy konumuna kaydedildi.</item>
     </plurals>
     <string name="files_save_failed">%1$s kaydedilemedi: %2$s</string>
     <string name="files_rename_failed">%1$s yeniden adlandırılamadı: %2$s</string>
@@ -2438,7 +2438,7 @@
     <string name="files_attachments_hint">Bunlar bu sohbette eklediklerinizin kopyalarıdır. Ajana başka bir dosya vermek için dosyayı çalışma alanına veya Linux araçlarına gönderilenlere yükleyin.</string>
     <string name="debug_lock_settings_text">Açık olana kadar arka plan modu yeniden başlayamaz. Telefon sorarsa “Bu ağda her zaman izin ver”i işaretleyip İzin ver’e dokunun.</string>
     <string name="debug_lock_turn_on">Aç</string>
-    <string name="debug_lock_by_hand">Kablosuz hata ayıklamayı burada açın, sonra Buddy\'ye dönün.</string>
+    <string name="debug_lock_by_hand">Kablosuz hata ayıklamayı burada açın, sonra BestBuddy\'ye dönün.</string>
 
     <!-- A chat's team (Team): Chat options, the setup sheet, the chat -->
     <string name="chat_team">Takım</string>
@@ -2515,7 +2515,7 @@
     <string name="team_card_change">Takım değiştirilsin mi?</string>
     <string name="hub_tool_team_start">Takım öneriliyor</string>
     <string name="tool_team_start">Takım başlatma</string>
-    <string name="tool_team_start_info">Sohbetin ajanı, istediklerinizle Buddy\'nin takım kurulumunu açar; orada “Takımı başlat”a dokunduğunuzda takım başlar</string>
+    <string name="tool_team_start_info">Sohbetin ajanı, istediklerinizle BestBuddy\'nin takım kurulumunu açar; orada “Takımı başlat”a dokunduğunuzda takım başlar</string>
     <string name="team_card_add">Ekle: %1$s, %2$s üzerinde</string>
     <string name="team_card_remove">Kaldır: %1$s</string>
     <string name="team_card_rename">“%1$s” adını “%2$s” yap</string>
@@ -2567,7 +2567,7 @@
     <string name="team_started_busy_agent">Ekip açık. Lider hâlâ çalışıyordu, bu yüzden onun için seçtiğiniz ajan ve model değişmedi (bitince üstten değiştirin).</string>
     <string name="team_changed_busy_agent">Lider hâlâ çalışıyordu, bu yüzden onun için seçtiğiniz ajan ve model değişmedi (bitince üstten değiştirin).</string>
     <string name="team_carry_on">%1$s yanıtladı: lider devam ediyor.</string>
-    <string name="background_type_code">Buddy eşleme kodunu alamadı. “Cihazı eşleme koduyla eşle” açıksa açık bırakın ve 6 haneli kodu buraya yazın.</string>
+    <string name="background_type_code">BestBuddy eşleme kodunu alamadı. “Cihazı eşleme koduyla eşle” açıksa açık bırakın ve 6 haneli kodu buraya yazın.</string>
     <string name="background_no_code">Henüz açık değil</string>
     <string name="takeover_nothing">Gizli ekranında açık bir şey yok.</string>
     <string name="takeover_bar_title">%1$s ekranı sende</string>
@@ -2608,16 +2608,16 @@
     <string name="signin_opencode_signed_in">OpenCode\'a giriş yapıldı: %1$s</string>
     <string name="signin_opencode_account_note">OpenCode hesabın Go planının modellerini ve hesabına faturalanan Zen modellerini getirir. Model menüsüne eklenirler. Kuruluşunun OpenCode Console\'daki talimatları, becerileri ve araçları da onunla gelir.</string>
     <string name="signin_opencode_needs_update">Giriş için OpenCode 2.3 veya daha yenisi gerekir. Önce güncellemeleri denetle.</string>
-    <string name="signin_approve_opencode">Sayfanın %1$s gösterdiğini kontrol et, sonra onayla. Buddy kendiliğinden geri döner.</string>
-    <string name="signin_remote_opencode">Herhangi bir cihazda aşağıdaki bağlantıyı aç, OpenCode\'a giriş yap ve kodu onayla. Buddy gerisini kendisi bitirir.</string>
+    <string name="signin_approve_opencode">Sayfanın %1$s gösterdiğini kontrol et, sonra onayla. BestBuddy kendiliğinden geri döner.</string>
+    <string name="signin_remote_opencode">Herhangi bir cihazda aşağıdaki bağlantıyı aç, OpenCode\'a giriş yap ve kodu onayla. BestBuddy gerisini kendisi bitirir.</string>
     <string name="signin_opencode_sign_out">OpenCode\'dan çıkış yap</string>
     <string name="signin_opencode_sign_out_title">OpenCode\'dan çıkış yapılsın mı?</string>
-    <string name="signin_opencode_sign_out_text">Zen modelleri ve Go anahtarı olmadan Go modelleri, yeniden giriş yapana kadar Buddy\'de çalışmaz. Ücretsiz modeller kalır. Bu, terminalde eklenen bir OpenCode hesabını da kaldırır.</string>
+    <string name="signin_opencode_sign_out_text">Zen modelleri ve Go anahtarı olmadan Go modelleri, yeniden giriş yapana kadar BestBuddy\'de çalışmaz. Ücretsiz modeller kalır. Bu, terminalde eklenen bir OpenCode hesabını da kaldırır.</string>
     <string name="signin_opencode_sign_out_failed">Çıkış tamamlanmadı. %1$s</string>
     <string name="go_key_add">OpenCode Go anahtarı ekle</string>
     <string name="go_key_change">OpenCode Go anahtarını değiştir</string>
     <string name="go_key_title">OpenCode Go anahtarı</string>
-    <string name="go_key_info">OpenCode Console\'daki API anahtarını yapıştır. Buddy onu OpenCode\'a verir, OpenCode da Buddy\'nin Linux\'unda saklar: Go modelleri yalnızca OpenCode\'un kendisi üzerinden çalışır. Buddy kopya tutmaz ve yedekler onu dışarıda bırakır.</string>
+    <string name="go_key_info">OpenCode Console\'daki API anahtarını yapıştır. BestBuddy onu OpenCode\'a verir, OpenCode da BestBuddy\'nin Linux\'unda saklar: Go modelleri yalnızca OpenCode\'un kendisi üzerinden çalışır. BestBuddy kopya tutmaz ve yedekler onu dışarıda bırakır.</string>
     <string name="go_key_hint">OpenCode anahtarın</string>
     <string name="go_key_wrong">Bu bir anahtara benzemiyor.</string>
     <string name="go_key_saving">Anahtar OpenCode\'a veriliyor…</string>
@@ -2627,7 +2627,7 @@
     <string name="go_key_on">OpenCode Go anahtarı kaydedildi.</string>
     <string name="go_key_remove">Anahtarı kaldır</string>
     <string name="go_key_remove_title">OpenCode Go anahtarı kaldırılsın mı?</string>
-    <string name="go_key_remove_text">Buddy kendi anahtarını OpenCode\'dan çıkarır. Go modelleri bundan sonra OpenCode hesabına ya da terminalde eklediğin bir Go anahtarına ihtiyaç duyar.</string>
+    <string name="go_key_remove_text">BestBuddy kendi anahtarını OpenCode\'dan çıkarır. Go modelleri bundan sonra OpenCode hesabına ya da terminalde eklediğin bir Go anahtarına ihtiyaç duyar.</string>
     <string name="go_key_remove_failed">OpenCode anahtarı kaldırmadı. %1$s</string>
     <string name="go_key_removed">OpenCode Go anahtarı kaldırıldı.</string>
     <string name="conn_opencode_go">OpenCode Go</string>
@@ -2635,12 +2635,12 @@
     <string name="conn_opencode_account_in">OpenCode hesabına giriş yapıldı</string>
     <string name="models_opencode_zen">OpenCode Zen (hesabına faturalanır)</string>
     <string name="agents_opencode_account">OpenCode hesabı</string>
-    <string name="backup_opencode_left_out">OpenCode\'un sohbet kayıtları içinde yok: Buddy OpenCode\'un girişlerini onlardan çıkaramadı.</string>
-    <string name="backup_opencode_kept">OpenCode\'un sohbet kayıtları geri yüklenmedi: Buddy girişleri onlardan çıkaramadı. OpenCode\'u kur, sonra yeniden geri yükle.</string>
-    <string name="backup_opencode_not_restored">OpenCode\'un sohbet kayıtları geri yüklenmedi: Buddy bu telefonun girişlerini koruyarak girişleri onlardan çıkaramadı.</string>
+    <string name="backup_opencode_left_out">OpenCode\'un sohbet kayıtları içinde yok: BestBuddy OpenCode\'un girişlerini onlardan çıkaramadı.</string>
+    <string name="backup_opencode_kept">OpenCode\'un sohbet kayıtları geri yüklenmedi: BestBuddy girişleri onlardan çıkaramadı. OpenCode\'u kur, sonra yeniden geri yükle.</string>
+    <string name="backup_opencode_not_restored">OpenCode\'un sohbet kayıtları geri yüklenmedi: BestBuddy bu telefonun girişlerini koruyarak girişleri onlardan çıkaramadı.</string>
     <string name="storage_title">Depolama</string>
-    <string name="storage_row">Buddy\'nin bu telefonda tuttukları ve boşaltabilecekleriniz</string>
-    <string name="storage_uses">Buddy %1$s kullanıyor</string>
+    <string name="storage_row">BestBuddy\'nin bu telefonda tuttukları ve boşaltabilecekleriniz</string>
+    <string name="storage_uses">BestBuddy %1$s kullanıyor</string>
     <string name="storage_free">Telefonda %1$s boş</string>
     <string name="storage_measuring">Ölçülüyor… şimdiye kadar %1$s</string>
     <string name="storage_measuring_short">Ölçülüyor…</string>
@@ -2658,19 +2658,19 @@
     <string name="storage_caches">İndirme önbellekleri</string>
     <string name="storage_caches_info">npm ve pip indirmeleri. Gerektiğinde yeniden indirilir.</string>
     <string name="storage_tmp">Linux geçici dosyaları</string>
-    <string name="storage_tmp_info">Buddy\'nin Linux\'undaki /tmp</string>
+    <string name="storage_tmp_info">BestBuddy\'nin Linux\'undaki /tmp</string>
     <string name="storage_steps">Adım resimleri</string>
     <string name="storage_steps_info">Adımları gör\'ün gösterdikleri, her sohbetin son 3 çalışması için</string>
     <string name="storage_backups">Yedekler</string>
     <plurals name="storage_backups_count">
-        <item quantity="one">Downloads/Buddy içinde %1$d yedek, yukarıda sayılmadı</item>
-        <item quantity="other">Downloads/Buddy içinde %1$d yedek, yukarıda sayılmadı</item>
+        <item quantity="one">Downloads/BestBuddy içinde %1$d yedek, yukarıda sayılmadı</item>
+        <item quantity="other">Downloads/BestBuddy içinde %1$d yedek, yukarıda sayılmadı</item>
     </plurals>
-    <string name="storage_backups_info">Downloads/Buddy içinde, bu telefonda yapıldı</string>
+    <string name="storage_backups_info">Downloads/BestBuddy içinde, bu telefonda yapıldı</string>
     <string name="storage_backup_delete">Bu yedek silinsin mi?</string>
     <string name="storage_projects_info">Projeler ve sohbetlerin kendi klasörleri</string>
     <string name="storage_agent_info">Program, ayarlar ve konuşmalar</string>
-    <string name="storage_rest">Buddy\'nin Linux\'u ve geri kalanı</string>
+    <string name="storage_rest">BestBuddy\'nin Linux\'u ve geri kalanı</string>
     <string name="storage_rest_info">Uygulama, Linux\'u, ayarlar ve yukarıda olmayan her şey. Burada silinmez.</string>
     <string name="storage_open">Aç</string>
     <string name="storage_clear">Temizle</string>
@@ -2726,7 +2726,7 @@
     <string name="auto_state_no_time">sınırında, süre belirtilmedi</string>
     <string name="auto_state_not_set_up">kurulmadı</string>
     <string name="auto_sheet_title">Otomatik\'in ajanları</string>
-    <string name="auto_sheet_footer">Süreler her ajanın kendi mesajından gelir. Süre vermeyen bir ajan, Buddy beklerken saatte bir yeniden denenir.</string>
+    <string name="auto_sheet_footer">Süreler her ajanın kendi mesajından gelir. Süre vermeyen bir ajan, BestBuddy beklerken saatte bir yeniden denenir.</string>
     <string name="auto_untick_running">%1$s yaptığı işi bitirir. Sonraki mesajın %2$s\'a gider.</string>
     <string name="auto_untick_running_none">%1$s yaptığı işi bitirir. Sonraki mesajın için başka bir ajan işaretle.</string>
     <string name="auto_pick_model">Bunun yerine bir model seç</string>
@@ -2734,11 +2734,11 @@
     <string name="auto_chip_waiting">Otomatik · bekliyor</string>
     <string name="auto_note_before">Otomatik: %1$s sınırına ulaştı, yaklaşık %2$s sonra geri döner. %3$s ile devam ediliyor.</string>
     <string name="auto_note_before_no_time">Otomatik: %1$s sınırına ulaştı. %2$s ile devam ediliyor.</string>
-    <string name="auto_note_all_out">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. %1$s yaklaşık %2$s sonra geri dönecek ve Buddy o zaman onunla devam edecek.</string>
-    <string name="auto_note_all_out_mixed">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. %1$s yaklaşık %2$s sonra geri dönecek; Buddy diğerlerini saatte bir deniyor. İlk geri dönenle devam eder.</string>
-    <string name="auto_note_all_out_hourly">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. Hiçbiri süre vermedi, bu yüzden Buddy onları saatte bir deniyor ve ilk geri dönenle devam ediyor.</string>
+    <string name="auto_note_all_out">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. %1$s yaklaşık %2$s sonra geri dönecek ve BestBuddy o zaman onunla devam edecek.</string>
+    <string name="auto_note_all_out_mixed">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. %1$s yaklaşık %2$s sonra geri dönecek; BestBuddy diğerlerini saatte bir deniyor. İlk geri dönenle devam eder.</string>
+    <string name="auto_note_all_out_hourly">Otomatik: tüm ücretsiz ajanlar sınırlarına ulaştı. Hiçbiri süre vermedi, bu yüzden BestBuddy onları saatte bir deniyor ve ilk geri dönenle devam ediyor.</string>
     <string name="auto_note_busy">Otomatik: %1$s şu anda aşırı yüklü. %2$s ile devam ediliyor.</string>
-    <string name="auto_note_all_busy">Otomatik: tüm ücretsiz ajanlar şu anda aşırı yüklü ya da sınırında. Buddy her dakika yeniden dener ve ilk yanıt verenle devam eder.</string>
+    <string name="auto_note_all_busy">Otomatik: tüm ücretsiz ajanlar şu anda aşırı yüklü ya da sınırında. BestBuddy her dakika yeniden dener ve ilk yanıt verenle devam eder.</string>
     <string name="auto_waiting_card">Otomatik ücretsiz bir ajan bekliyor.</string>
     <string name="auto_last_tried">Son deneme: %1$s.</string>
     <string name="auto_stop_waiting">Beklemeyi bırak</string>
@@ -2757,10 +2757,10 @@
     <string name="account_tagline_muse">Meta hesabınızı veya bir API anahtarını kullanır</string>
     <string name="models_default_vibe">Vibe\'ın varsayılan modeli</string>
     <string name="models_default_muse">Muse Code\'un varsayılan modeli</string>
-    <string name="setup_step_signin_vibe">Mistral hesabınla ya da Buddy\'ye yapıştırılan bir Mistral API anahtarıyla. Mistral\'ın ücretsiz planı da olur.</string>
-    <string name="setup_step_signin_muse">Meta hesabınızla (tarayıcı açılır; kodu orada onaylayın) veya Buddy\'ye yapıştırılan bir Meta API anahtarıyla.</string>
-    <string name="setup_step_install_vibe">Buddy kendi küçük Linux\'unu ve %1$s\'u indirir (Python ile birlikte yaklaşık 180 MB).</string>
-    <string name="setup_step_install_muse">Buddy kendi küçük Linux\'unu ve Meta\'dan %1$s\'u indirir (yaklaşık 420 MB).</string>
+    <string name="setup_step_signin_vibe">Mistral hesabınla ya da BestBuddy\'ye yapıştırılan bir Mistral API anahtarıyla. Mistral\'ın ücretsiz planı da olur.</string>
+    <string name="setup_step_signin_muse">Meta hesabınızla (tarayıcı açılır; kodu orada onaylayın) veya BestBuddy\'ye yapıştırılan bir Meta API anahtarıyla.</string>
+    <string name="setup_step_install_vibe">BestBuddy kendi küçük Linux\'unu ve %1$s\'u indirir (Python ile birlikte yaklaşık 180 MB).</string>
+    <string name="setup_step_install_muse">BestBuddy kendi küçük Linux\'unu ve Meta\'dan %1$s\'u indirir (yaklaşık 420 MB).</string>
     <string name="agents_on_vibe">Mistral API anahtarınızla</string>
     <string name="agents_on_mistral">Mistral hesabınla</string>
     <string name="agents_on_muse">Meta hesabınızla</string>
@@ -2771,36 +2771,36 @@
     <string name="onboarding_brain_vibe">Mistral hesabını ya da bir API anahtarını kullanır (Mistral\'ın ücretsiz planı da olur).</string>
     <string name="onboarding_brain_muse">Meta hesabınızı veya bir Meta API anahtarını kullanır.</string>
     <string name="onboarding_agent_sign_in_vibe">Mistral hesabınla giriş yap ya da bir Mistral API anahtarı yapıştır.</string>
-    <string name="onboarding_agent_sign_in_muse">Meta hesabınızla giriş yapın: tarayıcı açılır; kodu orada onaylayın, Buddy kendiliğinden geri döner. Bir Meta API anahtarı da olur.</string>
-    <string name="onboarding_agent_download_vibe">Bir kerelik yaklaşık 180 MB indirir (Buddy\'nin Linux\'u, Python ve Mistral Vibe).</string>
-    <string name="onboarding_agent_download_muse">Bir kerelik yaklaşık 420 MB indirir (Buddy\'nin Linux\'u ve Meta\'dan Muse Code).</string>
-    <string name="signin_install_sub_vibe">Mistral Vibe\'ı Buddy içinde Mistral API anahtarınızla çalıştırır (Mistral\'ın ücretsiz planı da olur).</string>
-    <string name="signin_install_sub_muse">Meta\'nın Muse Code\'unu Buddy içinde Meta hesabınızla veya bir Meta API anahtarıyla çalıştırır.</string>
-    <string name="signin_install_size_vibe">Bir kerelik yaklaşık 180 MB indirir: Buddy\'nin Linux\'u, Python ve Mistral Vibe. Kurulduktan sonra yaklaşık 600 MB yer kaplar. Mümkünse Wi-Fi kullanın.</string>
-    <string name="signin_install_size_muse">Bir kerelik yaklaşık 420 MB indirir: Buddy\'nin Linux\'u ve Meta\'dan Muse Code. Mümkünse Wi-Fi kullanın.</string>
+    <string name="onboarding_agent_sign_in_muse">Meta hesabınızla giriş yapın: tarayıcı açılır; kodu orada onaylayın, BestBuddy kendiliğinden geri döner. Bir Meta API anahtarı da olur.</string>
+    <string name="onboarding_agent_download_vibe">Bir kerelik yaklaşık 180 MB indirir (BestBuddy\'nin Linux\'u, Python ve Mistral Vibe).</string>
+    <string name="onboarding_agent_download_muse">Bir kerelik yaklaşık 420 MB indirir (BestBuddy\'nin Linux\'u ve Meta\'dan Muse Code).</string>
+    <string name="signin_install_sub_vibe">Mistral Vibe\'ı BestBuddy içinde Mistral API anahtarınızla çalıştırır (Mistral\'ın ücretsiz planı da olur).</string>
+    <string name="signin_install_sub_muse">Meta\'nın Muse Code\'unu BestBuddy içinde Meta hesabınızla veya bir Meta API anahtarıyla çalıştırır.</string>
+    <string name="signin_install_size_vibe">Bir kerelik yaklaşık 180 MB indirir: BestBuddy\'nin Linux\'u, Python ve Mistral Vibe. Kurulduktan sonra yaklaşık 600 MB yer kaplar. Mümkünse Wi-Fi kullanın.</string>
+    <string name="signin_install_size_muse">Bir kerelik yaklaşık 420 MB indirir: BestBuddy\'nin Linux\'u ve Meta\'dan Muse Code. Mümkünse Wi-Fi kullanın.</string>
     <string name="signin_title_vibe">Mistral Vibe\'a giriş yap</string>
-    <string name="signin_sub_vibe">Mistral hesabını kullan: tarayıcı açılır, giriş yaparsın ve Buddy Vibe için kendiliğinden bir API anahtarı alır. Ya da oluşturduğun bir anahtarı yapıştır. Mistral\'ın ücretsiz planı da olur.</string>
-    <string name="signin_remote_vibe">Herhangi bir cihazda aşağıdaki bağlantıyı aç ve Mistral hesabına giriş yap. Buddy gerisini kendisi halleder.</string>
-    <string name="signin_approve_vibe">Sayfada Mistral hesabına giriş yap. Buddy anahtarı alır ve kendiliğinden geri döner.</string>
+    <string name="signin_sub_vibe">Mistral hesabını kullan: tarayıcı açılır, giriş yaparsın ve BestBuddy Vibe için kendiliğinden bir API anahtarı alır. Ya da oluşturduğun bir anahtarı yapıştır. Mistral\'ın ücretsiz planı da olur.</string>
+    <string name="signin_remote_vibe">Herhangi bir cihazda aşağıdaki bağlantıyı aç ve Mistral hesabına giriş yap. BestBuddy gerisini kendisi halleder.</string>
+    <string name="signin_approve_vibe">Sayfada Mistral hesabına giriş yap. BestBuddy anahtarı alır ve kendiliğinden geri döner.</string>
     <string name="signin_with_mistral">Mistral ile giriş yap</string>
     <string name="signin_title_muse">Muse Code\'a giriş yapın</string>
-    <string name="signin_sub_muse">Meta hesabınızı kullanın: tarayıcı bir kodla açılır; orada onaylayın, Buddy kendiliğinden geri döner. Ya da bir Meta API anahtarı yapıştırın.</string>
+    <string name="signin_sub_muse">Meta hesabınızı kullanın: tarayıcı bir kodla açılır; orada onaylayın, BestBuddy kendiliğinden geri döner. Ya da bir Meta API anahtarı yapıştırın.</string>
     <string name="signin_with_meta">Meta ile giriş yap</string>
     <string name="signin_key_add">API anahtarı ekle</string>
     <string name="signin_key_change">Başka bir anahtar kullan</string>
-    <string name="signin_remote_muse">Herhangi bir cihazda aşağıdaki bağlantıyı açın, Meta hesabınıza giriş yapın ve kodu onaylayın. Buddy gerisini kendisi tamamlar.</string>
+    <string name="signin_remote_muse">Herhangi bir cihazda aşağıdaki bağlantıyı açın, Meta hesabınıza giriş yapın ve kodu onaylayın. BestBuddy gerisini kendisi tamamlar.</string>
     <string name="signin_key_title_vibe">Mistral API anahtarı</string>
     <string name="signin_key_title_muse">Meta API anahtarı</string>
-    <string name="signin_key_info_vibe">“Anahtar al” ile açılan sayfada bir anahtar oluşturun, kopyalayın ve buraya yapıştırın. Buddy\'nin Linux\'unda, Vibe\'ın kendi dosyasında (~/.vibe/.env) kalır.</string>
-    <string name="signin_key_info_muse">“Anahtar al” ile açılan sayfada (dev.meta.ai) bir anahtar oluşturun, kopyalayın ve buraya yapıştırın. Muse Code onu Buddy\'nin Linux\'unda saklar (~/.config/muse/auth.json).</string>
+    <string name="signin_key_info_vibe">“Anahtar al” ile açılan sayfada bir anahtar oluşturun, kopyalayın ve buraya yapıştırın. BestBuddy\'nin Linux\'unda, Vibe\'ın kendi dosyasında (~/.vibe/.env) kalır.</string>
+    <string name="signin_key_info_muse">“Anahtar al” ile açılan sayfada (dev.meta.ai) bir anahtar oluşturun, kopyalayın ve buraya yapıştırın. Muse Code onu BestBuddy\'nin Linux\'unda saklar (~/.config/muse/auth.json).</string>
     <string name="signin_key_get">Anahtar al</string>
     <string name="signin_key_hint">Anahtarı yapıştırın</string>
     <string name="signin_key_wrong">Bu bir anahtara benzemiyor. Anahtarın tamamını boşluksuz yapıştırın.</string>
     <string name="signin_key_busy">Önce oturum açmayı bitirin ya da iptal edin, sonra anahtarı kaydedin.</string>
     <string name="signin_key_failed">Anahtar kaydedilmedi:\n%1$s</string>
-    <string name="signin_key_timeout">Bir dakikadan uzun sürdü, bu yüzden Buddy durdurdu.</string>
+    <string name="signin_key_timeout">Bir dakikadan uzun sürdü, bu yüzden BestBuddy durdurdu.</string>
     <string name="signin_key_saved_vibe">Mistral API anahtarınla çalışır. Maliyeti, o anahtarın Mistral\'daki planına bağlıdır.</string>
-    <string name="signin_vibe_account">Mistral hesabınla giriş yapıldı: Buddy bu hesaptan Vibe için bir API anahtarı aldı. Maliyeti, Mistral\'daki planına bağlıdır.</string>
+    <string name="signin_vibe_account">Mistral hesabınla giriş yapıldı: BestBuddy bu hesaptan Vibe için bir API anahtarı aldı. Maliyeti, Mistral\'daki planına bağlıdır.</string>
     <string name="signin_key_saved_muse">Eklediğiniz Meta API anahtarıyla çalışır.</string>
     <string name="signin_muse_account">Meta hesabınızla çalışır.</string>
 </resources>

@@ -435,7 +435,7 @@
     <string name="card_label_from">%1$s · FROM %2$s</string>
     <string name="outside_terminal">This phone\'s terminal</string>
     <string name="outside_computer">A computer</string>
-    <string name="monitor_outside">Outside Buddy</string>
+    <string name="monitor_outside">Outside BestBuddy</string>
     <string name="monitor_outside_hidden">On its own hidden screen · last step %1$s</string>
     <string name="monitor_outside_screen">On your screen · last step %1$s</string>
     <string name="monitor_outside_bring">Bring to my screen</string>
@@ -721,8 +721,8 @@
     <string name="chat_attach_files">Files</string>
     <string name="chat_attach_files_sub">PDFs, documents, anything up to 25 MB</string>
     <string name="chat_no_app_for_action">No app on this phone can do that.</string>
-    <!-- Attach sheet, only in a chat with Linux tools on: a file of any size copied into the chat's folder in Buddy's Linux (issue #76). -->
-    <!-- Notification title and chat row while a file is copied into Buddy's Linux. %1$s = file name. -->
+    <!-- Attach sheet, only in a chat with Linux tools on: a file of any size copied into the chat's folder in BestBuddy's Linux (issue #76). -->
+    <!-- Notification title and chat row while a file is copied into BestBuddy's Linux. %1$s = file name. -->
     <string name="linux_file_sending">Sending %1$s to Linux tools</string>
     <!-- How far the copy is. %1$s = done, %2$s = the file's size (e.g. "1.2 GB of 3.1 GB"). -->
     <string name="linux_file_progress">%1$s of %2$s</string>
@@ -777,7 +777,7 @@
     <string name="chat_edited">edited</string>
     <string name="setup_voice_pause">Stop listening after a pause of</string>
     <string name="setup_voice_auto">Auto</string>
-    <string name="setup_voice_pause_info">Buddy stops and sends when the words it heard haven\'t changed for that long, even with music or traffic around. Auto: the voice engine decides, and it waits for quiet.</string>
+    <string name="setup_voice_pause_info">BestBuddy stops and sends when the words it heard haven\'t changed for that long, even with music or traffic around. Auto: the voice engine decides, and it waits for quiet.</string>
     <string name="setup_voice_max">Longest recording</string>
     <string name="setup_voice_no_limit">No limit</string>
     <string name="chat_copy_whole_reply">Copy whole reply</string>
@@ -795,16 +795,16 @@
     <string name="hub_continuing">Continuing an earlier %1$s session. If it\'s still open in a terminal, close it there first.</string>
     <string name="hub_still_working_attachments">This chat is still working. Send attachments when it\'s done.</string>
     <string name="hub_service_off">%1$s is switched off (Settings → Agents and models). Switch it on, or pick another model for this chat.</string>
-    <string name="hub_accessibility_dead">Buddy\'s accessibility service isn\'t running, although it\'s switched on: Android stopped Buddy and didn\'t start the service again, so agents can\'t reach the phone. Switch Buddy off and on in Android\'s Settings → Accessibility. So it doesn\'t happen again: allow Buddy to auto-start in the phone\'s app settings, if your phone has that, and give the microphone “While using the app”, not “Only this time”.</string>
-    <string name="hub_accessibility_off">Buddy\'s accessibility service is off, so agents can\'t reach the phone. Turn on Buddy in Android\'s Settings → Accessibility.</string>
-    <string name="voice_mic_while_using">Choose “While using the app”: with “Only this time”, Android stops Buddy a minute after you leave it, even in the middle of a task.</string>
+    <string name="hub_accessibility_dead">BestBuddy\'s accessibility service isn\'t running, although it\'s switched on: Android stopped BestBuddy and didn\'t start the service again, so agents can\'t reach the phone. Switch BestBuddy off and on in Android\'s Settings → Accessibility. So it doesn\'t happen again: allow BestBuddy to auto-start in the phone\'s app settings, if your phone has that, and give the microphone “While using the app”, not “Only this time”.</string>
+    <string name="hub_accessibility_off">BestBuddy\'s accessibility service is off, so agents can\'t reach the phone. Turn on BestBuddy in Android\'s Settings → Accessibility.</string>
+    <string name="voice_mic_while_using">Choose “While using the app”: with “Only this time”, Android stops BestBuddy a minute after you leave it, even in the middle of a task.</string>
     <!-- Status right after a message is sent, until the agent's first step. -->
     <string name="hub_thinking">Thinking…</string>
     <string name="hub_still_waiting">Still waiting for the model to answer…</string>
     <string name="hub_still_reading_local">Still reading… A model on your own computer can take a few minutes, mostly for the first answer.</string>
     <!-- "the top of the chat" = the model chip under the chat title. -->
     <string name="hub_no_answer">The model didn\'t answer. It may be busy: try again, or pick another model at the top of the chat.</string>
-    <string name="hub_helper_gone">This run was cut off: the helper that runs the agent in Buddy\'s Linux stopped. Send your message again.</string>
+    <string name="hub_helper_gone">This run was cut off: the helper that runs the agent in BestBuddy\'s Linux stopped. Send your message again.</string>
     <string name="hub_helper_killed">Android ended the agent\'s processes. Some phones stop an app\'s background processes when there are many of them, for example with several sub-agents. To let them run: Settings → System → Developer options → Disable child process restrictions.</string>
     <!-- After picking a model for the chat. %1$s = model name. -->
     <string name="hub_model_set">Model: %1$s</string>
@@ -1079,7 +1079,7 @@
     <string name="signin_token_title">Claude Code token</string>
     <!-- "claude setup-token" is a command and "sk-ant-oat" the start of the token: keep both as they are. -->
     <string name="signin_token_info">Paste the token that “claude setup-token” prints on a computer; it starts with sk-ant-oat. It covers chats. Voice input and Remote Control need the full sign-in.</string>
-    <!-- Under the field when what was pasted isn't such a token. "Agents and models" and "Add a connection" are Buddy's settings page and its button (settings_agents, agents_add). -->
+    <!-- Under the field when what was pasted isn't such a token. "Agents and models" and "Add a connection" are BestBuddy's settings page and its button (settings_agents, agents_add). -->
     <string name="signin_token_wrong">That\'s not a Claude Code token. An API key (sk-ant-api…) goes under Settings → Agents and models → Add a connection.</string>
     <!-- On the signed-in screen when it's a token. -->
     <string name="signin_token_on">Signed in with a token: it covers chats. Voice input and Remote Control need the full sign-in.</string>
@@ -1151,7 +1151,7 @@
     <string name="signin_signed_in">Signed in</string>
     <!-- %1$s = agent name (Claude Code or Codex). -->
     <string name="signin_agent_ready">%1$s is ready.</string>
-    <!-- Copilot is signed in only through the GitHub CLI login that Buddy keeps for git (Settings → GitHub). -->
+    <!-- Copilot is signed in only through the GitHub CLI login that BestBuddy keeps for git (Settings → GitHub). -->
     <string name="signin_copilot_via_gh">Copilot uses the GitHub sign-in from Settings → Agents and models → GitHub. To sign Copilot out, sign out of GitHub there.</string>
     <!-- Button that closes the screen. -->
     <string name="signin_done">Done</string>
@@ -1400,7 +1400,7 @@
     <string name="setup_custom_colour">Custom colour</string>
     <string name="setup_mirror">Download server</string>
     <string name="setup_mirror_default">Default</string>
-    <string name="setup_mirror_info">Where Buddy\'s Linux, its packages and the agents installed with npm (Codex, OpenCode) are downloaded from. Leave it on Default unless installs fail or crawl where you are. With another server, Buddy\'s Linux also asks your network\'s own DNS servers.</string>
+    <string name="setup_mirror_info">Where BestBuddy\'s Linux, its packages and the agents installed with npm (Codex, OpenCode) are downloaded from. Leave it on Default unless installs fail or crawl where you are. With another server, BestBuddy\'s Linux also asks your network\'s own DNS servers.</string>
     <string name="setup_mirror_default_sub">Alpine\'s and npm\'s own servers</string>
     <string name="setup_mirror_china">Mainland China</string>
     <string name="setup_mirror_russia">Russia</string>
@@ -1452,15 +1452,15 @@
     <string name="setup_tailnet_no_address">Tailscale isn\'t connected on this phone, so computers can\'t reach it now.</string>
     <string name="setup_tailnet_computer">Computer %1$d</string>
     <string name="setup_tailnet_pair_info">On the computer, with Tailscale on, run this in a terminal. This phone then asks you to approve it, and the computer\'s Claude Code gets the phone tools with a key of its own.</string>
-    <string name="tools_card_pair">Pair the computer “%1$s” (Tailscale %2$s)? It gets Buddy\'s phone tools with a key of its own, which you can remove in Settings.</string>
+    <string name="tools_card_pair">Pair the computer “%1$s” (Tailscale %2$s)? It gets BestBuddy\'s phone tools with a key of its own, which you can remove in Settings.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Voice</string>
-    <string name="setup_assist">When Buddy is the phone\'s assistant</string>
-    <string name="setup_assist_info">Pick Buddy in Android\'s Settings → Apps → Default apps → Digital assistant app. Long-pressing the power button then starts Buddy: Talk sends one request, Live voice starts a spoken conversation (it needs Codex signed in; otherwise it\'s Talk).</string>
-    <!-- Switch under "When Buddy is the phone's assistant": the power-button gesture is ignored while the phone is locked (issue #80). -->
+    <string name="setup_assist">When BestBuddy is the phone\'s assistant</string>
+    <string name="setup_assist_info">Pick BestBuddy in Android\'s Settings → Apps → Default apps → Digital assistant app. Long-pressing the power button then starts BestBuddy: Talk sends one request, Live voice starts a spoken conversation (it needs Codex signed in; otherwise it\'s Talk).</string>
+    <!-- Switch under "When BestBuddy is the phone's assistant": the power-button gesture is ignored while the phone is locked (issue #80). -->
     <string name="setup_assist_unlocked">Only when the phone is unlocked</string>
-    <string name="setup_assist_unlocked_info">Long-pressing the power button does nothing on the lock screen or in standby. A Bluetooth headset’s or car’s voice button still starts Buddy.</string>
+    <string name="setup_assist_unlocked_info">Long-pressing the power button does nothing on the lock screen or in standby. A Bluetooth headset’s or car’s voice button still starts BestBuddy.</string>
     <string name="setup_live_agent">Live voice uses</string>
     <string name="setup_live_agent_default">Default</string>
     <string name="setup_live_agent_info">Live voice from holding the bubble or the power button starts a new chat with this agent. Default is your default agent (now %1$s).</string>
@@ -1473,11 +1473,11 @@
     <string name="setup_voice_input_chatgpt">ChatGPT\'s voice through Codex, on your ChatGPT plan. Understands any language, even mixed in one sentence. Only your words are used: ChatGPT\'s spoken replies are muted and it can\'t run anything.</string>
     <string name="setup_voice_input_phone">Your phone\'s speech recognition (Google on most phones). Live text while you speak; detects which of your languages you\'re speaking.</string>
     <!-- Note under the voice input choice when Parakeet is picked. "Parakeet" and "NVIDIA" are names: keep them. "24 other European languages": Parakeet has 25 in all, English included. -->
-    <string name="setup_voice_input_parakeet">NVIDIA\'s Parakeet speech model, run on this phone: free, and what you say never leaves the phone. Very accurate in English and 24 other European languages, and it tells them apart by itself. Not for Arabic, Turkish or Japanese: for those, Buddy uses the phone\'s recognizer. The words appear when you stop talking.</string>
+    <string name="setup_voice_input_parakeet">NVIDIA\'s Parakeet speech model, run on this phone: free, and what you say never leaves the phone. Very accurate in English and 24 other European languages, and it tells them apart by itself. Not for Arabic, Turkish or Japanese: for those, BestBuddy uses the phone\'s recognizer. The words appear when you stop talking.</string>
     <!-- Under Parakeet's download row on phones with little memory. %1$s = the phone's memory, like "5.6 GB". -->
     <string name="parakeet_low_memory">This phone has %1$s of memory. Parakeet uses about 1.2 GB of it while it\'s loaded: from when a chat or the bubble opens until 5 minutes after its last use. So Android may close it.</string>
     <!-- Small print under Parakeet's download row. %1$s = a version number like 2.0.1. "sherpa-onnx", "ONNX Runtime", "Hugging Face", "GitHub" and the licence names stay as they are. -->
-    <string name="parakeet_source">Speech model by NVIDIA (CC BY 4.0), from Hugging Face. It runs with sherpa-onnx %1$s (Apache-2.0) and ONNX Runtime (MIT), from sherpa-onnx\'s GitHub release. Buddy checks each download against its checksum.</string>
+    <string name="parakeet_source">Speech model by NVIDIA (CC BY 4.0), from Hugging Face. It runs with sherpa-onnx %1$s (Apache-2.0) and ONNX Runtime (MIT), from sherpa-onnx\'s GitHub release. BestBuddy checks each download against its checksum.</string>
     <string name="setup_voice_output">Voice output</string>
     <string name="setup_voice_output_chatgpt">Replies are read in ChatGPT\'s natural voice (your ChatGPT plan, through Codex). It counts toward your ChatGPT voice usage; if it\'s unavailable, the phone\'s voice reads instead.</string>
     <string name="setup_voice_output_phone">Your phone\'s text-to-speech voices, in the reply\'s language.</string>
@@ -1485,15 +1485,15 @@
     <string name="voice_elevenlabs_sign_in">Sign in to ElevenLabs</string>
     <string name="voice_elevenlabs_signed_in">Signed in to ElevenLabs</string>
     <string name="voice_elevenlabs_cancel">Cancel sign-in</string>
-    <string name="voice_elevenlabs_signing_in">ElevenLabs’ page opens: approve there, then come back. The key it makes stays in Buddy’s encrypted storage.</string>
+    <string name="voice_elevenlabs_signing_in">ElevenLabs’ page opens: approve there, then come back. The key it makes stays in BestBuddy’s encrypted storage.</string>
     <string name="voice_elevenlabs_not_signed_in">Not signed in to ElevenLabs</string>
     <string name="voice_elevenlabs_paste_key">Paste a key instead</string>
-    <string name="voice_elevenlabs_paste_info">An API key from elevenlabs.io → Developers → API keys. Buddy keeps it in its encrypted storage, out of the agents’ reach.</string>
+    <string name="voice_elevenlabs_paste_info">An API key from elevenlabs.io → Developers → API keys. BestBuddy keeps it in its encrypted storage, out of the agents’ reach.</string>
     <string name="voice_elevenlabs_save_key">Save key</string>
     <string name="voice_elevenlabs_voice">ElevenLabs voice</string>
     <string name="voice_elevenlabs_pick">Choose a voice</string>
     <string name="voice_elevenlabs_sign_out">Sign out of ElevenLabs</string>
-    <string name="voice_elevenlabs_sign_out_info">Buddy forgets the key. The key itself stays in your ElevenLabs account until you delete it there.</string>
+    <string name="voice_elevenlabs_sign_out_info">BestBuddy forgets the key. The key itself stays in your ElevenLabs account until you delete it there.</string>
     <string name="voice_elevenlabs_failed">ElevenLabs couldn’t read this: %1$s</string>
     <!-- Spoken aloud to preview the chosen ChatGPT voice. Mixing two languages is on purpose (it shows the voice switches languages): keep a greeting in another language. -->
     <string name="setup_voice_sample">Bonjour ! Hi, I\'m BestBuddy. This is how I sound.</string>
@@ -1556,9 +1556,9 @@
     <string name="setup_chat_bubble">Chat bubble</string>
     <!-- ✕ is the close target that appears while dragging the bubble. -->
     <string name="setup_chat_bubble_info">Floats over other apps. Drag it onto the ✕ to hide it; approval cards still pop up when an agent needs your OK.</string>
-    <!-- Switch under "Chat bubble": the bubble doesn't show over Buddy's own screens (the app, its settings). -->
-    <string name="setup_bubble_hide_in_app">Hide while Buddy is open</string>
-    <string name="setup_bubble_hide_in_app_info">No bubble over Buddy\'s own screens. It still comes up there for an approval card or a question, and it\'s back when you leave Buddy.</string>
+    <!-- Switch under "Chat bubble": the bubble doesn't show over BestBuddy's own screens (the app, its settings). -->
+    <string name="setup_bubble_hide_in_app">Hide while BestBuddy is open</string>
+    <string name="setup_bubble_hide_in_app_info">No bubble over BestBuddy\'s own screens. It still comes up there for an approval card or a question, and it\'s back when you leave BestBuddy.</string>
     <!-- Setting: what a tap on the floating bubble does. Title above three short choices. -->
     <string name="setup_tap_action">Tapping the bubble</string>
     <!-- Choice: a tap opens the floating chat panel. Keep it short (it shares a row with two more). -->
@@ -1629,8 +1629,8 @@
     <!-- %1$s = SHA-256 checksum of the download. -->
     <string name="linux_download_corrupt">Alpine download is corrupt (sha256 %1$s)</string>
     <string name="linux_move_failed">Couldn\'t move Alpine into place</string>
-    <!-- Shown before the package manager's own error when it couldn't start because another install was still running in Buddy's Linux. -->
-    <string name="linux_install_busy">Another install is still running in Buddy\'s Linux (for example Chromium for the background browser, or an agent\'s tools). Try again when it has finished.</string>
+    <!-- Shown before the package manager's own error when it couldn't start because another install was still running in BestBuddy's Linux. -->
+    <string name="linux_install_busy">Another install is still running in BestBuddy\'s Linux (for example Chromium for the background browser, or an agent\'s tools). Try again when it has finished.</string>
     <!-- %1$d = HTTP status code, e.g. 404. -->
     <string name="linux_download_failed_http">Download failed: HTTP %1$d</string>
     <!-- %1$s = a file path inside the downloaded archive. -->
@@ -1876,7 +1876,7 @@
     <string name="dictation_mic_failed">Couldn\'t open the microphone.</string>
     <!-- %1$s = the reason, often a technical error in English. -->
     <string name="dictation_claude_start_failed">Claude voice couldn\'t start: %1$s</string>
-    <!-- "Settings → Voice" = the Voice section of Buddy's Settings tab; use the same names as there. -->
+    <!-- "Settings → Voice" = the Voice section of BestBuddy's Settings tab; use the same names as there. -->
     <string name="parakeet_not_downloaded">Download Parakeet first in Settings → Voice.</string>
     <!-- %1$s = the reason, often a technical error in English. -->
     <string name="parakeet_start_failed">Parakeet couldn\'t start: %1$s</string>
@@ -2157,10 +2157,10 @@
     <string name="share_label">Ask BestBuddy</string>
     <string name="share_title">Share with BestBuddy</string>
     <string name="share_new_chat">New chat with %1$s</string>
-    <!-- Share to Buddy: a shared file over the attachment limit, to a chat with Linux tools on. -->
+    <!-- Share to BestBuddy: a shared file over the attachment limit, to a chat with Linux tools on. -->
     <string name="share_linux_title">Too big to attach</string>
     <!-- %1$s = file name(s), comma-separated. -->
-    <string name="share_linux_text">%1$s: more than the 25 MB an attachment can be. Send it straight to this chat\'s folder in Buddy\'s Linux instead? The agent gets its path, for tools like unzip.</string>
+    <string name="share_linux_text">%1$s: more than the 25 MB an attachment can be. Send it straight to this chat\'s folder in BestBuddy\'s Linux instead? The agent gets its path, for tools like unzip.</string>
     <string name="share_linux_send">Send to Linux</string>
     <string name="usage_five">5-hour %1$d%% · resets %2$s</string>
     <string name="usage_week">weekly %1$d%% · resets %2$s</string>
@@ -2223,48 +2223,48 @@
     <string name="background_row">Agents work on a screen of their own while you use your phone</string>
     <string name="background_intro">In background mode an agent works on a screen of its own that you don\'t see. You keep your screen, your keyboard and your Back button, and it goes on while the phone is locked.</string>
     <!-- "Wireless debugging" is Android's name of that developer option: use the name this language's Android shows. -->
-    <string name="background_how">Android lets only Wireless debugging make such a screen, so Buddy pairs with it once, here on this phone. No computer needed.</string>
+    <string name="background_how">Android lets only Wireless debugging make such a screen, so BestBuddy pairs with it once, here on this phone. No computer needed.</string>
     <!-- The three steps of the set-up. "Developer options", "Wireless debugging", "Build number" and "Pair device with pairing code" are Android's own names: use the ones this language's Android shows. -->
-    <string name="background_step1">1. Tap Set up. Buddy opens Developer options and finds Wireless debugging for you.</string>
+    <string name="background_step1">1. Tap Set up. BestBuddy opens Developer options and finds Wireless debugging for you.</string>
     <string name="background_step2">2. It turns Wireless debugging on (Wi-Fi must be connected) and opens “Pair device with pairing code”.</string>
-    <string name="background_step3">3. It reads the code, pairs, and brings you back here. If it stops somewhere, do that step yourself and Buddy carries on.</string>
+    <string name="background_step3">3. It reads the code, pairs, and brings you back here. If it stops somewhere, do that step yourself and BestBuddy carries on.</string>
     <!-- Button: starts the set-up. -->
     <string name="background_setup">Set up</string>
     <!-- Button while the set-up waits: opens Android's Developer options again. -->
     <string name="background_open_options">Open Developer options</string>
     <!-- Progress lines of the set-up. adb is a program's name. -->
-    <string name="background_installing">Getting adb for Buddy\'s Linux…</string>
+    <string name="background_installing">Getting adb for BestBuddy\'s Linux…</string>
     <string name="background_waiting">Waiting for “Pair device with pairing code” in Wireless debugging…</string>
     <string name="background_pairing">Pairing…</string>
     <string name="background_starting">Starting the helper…</string>
-    <!-- A line shown at the bottom of the screen while Buddy itself taps through Android's Settings (it switches Wireless debugging on for background mode). -->
-    <string name="background_using_screen">Buddy is using the screen for a moment…</string>
+    <!-- A line shown at the bottom of the screen while BestBuddy itself taps through Android's Settings (it switches Wireless debugging on for background mode). -->
+    <string name="background_using_screen">BestBuddy is using the screen for a moment…</string>
     <!-- State: set up and its helper is running. -->
     <string name="background_ready">Ready</string>
     <string name="background_ready_info">Turn it on per chat: Chat options → Work in the background.</string>
     <!-- State: set up, but the helper isn't running (after a restart of the phone). -->
     <string name="background_paired">Paired</string>
-    <string name="background_asleep">Its helper isn\'t running. It starts with the first background task, or now. After a restart of the phone, tap Start now: Buddy switches Wireless debugging on for it (Wi-Fi must be connected).</string>
+    <string name="background_asleep">Its helper isn\'t running. It starts with the first background task, or now. After a restart of the phone, tap Start now: BestBuddy switches Wireless debugging on for it (Wi-Fi must be connected).</string>
     <!-- Button: starts the helper. -->
     <string name="background_start_now">Start now</string>
     <!-- %1$s = what went wrong (may be in English). -->
     <string name="background_failed">It didn\'t work: %1$s</string>
-    <string name="background_needs_linux">Background mode needs Buddy\'s Linux. Install an agent first.</string>
+    <string name="background_needs_linux">Background mode needs BestBuddy\'s Linux. Install an agent first.</string>
     <!-- "Developer options", "About device" and "Build number" are Android's own names: use the ones this language's Android shows. -->
     <string name="background_needs_dev">Turn on Developer options first: Settings → About device → tap Build number 7 times.</string>
-    <string name="background_needs_service">Turn on Buddy\'s accessibility service first.</string>
-    <string name="background_no_dialog">Buddy didn\'t see the pairing dialog in time. Try again.</string>
+    <string name="background_needs_service">Turn on BestBuddy\'s accessibility service first.</string>
+    <string name="background_no_dialog">BestBuddy didn\'t see the pairing dialog in time. Try again.</string>
     <!-- Button, and the title of its confirmation: undoes the set-up. -->
     <string name="background_remove">Remove</string>
-    <string name="background_remove_text">Buddy forgets the pairing and stops its helper. Chats work on the real screen again.</string>
+    <string name="background_remove_text">BestBuddy forgets the pairing and stops its helper. Chats work on the real screen again.</string>
     <!-- Switch on the Background mode screen. -->
     <string name="background_default">New chats work in the background</string>
     <string name="background_default_info">Each chat still has its own switch in Chat options.</string>
     <!-- Switch on the Background mode screen. "Start now" is the button background_start_now; "Wireless debugging" is Android's own name: use the one this language's Android shows. -->
     <string name="background_restart">Start again after a restart</string>
-    <string name="background_restart_info">After a restart of the phone, Buddy switches Wireless debugging on and starts the helper by itself, once the phone is unlocked. It needs Wi-Fi after the restart, on a network Wireless debugging is always allowed on. If it didn\'t work, tap Start now.</string>
-    <!-- Shown under that switch instead, on a phone where Buddy can't do it. -->
-    <string name="background_restart_cant">This phone doesn\'t let Buddy switch Wireless debugging on by itself, so this can\'t work here: after a restart, tap Start now.</string>
+    <string name="background_restart_info">After a restart of the phone, BestBuddy switches Wireless debugging on and starts the helper by itself, once the phone is unlocked. It needs Wi-Fi after the restart, on a network Wireless debugging is always allowed on. If it didn\'t work, tap Start now.</string>
+    <!-- Shown under that switch instead, on a phone where BestBuddy can't do it. -->
+    <string name="background_restart_cant">This phone doesn\'t let BestBuddy switch Wireless debugging on by itself, so this can\'t work here: after a restart, tap Start now.</string>
     <string name="chat_bg_connected">Connected</string>
     <string name="chat_bg_disconnected">Not connected</string>
     <string name="chat_bg_not_set_up">Not set up</string>
@@ -2283,22 +2283,22 @@
     <string name="helper_of">Sub-agent of “%1$s”</string>
     <string name="helper_this_chat">This chat</string>
     <!-- "USB debugging" is Android's name of that developer option: use the name this language's Android shows. -->
-    <string name="background_usb_note">Buddy also turns on USB debugging. With it, the helper keeps running when Wi-Fi drops and Android switches Wireless debugging off. Leave it on.</string>
-    <string name="background_security">Wireless debugging lets paired devices control this phone. Buddy pairs only itself, on this phone, and its helper listens only here.</string>
+    <string name="background_usb_note">BestBuddy also turns on USB debugging. With it, the helper keeps running when Wi-Fi drops and Android switches Wireless debugging off. Leave it on.</string>
+    <string name="background_security">Wireless debugging lets paired devices control this phone. BestBuddy pairs only itself, on this phone, and its helper listens only here.</string>
     <!-- Note in the chat when a step needs the user and the app moves from the background screen to the real one. -->
     <string name="background_brought">Moved to your screen: this step needs you. Background mode is off for this chat now.</string>
     <!-- Section title on the Background mode screen: commands the agent runs on the phone itself. Keep short. -->
     <string name="background_shell">Phone commands</string>
-    <!-- Switch under it. "Linux tools" is the name of Buddy's chat option (chat_linux_tools). -->
+    <!-- Switch under it. "Linux tools" is the name of BestBuddy's chat option (chat_linux_tools). -->
     <string name="background_shell_switch">Agents may run commands on the phone</string>
     <!-- "adb shell" is a program's name. -->
     <string name="background_shell_info">In chats with Linux tools, the agent can run commands on the phone itself, as “adb shell” does: install and start apps, change settings, read logs and files. A message or web page it reads could try to trick it into running one.</string>
     <!-- Second switch, shown while the first is on. -->
     <string name="background_shell_ask">Ask before each command</string>
     <string name="background_shell_ask_info">An approval card shows the command first. Without it, nothing stands between a tricked agent and your phone: a command can even tap an approval card.</string>
-    <!-- Background mode screen: a switch. With it on, apps an agent built in Buddy's Linux (and Buddy's own updates) are installed by the helper after the user's yes in Buddy; Android's installer dialog doesn't open. -->
+    <!-- Background mode screen: a switch. With it on, apps an agent built in BestBuddy's Linux (and BestBuddy's own updates) are installed by the helper after the user's yes in BestBuddy; Android's installer dialog doesn't open. -->
     <string name="background_install">Install apps without Android\'s dialog</string>
-    <string name="background_install_info">An app from Buddy\'s Linux is installed by the helper once you say yes on Buddy\'s own card. Android\'s installer doesn\'t open, so that card is the only question. Buddy\'s own updates install the same way after you tap Update. Needs the helper running.</string>
+    <string name="background_install_info">An app from BestBuddy\'s Linux is installed by the helper once you say yes on BestBuddy\'s own card. Android\'s installer doesn\'t open, so that card is the only question. BestBuddy\'s own updates install the same way after you tap Update. Needs the helper running.</string>
     <!-- Approval card before such an install. %1$s = one line per app: its name, package and version. -->
     <string name="tools_card_install">Install on this phone, without Android\'s own dialog?\n\n%1$s</string>
     <string name="chat_shell_ask_info">For this chat only: an approval card shows each phone command first. Off, nothing stands between a tricked agent in this chat and your phone. Other chats follow Settings → Background mode.</string>
@@ -2317,7 +2317,7 @@
     <string name="background_show">Show on my screen</string>
     <!-- At the top of a long chat: a tap shows the messages before the ones on screen. -->
     <string name="chat_earlier">Show earlier messages</string>
-    <!-- At the top of a chat whose start an older Buddy dropped: a tap fetches it from the agent's own record of the conversation. Then, when there was nothing to fetch. -->
+    <!-- At the top of a chat whose start an older BestBuddy dropped: a tap fetches it from the agent's own record of the conversation. Then, when there was nothing to fetch. -->
     <string name="chat_earlier_load">Load earlier messages</string>
     <string name="chat_earlier_none">No earlier messages found.</string>
     <string name="chat_earlier_gone">Earlier messages are no longer kept: a chat holds its latest %1$d.</string>

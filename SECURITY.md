@@ -4,9 +4,9 @@ BestBuddy lets AI agents use your phone, so its approval rules are its most impo
 
 ## Reporting a vulnerability
 
-Found a way for an agent to act without your approval, to approve for you, or to reach BestBuddy's phone tools without its token? Please don't post it publicly. Use [private vulnerability reporting](https://github.com/ghorbelhamdi/buddy-android/security/advisories/new) instead.
+Found a way for an agent to act without your approval, to approve for you, or to reach BestBuddy's phone tools without its token? Please don't post it publicly. Use [private vulnerability reporting](https://github.com/bigopeforce-bit/My-Buddy/security/advisories/new) instead.
 
-Helpful details: your BestBuddy version (GitHub or Play), the agent and model, what you asked, and the steps that let the agent get around the approval.
+Helpful details: your BestBuddy version (from GitHub releases), the agent and model, what you asked, and the steps that let the agent get around the approval.
 
 ## What counts
 

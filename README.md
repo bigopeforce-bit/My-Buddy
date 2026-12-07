@@ -6,7 +6,6 @@
   <a href="https://github.com/bigopeforce-bit/My-Buddy/releases/latest"><img src="https://img.shields.io/github/v/release/bigopeforce-bit/My-Buddy?style=for-the-badge&label=release" alt="Latest release"></a>
   <a href="https://github.com/bigopeforce-bit/My-Buddy/releases"><img src="https://img.shields.io/github/downloads/bigopeforce-bit/My-Buddy/total?style=for-the-badge" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 11+">
-  <a href="https://www.producthunt.com/products/buddy-20"><img src="https://img.shields.io/badge/Product_Hunt-BestBuddy-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="BestBuddy on Product Hunt"></a>
   <a href="https://glama.ai/mcp/servers/bigopeforce-bit/My-Buddy"><img src="https://glama.ai/mcp/servers/bigopeforce-bit/My-Buddy/badges/score.svg" alt="BestBuddy MCP server on Glama" height="28"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue?style=for-the-badge" alt="License: Apache-2.0"></a>
 </p>
@@ -66,7 +65,7 @@ https://github.com/user-attachments/assets/d07936fc-4788-4ab5-a105-31b3e9aeba4f
   <sub>The same chats on your computer (Settings → Other devices)</sub>
 </p>
 
-> **Status: 2.6, early.** It works well day to day but has rough edges. Tested most on a OnePlus 12 (Android 16). BestBuddy is an independent project, not made by or affiliated with Anthropic, OpenAI, Google, xAI or GitHub.
+> **Status: 1.27, early.** BestBuddy is developed and maintained by [bigopeforce-bit](https://github.com/bigopeforce-bit), forked from the open-source [Buddy](https://github.com/ghorbelhamdi/buddy-android) project by Hamdi Ghorbel (Apache-2.0; see [LICENSE](LICENSE)). It works well day to day but has rough edges. Tested most on a OnePlus 12 (Android 16). BestBuddy is an independent project, not made by or affiliated with Anthropic, OpenAI, Google, xAI or GitHub.
 
 ## How it works
 
@@ -93,13 +92,13 @@ You need a 64-bit Android 11+ phone, plus a Claude, ChatGPT or Google account fo
 
 **On the phone itself:** Settings → Agents and models → Add a connection → **This phone**. Download Gemma 4 or Qwen3.5 (1.2–5.2 GB) and BestBuddy runs it with llama.cpp on the phone's NPU (Snapdragon 8 Gen 2 and newer), GPU or CPU, offline. Chats with it use lite mode: a short prompt and a dozen phone tools, more when needed. On a OnePlus 12, Gemma 4 E2B on the NPU reads about 2,000 tokens/s and writes about 24/s: fine for simple requests like the battery or a timer, not reliable for long tasks.
 
-**On your computer:** Run the model on your own computer and nothing goes to an AI company. Start [Ollama](https://ollama.com), LM Studio or llama.cpp's server on a PC (for Ollama, set `OLLAMA_HOST=0.0.0.0` and a context of at least 48k tokens, e.g. `OLLAMA_CONTEXT_LENGTH=49152`; OpenCode keeps a big part of the context free for the answer, and with less it fails before the first one). In Buddy, pick **Local model** in the setup guide (Settings → the setup card → *Open the step-by-step guide* opens it again later): it sets up OpenCode, asks for your server and makes it the default for OpenCode's chats. Or add it by hand: Settings → Agents and models → Add a connection → **Servers**, then **Ollama**, **LM Studio** or **llama.cpp** for a sheet with its usual address filled in (**Add a server** opens the same sheet; its Service menu switches to another). Either way, put the PC's address on your Wi-Fi instead of `localhost` and leave the key empty. Plain `http://` works on your own network and over Tailscale.
+**On your computer:** Run the model on your own computer and nothing goes to an AI company. Start [Ollama](https://ollama.com), LM Studio or llama.cpp's server on a PC (for Ollama, set `OLLAMA_HOST=0.0.0.0` and a context of at least 48k tokens, e.g. `OLLAMA_CONTEXT_LENGTH=49152`; OpenCode keeps a big part of the context free for the answer, and with less it fails before the first one). In BestBuddy, pick **Local model** in the setup guide (Settings → the setup card → *Open the step-by-step guide* opens it again later): it sets up OpenCode, asks for your server and makes it the default for OpenCode's chats. Or add it by hand: Settings → Agents and models → Add a connection → **Servers**, then **Ollama**, **LM Studio** or **llama.cpp** for a sheet with its usual address filled in (**Add a server** opens the same sheet; its Service menu switches to another). Either way, put the PC's address on your Wi-Fi instead of `localhost` and leave the key empty. Plain `http://` works on your own network and over Tailscale.
 
 What to expect, from tests on an RTX 2060 Super (8 GB): Qwen3 8B and Qwen3 4B handle simple one-step requests, like the battery level or the phone's status. Multi-step tasks on the screen are another matter: in a calculator test the 4B tapped the wrong buttons and then said it had worked. For real tasks, use a bigger model that's good at tool calling. The first answer of a chat takes longest, since the model first reads about 13k tokens of instructions and tool descriptions.
 
 ## Updating
 
-Install the new APK over the old one: chats, settings and sign-ins stay (don't uninstall first). You can also ask BestBuddy to *"update yourself"*, or let [Obtainium](https://obtainium.imranr.dev) or F-Droid do it ([how](docs/GUIDE.md#updating)).
+Install the new APK over the old one: chats, settings and sign-ins stay (don't uninstall first). You can also ask BestBuddy to *"update yourself"*, or let [Obtainium](https://obtainium.imranr.dev) do it ([how](docs/GUIDE.md#updating)).
 
 ## Security
 

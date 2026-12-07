@@ -414,7 +414,7 @@
     <string name="card_label_from">%1$s · DA %2$s</string>
     <string name="outside_terminal">Terminale di questo telefono</string>
     <string name="outside_computer">Un computer</string>
-    <string name="monitor_outside">Fuori da Buddy</string>
+    <string name="monitor_outside">Fuori da BestBuddy</string>
     <string name="monitor_outside_hidden">Sul suo schermo nascosto · ultimo passo %1$s</string>
     <string name="monitor_outside_screen">Sul tuo schermo · ultimo passo %1$s</string>
     <string name="monitor_outside_bring">Porta sul mio schermo</string>
@@ -493,7 +493,7 @@
     <string name="chat_approvals_info">Come questa chat ti chiede conferma prima che il suo agente agisca. Resta così finché non lo cambi; le nuove chat partono da Chiedi.</string>
     <string name="chat_approvals_ask">Chiedi</string>
     <string name="chat_approvals_ask_info">Ogni app segue quanto impostato in %1$s.</string>
-    <string name="chat_approvals_strict_info">Anche nelle app impostate su %1$s, Buddy chiede prima di inviare, pubblicare, acquistare o eliminare.</string>
+    <string name="chat_approvals_strict_info">Anche nelle app impostate su %1$s, BestBuddy chiede prima di inviare, pubblicare, acquistare o eliminare.</string>
     <string name="chat_approvals_apps_set">Dove l\'agente ha agito, con l\'impostazione di ogni app in %1$s. Una modifica qui vale in ogni chat.</string>
     <string name="chat_approvals_routine">Routine consentita</string>
     <string name="chat_approvals_routine_info">I passaggi di routine procedono in ogni app senza scheda: inviare un messaggio o un passaggio su cui il revisore chiederebbe. Ognuno viene annotato nella chat. Pagare, acquistare, eliminare, installare, password e impostazioni di sicurezza chiedono comunque a te, come tutto nelle app bancarie e di pagamento, nelle Impostazioni e negli store.</string>
@@ -668,7 +668,7 @@
     <string name="chat_edited">modificato</string>
     <string name="setup_voice_pause">Smetti di ascoltare dopo una pausa di</string>
     <string name="setup_voice_auto">Auto</string>
-    <string name="setup_voice_pause_info">Buddy si ferma e invia quando le parole sentite non cambiano per quel tempo, anche con musica o traffico intorno. Auto: decide il motore vocale, che aspetta il silenzio.</string>
+    <string name="setup_voice_pause_info">BestBuddy si ferma e invia quando le parole sentite non cambiano per quel tempo, anche con musica o traffico intorno. Auto: decide il motore vocale, che aspetta il silenzio.</string>
     <string name="setup_voice_max">Registrazione più lunga</string>
     <string name="setup_voice_no_limit">Nessun limite</string>
     <string name="chat_copy_whole_reply">Copia tutta la risposta</string>
@@ -686,16 +686,16 @@
     <string name="hub_continuing">Ripresa di una sessione %1$s precedente. Se è ancora aperta in un terminale, chiudila prima lì.</string>
     <string name="hub_still_working_attachments">Questa chat è ancora in corso. Invia gli allegati quando avrà finito.</string>
     <string name="hub_service_off">%1$s è disattivato (Impostazioni → Agenti e modelli). Attivalo o scegli un altro modello per questa chat.</string>
-    <string name="hub_accessibility_dead">Il servizio di accessibilità di Buddy non è in esecuzione, anche se è attivo: Android ha chiuso Buddy e non ha riavviato il servizio, quindi gli agenti non possono usare il telefono. Disattiva e riattiva Buddy in Impostazioni Android → Accessibilità. Perché non succeda di nuovo: consenti l\'avvio automatico di Buddy nelle impostazioni delle app del telefono, se ci sono, e dai al microfono «Mentre usi l\'app», non «Solo questa volta».</string>
-    <string name="hub_accessibility_off">Il servizio di accessibilità di Buddy è disattivato, quindi gli agenti non possono usare il telefono. Attiva Buddy in Impostazioni Android → Accessibilità.</string>
-    <string name="voice_mic_while_using">Scegli «Mentre usi l\'app»: con «Solo questa volta», Android chiude Buddy un minuto dopo che lo lasci, anche a metà di un\'attività.</string>
+    <string name="hub_accessibility_dead">Il servizio di accessibilità di BestBuddy non è in esecuzione, anche se è attivo: Android ha chiuso BestBuddy e non ha riavviato il servizio, quindi gli agenti non possono usare il telefono. Disattiva e riattiva BestBuddy in Impostazioni Android → Accessibilità. Perché non succeda di nuovo: consenti l\'avvio automatico di BestBuddy nelle impostazioni delle app del telefono, se ci sono, e dai al microfono «Mentre usi l\'app», non «Solo questa volta».</string>
+    <string name="hub_accessibility_off">Il servizio di accessibilità di BestBuddy è disattivato, quindi gli agenti non possono usare il telefono. Attiva BestBuddy in Impostazioni Android → Accessibilità.</string>
+    <string name="voice_mic_while_using">Scegli «Mentre usi l\'app»: con «Solo questa volta», Android chiude BestBuddy un minuto dopo che lo lasci, anche a metà di un\'attività.</string>
     <!-- Status right after a message is sent, until the agent's first step. -->
     <string name="hub_thinking">Sta pensando…</string>
     <string name="hub_still_waiting">Ancora in attesa della risposta del modello…</string>
     <string name="hub_still_reading_local">Sta ancora leggendo… Un modello sul tuo computer può impiegare qualche minuto, soprattutto per la prima risposta.</string>
     <!-- "the top of the chat" = the model chip under the chat title. -->
     <string name="hub_no_answer">Il modello non ha risposto. Potrebbe essere occupato: riprova o scegli un altro modello in cima alla chat.</string>
-    <string name="hub_helper_gone">Questa esecuzione è stata interrotta: l\'helper che esegue l\'agente nel Linux di Buddy si è fermato. Invia di nuovo il messaggio.</string>
+    <string name="hub_helper_gone">Questa esecuzione è stata interrotta: l\'helper che esegue l\'agente nel Linux di BestBuddy si è fermato. Invia di nuovo il messaggio.</string>
     <string name="hub_helper_killed">Android ha terminato i processi dell\'agente. Alcuni telefoni fermano i processi in background di un\'app quando sono molti, per esempio con più sotto-agenti. Per lasciarli lavorare: Impostazioni → Sistema → Opzioni sviluppatore → Disattiva le restrizioni dei processi figli.</string>
     <!-- After picking a model for the chat. %1$s = model name. -->
     <string name="hub_model_set">Modello: %1$s</string>
@@ -1237,7 +1237,7 @@
     <string name="setup_custom_colour">Colore personalizzato</string>
     <string name="setup_mirror">Server di download</string>
     <string name="setup_mirror_default">Predefinito</string>
-    <string name="setup_mirror_info">Da dove vengono scaricati il Linux di Buddy, i suoi pacchetti e gli agenti installati con npm (Codex, OpenCode). Lascia Predefinito, a meno che le installazioni falliscano o siano lentissime dove ti trovi. Con un altro server, il Linux di Buddy usa anche i server DNS della tua rete.</string>
+    <string name="setup_mirror_info">Da dove vengono scaricati il Linux di BestBuddy, i suoi pacchetti e gli agenti installati con npm (Codex, OpenCode). Lascia Predefinito, a meno che le installazioni falliscano o siano lentissime dove ti trovi. Con un altro server, il Linux di BestBuddy usa anche i server DNS della tua rete.</string>
     <string name="setup_mirror_default_sub">I server di Alpine e di npm</string>
     <string name="setup_mirror_china">Cina continentale</string>
     <string name="setup_mirror_russia">Russia</string>
@@ -1289,14 +1289,14 @@
     <string name="setup_tailnet_no_address">Tailscale non è connesso su questo telefono: i computer ora non lo raggiungono.</string>
     <string name="setup_tailnet_computer">Computer %1$d</string>
     <string name="setup_tailnet_pair_info">Sul computer, con Tailscale attivo, esegui questo in un terminale. Questo telefono ti chiede poi di approvarlo, e Claude Code sul computer riceve gli strumenti del telefono con una sua chiave.</string>
-    <string name="tools_card_pair">Associare il computer «%1$s» (Tailscale %2$s)? Riceve gli strumenti del telefono di Buddy con una sua chiave, che puoi rimuovere nelle Impostazioni.</string>
+    <string name="tools_card_pair">Associare il computer «%1$s» (Tailscale %2$s)? Riceve gli strumenti del telefono di BestBuddy con una sua chiave, che puoi rimuovere nelle Impostazioni.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Voce</string>
-    <string name="setup_assist">Quando Buddy è l’assistente del telefono</string>
-    <string name="setup_assist_info">Scegli Buddy in Impostazioni di Android → App → App predefinite → App assistente digitale. Tenendo premuto il tasto di accensione si avvia Buddy: Parla invia una richiesta, Voce dal vivo avvia una conversazione parlata (serve Codex con accesso, altrimenti è Parla).</string>
+    <string name="setup_assist">Quando BestBuddy è l’assistente del telefono</string>
+    <string name="setup_assist_info">Scegli BestBuddy in Impostazioni di Android → App → App predefinite → App assistente digitale. Tenendo premuto il tasto di accensione si avvia BestBuddy: Parla invia una richiesta, Voce dal vivo avvia una conversazione parlata (serve Codex con accesso, altrimenti è Parla).</string>
     <string name="setup_assist_unlocked">Solo con il telefono sbloccato</string>
-    <string name="setup_assist_unlocked_info">Tenere premuto il tasto di accensione non fa nulla nella schermata di blocco o in standby. Il tasto vocale di cuffie o auto Bluetooth avvia comunque Buddy.</string>
+    <string name="setup_assist_unlocked_info">Tenere premuto il tasto di accensione non fa nulla nella schermata di blocco o in standby. Il tasto vocale di cuffie o auto Bluetooth avvia comunque BestBuddy.</string>
     <string name="setup_live_agent">La voce dal vivo usa</string>
     <string name="setup_live_agent_default">Predefinito</string>
     <string name="setup_live_agent_info">La voce dal vivo avviata tenendo premuta la bolla o il tasto di accensione apre una nuova chat con questo agente. Predefinito è il tuo agente predefinito (ora %1$s).</string>
@@ -1308,9 +1308,9 @@
     <string name="setup_voice_input_claude">La dettatura di Claude Code con il tuo piano Claude: molto precisa. Supporta inglese, francese, tedesco, spagnolo, italiano, portoghese, olandese, turco, russo, giapponese e altre lingue, ma non l\'arabo: per l\'arabo BestBuddy usa il riconoscimento vocale del telefono. Le parole compaiono quando fai una pausa.</string>
     <string name="setup_voice_input_chatgpt">La voce di ChatGPT tramite Codex, con il tuo piano ChatGPT. Capisce qualsiasi lingua, anche più lingue mescolate nella stessa frase. Vengono usate solo le tue parole: le risposte vocali di ChatGPT sono disattivate e non può eseguire nulla.</string>
     <string name="setup_voice_input_phone">Il riconoscimento vocale del telefono (Google sulla maggior parte dei telefoni). Testo in tempo reale mentre parli; riconosce quale delle tue lingue stai parlando.</string>
-    <string name="setup_voice_input_parakeet">Il modello vocale Parakeet di NVIDIA, eseguito su questo telefono: gratis, e quello che dici non lascia mai il telefono. Molto preciso in inglese e in altre 24 lingue europee, che riconosce da solo. Non per arabo, turco o giapponese: per queste Buddy usa il riconoscimento vocale del telefono. Le parole compaiono quando smetti di parlare.</string>
+    <string name="setup_voice_input_parakeet">Il modello vocale Parakeet di NVIDIA, eseguito su questo telefono: gratis, e quello che dici non lascia mai il telefono. Molto preciso in inglese e in altre 24 lingue europee, che riconosce da solo. Non per arabo, turco o giapponese: per queste BestBuddy usa il riconoscimento vocale del telefono. Le parole compaiono quando smetti di parlare.</string>
     <string name="parakeet_low_memory">Questo telefono ha %1$s di memoria. Parakeet ne usa circa 1,2 GB finché è caricato: da quando si apre una chat o la bolla fino a 5 minuti dopo l\'ultimo uso. Per questo Android potrebbe chiuderlo.</string>
-    <string name="parakeet_source">Modello vocale di NVIDIA (CC BY 4.0), da Hugging Face. Funziona con sherpa-onnx %1$s (Apache-2.0) e ONNX Runtime (MIT), dalla release di sherpa-onnx su GitHub. Buddy controlla ogni download con il suo checksum.</string>
+    <string name="parakeet_source">Modello vocale di NVIDIA (CC BY 4.0), da Hugging Face. Funziona con sherpa-onnx %1$s (Apache-2.0) e ONNX Runtime (MIT), dalla release di sherpa-onnx su GitHub. BestBuddy controlla ogni download con il suo checksum.</string>
     <string name="setup_voice_output">Output vocale</string>
     <string name="setup_voice_output_chatgpt">Le risposte vengono lette con la voce naturale di ChatGPT (il tuo piano ChatGPT, tramite Codex). Conta nel tuo utilizzo della voce di ChatGPT; se non è disponibile, viene usata la voce del telefono.</string>
     <string name="setup_voice_output_phone">Le voci di sintesi vocale del telefono, nella lingua della risposta.</string>
@@ -1318,15 +1318,15 @@
     <string name="voice_elevenlabs_sign_in">Accedi a ElevenLabs</string>
     <string name="voice_elevenlabs_signed_in">Accesso a ElevenLabs effettuato</string>
     <string name="voice_elevenlabs_cancel">Annulla accesso</string>
-    <string name="voice_elevenlabs_signing_in">Si apre la pagina di ElevenLabs: approva lì, poi torna. La chiave creata resta nella memoria cifrata di Buddy.</string>
+    <string name="voice_elevenlabs_signing_in">Si apre la pagina di ElevenLabs: approva lì, poi torna. La chiave creata resta nella memoria cifrata di BestBuddy.</string>
     <string name="voice_elevenlabs_not_signed_in">Accesso a ElevenLabs non effettuato</string>
     <string name="voice_elevenlabs_paste_key">Incolla invece una chiave</string>
-    <string name="voice_elevenlabs_paste_info">Una chiave API da elevenlabs.io → Developers → API keys. Buddy la conserva cifrata, fuori dalla portata degli agenti.</string>
+    <string name="voice_elevenlabs_paste_info">Una chiave API da elevenlabs.io → Developers → API keys. BestBuddy la conserva cifrata, fuori dalla portata degli agenti.</string>
     <string name="voice_elevenlabs_save_key">Salva chiave</string>
     <string name="voice_elevenlabs_voice">Voce ElevenLabs</string>
     <string name="voice_elevenlabs_pick">Scegli una voce</string>
     <string name="voice_elevenlabs_sign_out">Esci da ElevenLabs</string>
-    <string name="voice_elevenlabs_sign_out_info">Buddy dimentica la chiave. La chiave resta nel tuo account ElevenLabs finché non la elimini lì.</string>
+    <string name="voice_elevenlabs_sign_out_info">BestBuddy dimentica la chiave. La chiave resta nel tuo account ElevenLabs finché non la elimini lì.</string>
     <string name="voice_elevenlabs_failed">ElevenLabs non ha potuto leggere questo: %1$s</string>
     <!-- Spoken aloud to preview the chosen ChatGPT voice. Mixing two languages is on purpose (it shows the voice switches languages): keep a greeting in another language. -->
     <string name="setup_voice_sample">Bonjour ! Ciao, sono BestBuddy. Ecco come suona la mia voce.</string>
@@ -1384,8 +1384,8 @@
     <string name="setup_chat_bubble">Bolla della chat</string>
     <!-- ✕ is the close target that appears while dragging the bubble. -->
     <string name="setup_chat_bubble_info">Resta sopra le altre app. Trascinala sulla ✕ per nasconderla; le schede di approvazione compaiono comunque quando un agente ha bisogno del tuo OK.</string>
-    <string name="setup_bubble_hide_in_app">Nascondi quando Buddy è aperto</string>
-    <string name="setup_bubble_hide_in_app_info">Nessuna bolla sopra le schermate di Buddy. Lì compare comunque per una scheda di approvazione o una domanda, e torna quando esci da Buddy.</string>
+    <string name="setup_bubble_hide_in_app">Nascondi quando BestBuddy è aperto</string>
+    <string name="setup_bubble_hide_in_app_info">Nessuna bolla sopra le schermate di BestBuddy. Lì compare comunque per una scheda di approvazione o una domanda, e torna quando esci da BestBuddy.</string>
     <string name="setup_tap_action">Tocco sulla bolla</string>
     <string name="setup_tap_panel">Pannello</string>
     <string name="setup_tap_talk">Parla</string>
@@ -1442,7 +1442,7 @@
     <!-- %1$s = SHA-256 checksum of the download. -->
     <string name="linux_download_corrupt">Il download di Alpine è danneggiato (sha256 %1$s)</string>
     <string name="linux_move_failed">Impossibile spostare Alpine nella posizione finale</string>
-    <string name="linux_install_busy">Nel Linux di Buddy è ancora in corso un\'altra installazione (per esempio Chromium per il browser in background, o gli strumenti di un agente). Riprova quando è finita.</string>
+    <string name="linux_install_busy">Nel Linux di BestBuddy è ancora in corso un\'altra installazione (per esempio Chromium per il browser in background, o gli strumenti di un agente). Riprova quando è finita.</string>
     <!-- %1$d = HTTP status code, e.g. 404. -->
     <string name="linux_download_failed_http">Download non riuscito: HTTP %1$d</string>
     <!-- %1$s = a file path inside the downloaded archive. -->
@@ -1950,34 +1950,34 @@
     <string name="background_title">Modalità background</string>
     <string name="background_row">Gli agenti lavorano su uno schermo tutto loro mentre usi il telefono</string>
     <string name="background_intro">In modalità background un agente lavora su uno schermo tutto suo, che tu non vedi. A te restano lo schermo, la tastiera e il tasto Indietro, e l\'agente va avanti anche con il telefono bloccato.</string>
-    <string name="background_how">Android permette di creare uno schermo così solo a Debug wireless, quindi Buddy si accoppia una volta sola, qui su questo telefono. Non serve un computer.</string>
-    <string name="background_step1">1. Tocca Configura. Buddy apre Opzioni sviluppatore e trova Debug wireless per te.</string>
+    <string name="background_how">Android permette di creare uno schermo così solo a Debug wireless, quindi BestBuddy si accoppia una volta sola, qui su questo telefono. Non serve un computer.</string>
+    <string name="background_step1">1. Tocca Configura. BestBuddy apre Opzioni sviluppatore e trova Debug wireless per te.</string>
     <string name="background_step2">2. Attiva Debug wireless (il Wi-Fi deve essere connesso) e apre «Accoppia dispositivo con codice di accoppiamento».</string>
-    <string name="background_step3">3. Legge il codice, si accoppia e ti riporta qui. Se si ferma da qualche parte, fai tu quel passaggio e Buddy va avanti.</string>
+    <string name="background_step3">3. Legge il codice, si accoppia e ti riporta qui. Se si ferma da qualche parte, fai tu quel passaggio e BestBuddy va avanti.</string>
     <string name="background_setup">Configura</string>
     <string name="background_open_options">Apri Opzioni sviluppatore</string>
-    <string name="background_installing">Download di adb per il Linux di Buddy…</string>
+    <string name="background_installing">Download di adb per il Linux di BestBuddy…</string>
     <string name="background_waiting">In attesa di «Accoppia dispositivo con codice di accoppiamento» in Debug wireless…</string>
     <string name="background_pairing">Accoppiamento…</string>
     <string name="background_starting">Avvio del programma di supporto…</string>
-    <string name="background_using_screen">Buddy sta usando lo schermo per un momento…</string>
+    <string name="background_using_screen">BestBuddy sta usando lo schermo per un momento…</string>
     <string name="background_ready">Pronta</string>
     <string name="background_ready_info">Attivala chat per chat: Opzioni della chat → Lavora in background.</string>
     <string name="background_paired">Accoppiato</string>
-    <string name="background_asleep">Il suo programma di supporto non è in esecuzione. Parte con il primo compito in background, oppure subito. Dopo un riavvio del telefono tocca Avvia ora: Buddy attiva Debug wireless per farlo partire (il Wi-Fi deve essere connesso).</string>
+    <string name="background_asleep">Il suo programma di supporto non è in esecuzione. Parte con il primo compito in background, oppure subito. Dopo un riavvio del telefono tocca Avvia ora: BestBuddy attiva Debug wireless per farlo partire (il Wi-Fi deve essere connesso).</string>
     <string name="background_start_now">Avvia ora</string>
     <string name="background_failed">Non ha funzionato: %1$s</string>
-    <string name="background_needs_linux">La modalità background ha bisogno del Linux di Buddy. Installa prima un agente.</string>
+    <string name="background_needs_linux">La modalità background ha bisogno del Linux di BestBuddy. Installa prima un agente.</string>
     <string name="background_needs_dev">Attiva prima Opzioni sviluppatore: Impostazioni → Informazioni sullo smartphone → tocca 7 volte Numero build.</string>
-    <string name="background_needs_service">Attiva prima il servizio di accessibilità di Buddy.</string>
-    <string name="background_no_dialog">Buddy non ha visto in tempo la finestra di accoppiamento. Riprova.</string>
+    <string name="background_needs_service">Attiva prima il servizio di accessibilità di BestBuddy.</string>
+    <string name="background_no_dialog">BestBuddy non ha visto in tempo la finestra di accoppiamento. Riprova.</string>
     <string name="background_remove">Rimuovi</string>
-    <string name="background_remove_text">Buddy dimentica l\'accoppiamento e ferma il suo programma di supporto. Le chat tornano a lavorare sullo schermo vero.</string>
+    <string name="background_remove_text">BestBuddy dimentica l\'accoppiamento e ferma il suo programma di supporto. Le chat tornano a lavorare sullo schermo vero.</string>
     <string name="background_default">Le nuove chat lavorano in background</string>
     <string name="background_default_info">Ogni chat ha comunque il suo interruttore in Opzioni della chat.</string>
     <string name="background_restart">Riavvia dopo un riavvio del telefono</string>
-    <string name="background_restart_info">Dopo un riavvio del telefono, Buddy attiva da solo Debug wireless e avvia il programma di supporto, una volta sbloccato il telefono. Dopo il riavvio serve il Wi-Fi, su una rete in cui Debug wireless è sempre consentito. Se non ha funzionato, tocca Avvia ora.</string>
-    <string name="background_restart_cant">Questo telefono non permette a Buddy di attivare da solo Debug wireless, quindi qui non può funzionare: dopo un riavvio tocca Avvia ora.</string>
+    <string name="background_restart_info">Dopo un riavvio del telefono, BestBuddy attiva da solo Debug wireless e avvia il programma di supporto, una volta sbloccato il telefono. Dopo il riavvio serve il Wi-Fi, su una rete in cui Debug wireless è sempre consentito. Se non ha funzionato, tocca Avvia ora.</string>
+    <string name="background_restart_cant">Questo telefono non permette a BestBuddy di attivare da solo Debug wireless, quindi qui non può funzionare: dopo un riavvio tocca Avvia ora.</string>
     <string name="chat_bg_connected">Connesso</string>
     <string name="chat_bg_disconnected">Non connesso</string>
     <string name="chat_bg_not_set_up">Non configurato</string>
@@ -1995,20 +1995,20 @@
     <string name="helper_stopped">Fermato</string>
     <string name="helper_of">Sub-agente di «%1$s»</string>
     <string name="helper_this_chat">Questa chat</string>
-    <string name="background_security">Debug wireless permette ai dispositivi accoppiati di controllare questo telefono. Buddy accoppia solo se stesso, su questo telefono, e il suo programma di supporto ascolta solo qui.</string>
+    <string name="background_security">Debug wireless permette ai dispositivi accoppiati di controllare questo telefono. BestBuddy accoppia solo se stesso, su questo telefono, e il suo programma di supporto ascolta solo qui.</string>
     <string name="background_brought">Ora è sul tuo schermo: questo passaggio ha bisogno di te. La modalità background adesso è disattivata per questa chat.</string>
     <string name="chat_background">Lavora in background</string>
     <string name="chat_background_info">L\'agente usa uno schermo tutto suo e tu continui a usare il telefono. Un passaggio che ha bisogno di te, come un accesso, arriva sul tuo schermo.</string>
     <string name="background_preview">Schermo in background</string>
     <string name="background_show">Mostra sul mio schermo</string>
-    <string name="background_usb_note">Buddy attiva anche Debug USB. Così il programma di supporto resta in esecuzione quando il Wi-Fi cade e Android disattiva Debug wireless. Lascialo attivo.</string>
+    <string name="background_usb_note">BestBuddy attiva anche Debug USB. Così il programma di supporto resta in esecuzione quando il Wi-Fi cade e Android disattiva Debug wireless. Lascialo attivo.</string>
     <string name="background_shell">Comandi sul telefono</string>
     <string name="background_shell_switch">Gli agenti possono eseguire comandi sul telefono</string>
     <string name="background_shell_info">Nelle chat con gli strumenti Linux, l\'agente può eseguire comandi direttamente sul telefono, come fa «adb shell»: installare e avviare app, cambiare impostazioni, leggere log e file. Un messaggio o una pagina web che legge potrebbe cercare di indurlo a eseguirne uno.</string>
     <string name="background_shell_ask">Chiedi prima di ogni comando</string>
     <string name="background_shell_ask_info">Una scheda di approvazione mostra prima il comando. Senza, non c\'è niente tra un agente ingannato e il tuo telefono: un comando può perfino toccare una scheda di approvazione.</string>
     <string name="background_install">Installa app senza la finestra di Android</string>
-    <string name="background_install_info">Un\'app dal Linux di Buddy viene installata dall\'helper quando dici sì sulla scheda di Buddy. L\'installatore di Android non si apre, quindi quella scheda è l\'unica domanda. Gli aggiornamenti di Buddy si installano allo stesso modo dopo aver toccato Aggiorna. L\'helper deve essere in esecuzione.</string>
+    <string name="background_install_info">Un\'app dal Linux di BestBuddy viene installata dall\'helper quando dici sì sulla scheda di BestBuddy. L\'installatore di Android non si apre, quindi quella scheda è l\'unica domanda. Gli aggiornamenti di BestBuddy si installano allo stesso modo dopo aver toccato Aggiorna. L\'helper deve essere in esecuzione.</string>
     <string name="tools_card_install">Installare su questo telefono, senza la finestra di Android?\n\n%1$s</string>
     <string name="chat_shell_ask_info">Solo per questa chat: una scheda di approvazione mostra prima ogni comando del telefono. Spento, niente si frappone tra un agente ingannato in questa chat e il tuo telefono. Le altre chat seguono Impostazioni → Modalità in background.</string>
     <string name="tools_card_shell">Eseguire sul telefono:\n%1$s</string>
@@ -2159,8 +2159,8 @@
     <string name="setup_step_signin_others">%1$s è il tuo cervello predefinito, ma questi sono pronti: %2$s. Rendine uno predefinito e BestBuddy funziona subito.</string>
     <string name="setup_switch_default">Cambia predefinito</string>
     <string name="setup_switch_default_title">Cervello predefinito</string>
-    <string name="signin_api_key_on">%1$s funziona con i servizi salvati in Buddy: scegli un modello nel menu dei modelli di una chat, o il suo predefinito in Impostazioni → Agenti e modelli.</string>
-    <string name="signin_api_key_on_plan">Le chat possono usare anche i modelli dei servizi salvati in Buddy (scegline uno nel menu dei modelli di una chat). La voce e le altre funzioni del piano usano il tuo piano.</string>
+    <string name="signin_api_key_on">%1$s funziona con i servizi salvati in BestBuddy: scegli un modello nel menu dei modelli di una chat, o il suo predefinito in Impostazioni → Agenti e modelli.</string>
+    <string name="signin_api_key_on_plan">Le chat possono usare anche i modelli dei servizi salvati in BestBuddy (scegline uno nel menu dei modelli di una chat). La voce e le altre funzioni del piano usano il tuo piano.</string>
     <string name="fdroid_download_note">Questi download arrivano dai loro autori, non da F-Droid, quindi F-Droid non li ha controllati.</string>
     <string name="api_keys_local_info">Per un tuo server (Ollama, LM Studio, llama.cpp): lascia vuota la chiave API. Su un PC, metti il suo indirizzo sul tuo Wi-Fi al posto di localhost, ad esempio http://192.168.1.20:11434/v1.</string>
     <string name="main_section_pinned">Fissate</string>
@@ -2181,7 +2181,7 @@
     <string name="chat_rename_save">Salva</string>
     <string name="onphone_title">Modelli su questo telefono</string>
     <string name="onphone_row_none">Esegui un modello sul telefono stesso, offline</string>
-    <string name="onphone_intro">Scarica un modello e Buddy lo esegue sul telefono stesso: niente esce dal telefono e funziona senza internet. I modelli piccoli gestiscono richieste semplici (la batteria, un timer, un\'occhiata a un\'app) e sbagliano nei compiti più lunghi. Sceglilo nel menu dei modelli di una chat OpenCode, sotto «Su questo telefono»; quelle chat usano la modalità leggera.</string>
+    <string name="onphone_intro">Scarica un modello e BestBuddy lo esegue sul telefono stesso: niente esce dal telefono e funziona senza internet. I modelli piccoli gestiscono richieste semplici (la batteria, un timer, un\'occhiata a un\'app) e sbagliano nei compiti più lunghi. Sceglilo nel menu dei modelli di una chat OpenCode, sotto «Su questo telefono»; quelle chat usano la modalità leggera.</string>
     <string name="onphone_runs_on">Funziona su</string>
     <string name="onphone_dev_auto">Auto</string>
     <string name="onphone_dev_npu">NPU</string>
@@ -2204,7 +2204,7 @@
     <string name="onphone_no_space">Spazio insufficiente: servono %1$s, liberi %2$s.</string>
     <string name="onphone_delete_title">Rimuovere %s?</string>
     <string name="onphone_delete_text">Viene cancellato dal telefono. Puoi scaricarlo di nuovo quando vuoi.</string>
-    <string name="onphone_source">Il motore è la build Android ufficiale di llama.cpp (%s) da GitHub; i modelli arrivano da Hugging Face. Buddy controlla ogni download con il suo checksum.</string>
+    <string name="onphone_source">Il motore è la build Android ufficiale di llama.cpp (%s) da GitHub; i modelli arrivano da Hugging Face. BestBuddy controlla ogni download con il suo checksum.</string>
     <string name="onphone_service">Su questo telefono</string>
     <string name="onphone_note_gemma_e2b">Di Google. Veloce su una NPU Snapdragon: per richieste semplici, in un passaggio.</string>
     <string name="onphone_note_gemma_e4b">Di Google. Più grande e circa la metà veloce di E2B. Serve molta memoria libera.</string>
@@ -2264,13 +2264,13 @@
     <string name="tool_share">Condividere</string>
     <string name="tool_share_info">Apre il menu di condivisione di Android con un testo o un file</string>
     <string name="tool_save_to_downloads">Salvare in Downloads</string>
-    <string name="tool_save_to_downloads_info">Copia un file dal Linux di Buddy nella tua cartella Downloads</string>
+    <string name="tool_save_to_downloads_info">Copia un file dal Linux di BestBuddy nella tua cartella Downloads</string>
     <string name="tool_install_apk">Installare un\'app</string>
     <string name="tool_install_apk_info">Apre il programma di installazione di Android per un\'app creata da un agente; tocchi tu Installa</string>
     <string name="tool_wait_for_install">Attendere un\'installazione</string>
     <string name="tool_wait_for_install_info">Aspetta finché non hai installato o aggiornato un\'app</string>
-    <string name="tool_update_buddy">Aggiornare Buddy</string>
-    <string name="tool_update_buddy_info">Cerca una nuova versione di Buddy e ne apre l\'aggiornamento</string>
+    <string name="tool_update_buddy">Aggiornare BestBuddy</string>
+    <string name="tool_update_buddy_info">Cerca una nuova versione di BestBuddy e ne apre l\'aggiornamento</string>
     <string name="tool_device_status">Stato del telefono</string>
     <string name="tool_device_status_info">Batteria, rete, data e ora, spazio libero</string>
     <string name="tool_notifications">Leggere le notifiche</string>
@@ -2286,7 +2286,7 @@
     <string name="tool_media">Controlli multimediali</string>
     <string name="tool_media_info">Riproduce, mette in pausa o salta musica e video</string>
     <string name="tool_clipboard_read">Leggere gli appunti</string>
-    <string name="tool_clipboard_read_info">Legge l\'ultima cosa che hai copiato; Buddy te lo chiede ogni volta</string>
+    <string name="tool_clipboard_read_info">Legge l\'ultima cosa che hai copiato; BestBuddy te lo chiede ogni volta</string>
     <string name="tool_clipboard_write">Copiare negli appunti</string>
     <string name="tool_clipboard_write_info">Mette un testo negli appunti perché tu lo incolli</string>
     <string name="tool_set_alarm">Impostare una sveglia</string>
@@ -2350,7 +2350,7 @@
     <string name="hub_tool_call_log">Legge il registro chiamate</string>
     <string name="hub_tool_sms_list">Legge gli SMS</string>
     <string name="setup_face_too_big">L\'animazione supera i 16 MB, quindi la bolla la mostra come immagine fissa.</string>
-    <string name="background_older">L\'helper di prima dell\'aggiornamento è ancora attivo, quindi le chat in background possono ancora funzionare. Per avviare quello nuovo Buddy ha bisogno una volta del debug wireless: tocca Avvia ora.</string>
+    <string name="background_older">L\'helper di prima dell\'aggiornamento è ancora attivo, quindi le chat in background possono ancora funzionare. Per avviare quello nuovo BestBuddy ha bisogno una volta del debug wireless: tocca Avvia ora.</string>
 
     <!-- Routines: tasks saved as their steps, done again without the agent (RoutinesActivity, the routine tool). -->
     <string name="routines_title">Routine</string>
@@ -2380,13 +2380,13 @@
     <string name="routines_step_wait">Attendi</string>
     <string name="routines_blanks_info">Cosa deve scrivere questa volta?</string>
     <string name="routines_blanks_need">Compila ogni spazio.</string>
-    <string name="routines_need_access">Il servizio di accessibilità di Buddy è disattivato, quindi non può usare lo schermo.</string>
+    <string name="routines_need_access">Il servizio di accessibilità di BestBuddy è disattivato, quindi non può usare lo schermo.</string>
     <string name="routines_done_title">“%1$s” è terminata</string>
     <string name="routines_done_text">Tutti i passaggi sono andati a buon fine.</string>
     <string name="routines_stopped_title">“%1$s” si è fermata</string>
     <string name="routines_finish">Chiedi a un agente di finirla</string>
     <string name="shortcut_talk">Parla</string>
-    <string name="shortcut_talk_long">Parla con Buddy</string>
+    <string name="shortcut_talk_long">Parla con BestBuddy</string>
     <string name="shortcut_bubble">Bolla</string>
     <string name="shortcut_bubble_long">Mostra la bolla</string>
     <string name="shortcut_routine_gone">Questa routine è stata eliminata.</string>
@@ -2412,7 +2412,7 @@
         <item quantity="other">%d routine</item>
     </plurals>
 
-    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in Buddy's Linux. -->
+    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in BestBuddy's Linux. -->
     <string name="linux_file_sending">Invio di %1$s agli strumenti Linux</string>
     <string name="linux_file_progress">%1$s di %2$s</string>
     <string name="linux_file_done">%1$s, %2$s → %3$s</string>
@@ -2423,7 +2423,7 @@
     <string name="linux_file_write_failed">%1$s non è stato inviato agli strumenti Linux: %2$s. La parte copiata è stata rimossa.</string>
     <string name="linux_file_gone">%1$s non è stato inviato agli strumenti Linux: il file è sparito durante la lettura (l’app da cui veniva l’ha chiuso, o è stato spostato). La parte copiata è stata rimossa.</string>
     <string name="share_linux_title">Troppo grande da allegare</string>
-    <string name="share_linux_text">%1$s: più dei 25 MB di un allegato. Inviarlo invece direttamente nella cartella di questa chat nel Linux di Buddy? L’agente riceve il percorso, per strumenti come unzip.</string>
+    <string name="share_linux_text">%1$s: più dei 25 MB di un allegato. Inviarlo invece direttamente nella cartella di questa chat nel Linux di BestBuddy? L’agente riceve il percorso, per strumenti come unzip.</string>
     <string name="share_linux_send">Invia a Linux</string>
     <string name="chat_linux_files_keep">Conserva i file inviati agli strumenti Linux dopo la chat</string>
     <string name="chat_linux_files_keep_info">Quando la chat viene eliminata, vanno in ~/.buddy/work/incoming invece di sparire con lei</string>
@@ -2461,23 +2461,23 @@
     <string name="computers_title">Computer su cui gli agenti possono lavorare</string>
     <string name="computers_intro">Gli agenti eseguono comandi sui tuoi computer tramite SSH, come faresti tu in un terminale. I comandi compaiono prima su una scheda.</string>
     <string name="computers_mode_each">Chiede prima di ogni comando</string>
-    <string name="computers_remove_text">Gli agenti non possono più raggiungerlo. La chiave di Buddy resta nel suo authorized_keys finché non la togli lì.</string>
+    <string name="computers_remove_text">Gli agenti non possono più raggiungerlo. La chiave di BestBuddy resta nel suo authorized_keys finché non la togli lì.</string>
     <string name="computers_add">Aggiungi un computer</string>
-    <string name="computers_need_linux">Per aggiungere un computer servono gli Strumenti Linux di Buddy: installali prima nelle Impostazioni.</string>
+    <string name="computers_need_linux">Per aggiungere un computer servono gli Strumenti Linux di BestBuddy: installali prima nelle Impostazioni.</string>
     <string name="computers_name">Nome</string>
     <string name="computers_name_default">Il mio PC</string>
     <string name="computers_host">Indirizzo (nome Tailscale o IP)</string>
     <string name="computers_user">Utente su quel computer</string>
     <string name="computers_port">Porta SSH</string>
     <string name="computers_key_info">Aggiungi questa riga al file ~/.ssh/authorized_keys del computer (su Windows: attiva OpenSSH Server, poi lo stesso file nella tua cartella utente, oppure administrators_authorized_keys per un account amministratore):</string>
-    <string name="computers_key_making">Creazione della chiave di Buddy…</string>
-    <string name="computers_key_failed">Buddy non è riuscito a creare la sua chiave: %1$s</string>
+    <string name="computers_key_making">Creazione della chiave di BestBuddy…</string>
+    <string name="computers_key_failed">BestBuddy non è riuscito a creare la sua chiave: %1$s</string>
     <string name="computers_copy_key">Copia chiave</string>
     <string name="computers_key_copied">Chiave copiata</string>
     <string name="computers_check_add">Verifica e aggiungi</string>
     <string name="computers_fill_in">Inserisci il nome, l\'indirizzo e l\'utente.</string>
-    <string name="computers_checking">Verifica che il computer faccia entrare Buddy…</string>
-    <string name="computers_check_failed">Non ha fatto entrare Buddy:\n%1$s</string>
+    <string name="computers_checking">Verifica che il computer faccia entrare BestBuddy…</string>
+    <string name="computers_check_failed">Non ha fatto entrare BestBuddy:\n%1$s</string>
     <string name="computers_added">%1$s aggiunto</string>
     <string name="tools_card_computer">Eseguire su %1$s:\n%2$s</string>
     <string name="activity_computer">Su %1$s</string>
@@ -2492,7 +2492,7 @@
     <string name="cmd_sheet_ended">Questa chat ora non sta lavorando.</string>
     <string name="cmd_sheet_processes">In esecuzione sotto %1$s</string>
     <string name="cmd_sheet_loading">Ricerca…</string>
-    <string name="cmd_sheet_no_agent">%1$s non è in esecuzione nel Linux di Buddy in questo momento.</string>
+    <string name="cmd_sheet_no_agent">%1$s non è in esecuzione nel Linux di BestBuddy in questo momento.</string>
     <string name="cmd_sheet_none">Niente è in esecuzione sotto %1$s in questo momento.</string>
     <string name="cmd_sheet_proc_line">pid %1$d · tempo di esecuzione %2$s · CPU %3$s</string>
     <string name="cmd_sheet_proc_line_idle">pid %1$d · tempo di esecuzione %2$s</string>
@@ -2503,10 +2503,10 @@
     <string name="cmd_sheet_stop_text">Si ferma insieme a ciò che ha avviato. %1$s continua a lavorare e vede che non riesce.</string>
     <string name="cmd_sheet_done">Questo comando è terminato.</string>
     <string name="walk_button">Configura ciò che manca (%1$d)</string>
-    <string name="walk_step">%1$s (%2$d di %3$d): consentilo, poi torna su Buddy</string>
+    <string name="walk_step">%1$s (%2$d di %3$d): consentilo, poi torna su BestBuddy</string>
     <string name="walk_all_set">Tutto pronto</string>
     <string name="walk_left_title">Manca ancora</string>
-    <string name="walk_left_text">Questi sono ancora disattivati: %1$s. Buddy funziona anche senza, ma con meno.</string>
+    <string name="walk_left_text">Questi sono ancora disattivati: %1$s. BestBuddy funziona anche senza, ma con meno.</string>
     <string name="walk_again">Ripercorrili di nuovo</string>
     <string name="walk_notify">Notifiche</string>
     <string name="walk_exact">Sveglie e promemoria</string>
@@ -2523,9 +2523,9 @@
     <string name="schedule_events_info">Il messaggio viene inviato anche quando succede uno di questi, ad almeno 10 minuti di distanza.</string>
     <string name="schedule_wifi_any">Qualsiasi rete</string>
     <string name="schedule_wifi_location">Consenti la posizione per scegliere una rete: Android mostra i nomi Wi-Fi solo alle app con accesso alla posizione.</string>
-    <string name="schedule_wifi_named_note">Quando Buddy non riesce a leggere il nome della rete (posizione disattivata), questo non parte.</string>
+    <string name="schedule_wifi_named_note">Quando BestBuddy non riesce a leggere il nome della rete (posizione disattivata), questo non parte.</string>
     <string name="schedule_bt_any">Qualsiasi dispositivo</string>
-    <string name="schedule_bt_allow">Consenti Dispositivi nelle vicinanze: solo così Android informa Buddy sui dispositivi Bluetooth.</string>
+    <string name="schedule_bt_allow">Consenti Dispositivi nelle vicinanze: solo così Android informa BestBuddy sui dispositivi Bluetooth.</string>
     <string name="schedule_bt_none">Nessun dispositivo associato.</string>
     <string name="schedule_cap">Esecuzioni da eventi al giorno</string>
     <string name="schedule_cap_info">Al massimo queste, così un Wi-Fi che va e viene non consuma il tuo piano.</string>
@@ -2537,36 +2537,36 @@
     <string name="walk_bluetooth">Dispositivi nelle vicinanze</string>
     <string name="walk_location">Posizione</string>
     <string name="background_mute">Silenzia le app sugli schermi nascosti</string>
-    <string name="background_mute_info">Un\'app in primo piano su uno schermo nascosto non emette suoni (un video che parte da solo), a meno che non sia anche sul tuo schermo. Buddy le ridà l\'audio quando lascia lo schermo nascosto, e non tocca mai un\'app che hai silenziato tu. Serve l\'helper attivo.</string>
+    <string name="background_mute_info">Un\'app in primo piano su uno schermo nascosto non emette suoni (un video che parte da solo), a meno che non sia anche sul tuo schermo. BestBuddy le ridà l\'audio quando lascia lo schermo nascosto, e non tocca mai un\'app che hai silenziato tu. Serve l\'helper attivo.</string>
 
     <!-- Keep Wireless debugging on (DebugLock). -->
     <string name="debug_lock">Tieni attivo il debug wireless</string>
-    <string name="debug_lock_info">Quando il telefono lo disattiva, Buddy lo riattiva (con il Wi-Fi), così l’helper può sempre ripartire.</string>
+    <string name="debug_lock_info">Quando il telefono lo disattiva, BestBuddy lo riattiva (con il Wi-Fi), così l’helper può sempre ripartire.</string>
     <string name="debug_lock_channel">Debug wireless</string>
     <string name="debug_lock_off_title">Il debug wireless è disattivato</string>
-    <string name="debug_lock_off_text">Il telefono l’ha disattivato e Buddy non è riuscito a riattivarlo. La modalità in background si ferma finché non è di nuovo attivo: tocca per avviarla.</string>
+    <string name="debug_lock_off_text">Il telefono l’ha disattivato e BestBuddy non è riuscito a riattivarlo. La modalità in background si ferma finché non è di nuovo attivo: tocca per avviarla.</string>
 
     <!-- Copilot and Pi as agents: setup, sign-in, account and model strings. -->
     <string name="onboarding_brain_copilot">Usa il tuo piano GitHub Copilot (funziona anche Copilot Free).</string>
-    <string name="onboarding_agent_sign_in_copilot">Accedi con il tuo account GitHub: Buddy mostra un codice, lo inserisci nella pagina di GitHub e Buddy completa da solo.</string>
-    <string name="onboarding_agent_download_copilot">Scarica circa 190 MB una volta sola (il Linux di Buddy, Node.js e GitHub Copilot CLI).</string>
-    <string name="signin_install_sub_copilot">Esegue GitHub Copilot CLI dentro Buddy con il tuo piano GitHub Copilot (funziona anche Copilot Free).</string>
-    <string name="signin_install_size_copilot">Scarica circa 190 MB una volta sola: il Linux di Buddy, Node.js e GitHub Copilot CLI. Una volta installato occupa circa 300 MB. Usa il Wi-Fi se puoi.</string>
+    <string name="onboarding_agent_sign_in_copilot">Accedi con il tuo account GitHub: BestBuddy mostra un codice, lo inserisci nella pagina di GitHub e BestBuddy completa da solo.</string>
+    <string name="onboarding_agent_download_copilot">Scarica circa 190 MB una volta sola (il Linux di BestBuddy, Node.js e GitHub Copilot CLI).</string>
+    <string name="signin_install_sub_copilot">Esegue GitHub Copilot CLI dentro BestBuddy con il tuo piano GitHub Copilot (funziona anche Copilot Free).</string>
+    <string name="signin_install_size_copilot">Scarica circa 190 MB una volta sola: il Linux di BestBuddy, Node.js e GitHub Copilot CLI. Una volta installato occupa circa 300 MB. Usa il Wi-Fi se puoi.</string>
     <string name="signin_title_github">Accedi a GitHub</string>
-    <string name="signin_sub_copilot">Usa l\'account GitHub con cui hai Copilot. Buddy mostra un codice: inseriscilo nella pagina di GitHub e Buddy completa da solo.</string>
+    <string name="signin_sub_copilot">Usa l\'account GitHub con cui hai Copilot. BestBuddy mostra un codice: inseriscilo nella pagina di GitHub e BestBuddy completa da solo.</string>
     <string name="signin_with_github">Accedi con GitHub</string>
-    <string name="signin_remote_copilot">Apri il link qui o su qualsiasi dispositivo, accedi a GitHub e inserisci il codice. Il pulsante «Apri qui» copia il codice per te. Buddy completa da solo.</string>
+    <string name="signin_remote_copilot">Apri il link qui o su qualsiasi dispositivo, accedi a GitHub e inserisci il codice. Il pulsante «Apri qui» copia il codice per te. BestBuddy completa da solo.</string>
     <string name="signin_copilot_via_gh">Copilot usa l\'accesso a GitHub di Impostazioni → Agenti e modelli → GitHub. Per scollegare Copilot, esci da GitHub lì.</string>
     <string name="account_tagline_copilot">Usa il tuo piano GitHub Copilot</string>
     <string name="models_default_copilot">Modello predefinito di Copilot</string>
-    <string name="setup_step_install_copilot">Buddy scarica il suo piccolo Linux e %1$s da GitHub (circa 190 MB con Node.js).</string>
-    <string name="setup_step_signin_copilot">Con il tuo account GitHub. Buddy mostra un codice da inserire nella pagina di GitHub, poi completa da solo.</string>
+    <string name="setup_step_install_copilot">BestBuddy scarica il suo piccolo Linux e %1$s da GitHub (circa 190 MB con Node.js).</string>
+    <string name="setup_step_signin_copilot">Con il tuo account GitHub. BestBuddy mostra un codice da inserire nella pagina di GitHub, poi completa da solo.</string>
     <string name="onboarding_brain_pi">Usa il tuo piano Claude, ChatGPT o GitHub Copilot, o una chiave API, che colleghi nella schermata di Pi.</string>
     <string name="onboarding_pi_provider">un provider da te collegato</string>
     <string name="onboarding_agent_sign_in_pi">Collega un provider nella schermata di Pi: scrivi /login e scegli il tuo piano o una chiave API.</string>
-    <string name="onboarding_agent_download_pi">Scarica circa 220 MB una volta sola (il Linux di Buddy, Node.js e Pi).</string>
-    <string name="signin_install_sub_pi">Esegue Pi dentro Buddy con un provider che colleghi: il tuo piano Claude, ChatGPT o GitHub Copilot, o una chiave API.</string>
-    <string name="signin_install_size_pi">Scarica circa 220 MB una volta sola: il Linux di Buddy, Node.js e Pi. Usa il Wi-Fi se puoi.</string>
+    <string name="onboarding_agent_download_pi">Scarica circa 220 MB una volta sola (il Linux di BestBuddy, Node.js e Pi).</string>
+    <string name="signin_install_sub_pi">Esegue Pi dentro BestBuddy con un provider che colleghi: il tuo piano Claude, ChatGPT o GitHub Copilot, o una chiave API.</string>
+    <string name="signin_install_size_pi">Scarica circa 220 MB una volta sola: il Linux di BestBuddy, Node.js e Pi. Usa il Wi-Fi se puoi.</string>
     <string name="signin_pi_ready">Pi è pronto</string>
     <string name="signin_pi_connected">Collegati: %1$s. Scegli un modello per ogni chat con il pulsante del modello.</string>
     <string name="signin_pi_connect_title">Collega un provider</string>
@@ -2574,7 +2574,7 @@
     <string name="signin_pi_connect_note">Accedi qui con il tuo piano Claude, ChatGPT o GitHub Copilot. Per un altro provider o una chiave API si apre la schermata di Pi: scrivi %1$s lì. %2$s lì ne rimuove uno.</string>
     <string name="account_tagline_pi">Usa un piano o una chiave API che colleghi</string>
     <string name="models_default_pi">Modello predefinito di Pi</string>
-    <string name="setup_step_install_pi">Buddy scarica il suo piccolo Linux e %1$s (circa 220 MB con Node.js).</string>
+    <string name="setup_step_install_pi">BestBuddy scarica il suo piccolo Linux e %1$s (circa 220 MB con Node.js).</string>
     <string name="setup_step_signin_pi">Collega un provider nella schermata di Pi (/login): il tuo piano Claude, ChatGPT o GitHub Copilot, o una chiave API.</string>
 
     <!-- Agents and models (2.4.0): what new chats use, what's connected, Add a connection, Sign in with OpenRouter, one API service's screen. -->
@@ -2619,7 +2619,7 @@
     <string name="agents_add">Aggiungi una connessione</string>
     <string name="agents_installed">Agenti installati</string>
     <string name="agents_not_installed">%1$s, non installato</string>
-    <string name="agents_installed_info">Sono i programmi degli agenti stessi, che girano dentro Buddy. Per questo i tuoi piani Claude e ChatGPT funzionano qui.</string>
+    <string name="agents_installed_info">Sono i programmi degli agenti stessi, che girano dentro BestBuddy. Per questo i tuoi piani Claude e ChatGPT funzionano qui.</string>
     <string name="agents_more">Altro</string>
     <string name="agents_github_none">Non collegato</string>
     <plurals name="agents_defaults_set">
@@ -2652,14 +2652,14 @@
     <string name="conn_signed_in">Accesso effettuato</string>
     <string name="conn_ready">Pronto</string>
     <string name="conn_add_foot">L\'accesso a un piano installa prima il suo agente, se non c\'è ancora.</string>
-    <string name="conn_or_choice_info">Accedi e OpenRouter crea per Buddy una chiave tutta sua: niente da copiare. Oppure incolla una chiave che hai creato su OpenRouter.</string>
+    <string name="conn_or_choice_info">Accedi e OpenRouter crea per BestBuddy una chiave tutta sua: niente da copiare. Oppure incolla una chiave che hai creato su OpenRouter.</string>
     <string name="conn_or_sign_in">Accedi con OpenRouter</string>
     <string name="conn_or_paste">Incolla una chiave</string>
-    <string name="conn_or_needs_service_title">Il servizio di Buddy è disattivato</string>
-    <string name="conn_or_needs_service">OpenRouter ti rimanda a Buddy a un indirizzo su questo telefono, che risponde solo mentre il servizio di accessibilità di Buddy è attivo. Attivalo e riprova, oppure incolla una chiave.</string>
+    <string name="conn_or_needs_service_title">Il servizio di BestBuddy è disattivato</string>
+    <string name="conn_or_needs_service">OpenRouter ti rimanda a BestBuddy a un indirizzo su questo telefono, che risponde solo mentre il servizio di accessibilità di BestBuddy è attivo. Attivalo e riprova, oppure incolla una chiave.</string>
     <string name="conn_or_busy">Recupero della chiave da OpenRouter…</string>
-    <string name="conn_or_page_done">Puoi tornare a Buddy.</string>
-    <string name="conn_or_page_expired">Questo accesso è scaduto o è già stato usato. Ricomincia in Buddy.</string>
+    <string name="conn_or_page_done">Puoi tornare a BestBuddy.</string>
+    <string name="conn_or_page_expired">Questo accesso è scaduto o è già stato usato. Ricomincia in BestBuddy.</string>
     <string name="conn_or_failed">Accesso a OpenRouter non riuscito: %1$s</string>
     <string name="conn_or_no_free">OpenRouter non ha elencato modelli gratuiti in questo momento, quindi i suoi selettori mostrano tutti i modelli. Quelli gratuiti finiscono con «:free».</string>
     <string name="conn_status_signed_in">Accesso effettuato</string>
@@ -2671,16 +2671,16 @@
     <string name="conn_status_no_tools">Non può usare strumenti</string>
     <string name="conn_balance_left">%1$s rimasti</string>
     <string name="conn_free_left">Richieste ai modelli gratuiti rimaste oggi: %1$d.</string>
-    <string name="conn_or_own_key">OpenRouter ha creato per Buddy una chiave tutta sua. Eliminala nella pagina Keys di OpenRouter per togliere l\'accesso a Buddy.</string>
+    <string name="conn_or_own_key">OpenRouter ha creato per BestBuddy una chiave tutta sua. Eliminala nella pagina Keys di OpenRouter per togliere l\'accesso a BestBuddy.</string>
     <string name="conn_checked">Verificato al collegamento</string>
     <string name="conn_checking">Verifica…</string>
     <string name="conn_not_checked">Non ancora verificato.</string>
     <string name="conn_check_answers">Il modello risponde</string>
     <string name="conn_check_tools">Sa chiamare uno strumento, quindi può usare il telefono</string>
     <string name="conn_check_tools_failed">Non ha chiamato uno strumento quando richiesto</string>
-    <string name="conn_no_tools_warning">%1$s ha risposto, ma non è riuscito a chiamare uno strumento quando Buddy l\'ha provato. Così non può usare il telefono.</string>
-    <string name="conn_check_fits">Gli strumenti e le istruzioni di Buddy (circa %1$s token) stanno nella sua memoria di %2$s. Il prompt dell\'agente si aggiunge a questo.</string>
-    <string name="conn_check_fits_not">Già solo gli strumenti e le istruzioni di Buddy (circa %1$s token) non stanno nella sua memoria di %2$s.</string>
+    <string name="conn_no_tools_warning">%1$s ha risposto, ma non è riuscito a chiamare uno strumento quando BestBuddy l\'ha provato. Così non può usare il telefono.</string>
+    <string name="conn_check_fits">Gli strumenti e le istruzioni di BestBuddy (circa %1$s token) stanno nella sua memoria di %2$s. Il prompt dell\'agente si aggiunge a questo.</string>
+    <string name="conn_check_fits_not">Già solo gli strumenti e le istruzioni di BestBuddy (circa %1$s token) non stanno nella sua memoria di %2$s.</string>
     <string name="conn_check_no_model">Non elenca nessun modello da verificare.</string>
     <string name="conn_check_no_call">Ha risposto a parole invece di chiamare lo strumento.</string>
     <string name="conn_checked_how">%1$s, interrogato come fa %2$s, %3$s</string>
@@ -2709,18 +2709,18 @@
     <string name="signin_pi_paste_hint">Il codice mostrato dalla pagina</string>
     <string name="signin_pi_send_code">Invia il codice</string>
     <string name="signin_pi_enter_code">Inserisci questo codice nella pagina (viene copiato quando la apri):</string>
-    <string name="signin_pi_copy_code">Accedi nella pagina, copia il codice mostrato e torna qui: ci pensa Buddy.</string>
+    <string name="signin_pi_copy_code">Accedi nella pagina, copia il codice mostrato e torna qui: ci pensa BestBuddy.</string>
     <string name="signin_pi_checking">Verifica in corso…</string>
     <string name="signin_pi_signed_in">Pi ha effettuato l’accesso con %1$s</string>
     <string name="signin_pi_failed">Accesso non effettuato:\n%1$s</string>
     <string name="debug_lock_ask_title">Consenti il debug wireless su questo Wi-Fi</string>
     <string name="debug_lock_ask_text">Il telefono l\'ha di nuovo disattivato su questo punto di accesso Wi-Fi (una rete mesh ne ha diversi). Tocca qui e attiva il debug wireless: il telefono allora chiede. Spunta «Consenti sempre su questa rete» e tocca Consenti.</string>
 
-    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in Buddy. -->
+    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in BestBuddy. -->
     <string name="api_keys_key_optional_hint">Chiave API (facoltativa)</string>
     <string name="conn_shown">Mostrati nei selettori</string>
     <string name="conn_shown_count">%1$d di %2$d</string>
-    <string name="signin_services_also">Le chat di %1$s possono usare anche i modelli dei servizi salvati in Buddy: scegline uno nel menu dei modelli della chat.</string>
+    <string name="signin_services_also">Le chat di %1$s possono usare anche i modelli dei servizi salvati in BestBuddy: scegline uno nel menu dei modelli della chat.</string>
     <string name="chat_attach_files_linux_sub">PDF, documenti, qualsiasi cosa. Oltre 25 MB va direttamente agli strumenti Linux di questa chat, di qualsiasi dimensione.</string>
     <string name="chat_attach_big_to_linux">Troppo grande da allegare: viene inviato agli strumenti Linux di questa chat. Quando è lì, lo trovi in File (opzioni della chat).</string>
     <string name="chat_attach_in_linux">Negli strumenti Linux</string>
@@ -2737,7 +2737,7 @@
     <string name="conn_fact_opencode_account">Nessun account e nessun accesso: funzionano appena OpenCode è installato.</string>
     <string name="conn_fact_opencode_privacy">Alcuni dei modelli gratuiti conservano ciò che invii e lo usano per migliorare il modello. La pagina Zen di OpenCode dice quali.</string>
     <string name="conn_agy_free">Il piano gratuito di Antigravity</string>
-    <string name="conn_fact_agy_get">Il piano da $0 di Google, con una quota che si ricarica ogni settimana. Nell\'uso fatto da Buddy si è fermato dopo circa 300 richieste ed è tornato circa una settimana dopo. Google fissa la quota e può cambiarla.</string>
+    <string name="conn_fact_agy_get">Il piano da $0 di Google, con una quota che si ricarica ogni settimana. Nell\'uso fatto da BestBuddy si è fermato dopo circa 300 richieste ed è tornato circa una settimana dopo. Google fissa la quota e può cambiarla.</string>
     <string name="conn_fact_agy_account">Accedi con un account Google.</string>
     <string name="conn_fact_agy_privacy">Google usa ciò che invii per migliorare i suoi prodotti, e persone di Google possono leggerlo. Non inviare nulla di riservato.</string>
     <string name="conn_fact_or_get">Modelli il cui nome finisce con «:free»: 50 richieste al giorno, 20 al minuto. 1000 al giorno una volta che l\'account ha acquistato 10 crediti.</string>
@@ -2753,7 +2753,7 @@
     <string name="conn_fact_gemini_privacy">Google usa ciò che invii per migliorare i suoi prodotti, e dei revisori possono leggerlo: niente di personale o riservato. Nel SEE, in Svizzera e nel Regno Unito valgono i termini a pagamento, e non viene usato in quel modo.</string>
     <string name="conn_fact_gemini_region">Solo nei paesi che Google elenca per l\'API Gemini.</string>
     <string name="conn_plans_lead">Accedi con il piano che paghi già: nessuna chiave API e nessuna seconda fattura.</string>
-    <string name="conn_keys_lead">Una chiave di un servizio che fa pagare a consumo, sull\'account della chiave. Buddy conserva le chiavi cifrate sul telefono, e gli agenti non le vedono mai.</string>
+    <string name="conn_keys_lead">Una chiave di un servizio che fa pagare a consumo, sull\'account della chiave. BestBuddy conserva le chiavi cifrate sul telefono, e gli agenti non le vedono mai.</string>
     <string name="conn_keys_many">Molti modelli dietro una sola chiave</string>
     <string name="conn_keys_makers">Dall\'azienda che crea i modelli</string>
     <string name="conn_keys_fast">Veloci</string>
@@ -2770,17 +2770,17 @@
     <string name="conn_servers_yours">I tuoi server</string>
     <string name="conn_servers_title">Un server di modelli tutto tuo</string>
     <string name="conn_servers_what">Qualsiasi server che parli il formato di OpenAI: %1$s e altri.</string>
-    <string name="conn_servers_address">Inserisci il suo indirizzo e Buddy carica i modelli che serve. Per un server su un computer, è l\'indirizzo del computer sulla tua rete, non localhost.</string>
+    <string name="conn_servers_address">Inserisci il suo indirizzo e BestBuddy carica i modelli che serve. Per un server su un computer, è l\'indirizzo del computer sulla tua rete, non localhost.</string>
     <string name="conn_servers_private">Privato: ciò che invii va al tuo server e resta sulla tua rete.</string>
     <string name="conn_servers_key">Nessuna chiave necessaria, a meno che il tuo server non ne chieda una.</string>
     <string name="conn_servers_start">Con il suo indirizzo abituale già inserito:</string>
     <string name="conn_servers_add">Aggiungi un server</string>
-    <!-- Files (2.4.0): the browser of Buddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
+    <!-- Files (2.4.0): the browser of BestBuddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
     <string name="files_title">File</string>
-    <string name="files_row_info">Cosa c’è nel Linux di Buddy: carica file di qualsiasi dimensione, aprili, condividili o eliminali</string>
-    <string name="chat_files_row">I progetti e i file di questa chat nel Linux di Buddy</string>
+    <string name="files_row_info">Cosa c’è nel Linux di BestBuddy: carica file di qualsiasi dimensione, aprili, condividili o eliminali</string>
+    <string name="chat_files_row">I progetti e i file di questa chat nel Linux di BestBuddy</string>
     <string name="chat_files_row_size">Progetti e file di questa chat · %1$s inviati a questa chat</string>
-    <string name="files_intro">Cosa c’è nel Linux di Buddy, dove lavorano gli agenti con gli strumenti Linux. Carica un file in una cartella per loro, oppure prendi ciò che hanno creato.</string>
+    <string name="files_intro">Cosa c’è nel Linux di BestBuddy, dove lavorano gli agenti con gli strumenti Linux. Carica un file in una cartella per loro, oppure prendi ciò che hanno creato.</string>
     <string name="files_projects">Area di lavoro</string>
     <string name="files_projects_info">Lo spazio di lavoro degli agenti, una cartella per progetto</string>
     <string name="files_projects_shared_info">Questa chat lavora qui, come ogni chat senza cartella di progetto</string>
@@ -2831,7 +2831,7 @@
     <string name="files_show_more">Mostra altri (%1$d rimanenti)</string>
     <string name="files_list_failed">Impossibile mostrare questa cartella: %1$s</string>
     <string name="files_link">Collegamento a %1$s</string>
-    <string name="files_link_info">Un collegamento creato nel Linux di Buddy. Buddy non apre e non segue mai i collegamenti qui: la destinazione può trovarsi fuori da queste cartelle.</string>
+    <string name="files_link_info">Un collegamento creato nel Linux di BestBuddy. BestBuddy non apre e non segue mai i collegamenti qui: la destinazione può trovarsi fuori da queste cartelle.</string>
     <string name="files_open">Apri</string>
     <string name="files_share">Condividi</string>
     <string name="files_save">Salva in Downloads</string>
@@ -2857,8 +2857,8 @@
     <string name="files_delete_failed">Non è stato possibile eliminare tutto. %1$s</string>
     <string name="files_saving">Salvataggio di %1$s in Downloads… %2$s</string>
     <plurals name="files_saved_many">
-        <item quantity="one">%1$d file salvato in Downloads/Buddy.</item>
-        <item quantity="other">%1$d file salvati in Downloads/Buddy.</item>
+        <item quantity="one">%1$d file salvato in Downloads/BestBuddy.</item>
+        <item quantity="other">%1$d file salvati in Downloads/BestBuddy.</item>
     </plurals>
     <string name="files_save_failed">Impossibile salvare %1$s: %2$s</string>
     <string name="files_rename_failed">Impossibile rinominare %1$s: %2$s</string>
@@ -2870,7 +2870,7 @@
     <string name="files_attachments_hint">Sono copie di ciò che hai allegato in questa chat. Per dare un altro file all’agente, caricalo nell’area di lavoro o tra quelli inviati agli strumenti Linux.</string>
     <string name="debug_lock_settings_text">La modalità in background non può ripartire finché non è attivo. Se il telefono chiede, spunta “Consenti sempre su questa rete” e tocca Consenti.</string>
     <string name="debug_lock_turn_on">Attiva</string>
-    <string name="debug_lock_by_hand">Attiva qui il debug wireless, poi torna su Buddy.</string>
+    <string name="debug_lock_by_hand">Attiva qui il debug wireless, poi torna su BestBuddy.</string>
 
     <!-- A chat's team (Team): Chat options, the setup sheet, the chat -->
     <string name="chat_team">Team</string>
@@ -2947,7 +2947,7 @@
     <string name="team_card_change">Modificare il team?</string>
     <string name="hub_tool_team_start">Proposta di un team</string>
     <string name="tool_team_start">Avvia un team</string>
-    <string name="tool_team_start_info">L\'agente della chat apre la configurazione del team di Buddy con ciò che hai chiesto; il team parte quando lì tocchi «Avvia il team»</string>
+    <string name="tool_team_start_info">L\'agente della chat apre la configurazione del team di BestBuddy con ciò che hai chiesto; il team parte quando lì tocchi «Avvia il team»</string>
     <string name="team_card_add">Aggiungi %1$s su %2$s</string>
     <string name="team_card_remove">Rimuovi %1$s</string>
     <string name="team_card_rename">Rinomina %1$s in %2$s</string>
@@ -2999,7 +2999,7 @@
     <string name="team_started_busy_agent">Il team è attivo. Il leader stava ancora lavorando: agente e modello scelti per lui non sono cambiati (cambiali in alto quando ha finito).</string>
     <string name="team_changed_busy_agent">Il leader stava ancora lavorando: agente e modello scelti per lui non sono cambiati (cambiali in alto quando ha finito).</string>
     <string name="team_carry_on">%1$s ha risposto: il leader continua.</string>
-    <string name="background_type_code">Buddy non ha rilevato il codice di accoppiamento. Se “Accoppia dispositivo con codice di accoppiamento” è aperto, lascialo aperto e scrivi qui il suo codice a 6 cifre.</string>
+    <string name="background_type_code">BestBuddy non ha rilevato il codice di accoppiamento. Se “Accoppia dispositivo con codice di accoppiamento” è aperto, lascialo aperto e scrivi qui il suo codice a 6 cifre.</string>
     <string name="background_no_code">Non è ancora aperto</string>
     <string name="takeover_nothing">Non c’è niente aperto sul suo schermo nascosto.</string>
     <string name="takeover_bar_title">Hai lo schermo di %1$s</string>
@@ -3040,16 +3040,16 @@
     <string name="signin_opencode_signed_in">Accesso a OpenCode: %1$s</string>
     <string name="signin_opencode_account_note">Il tuo account OpenCode porta i modelli del tuo piano Go e i modelli Zen addebitati sul tuo account. Si aggiungono al menu dei modelli. Le istruzioni, le skill e gli strumenti della tua organizzazione in OpenCode Console arrivano insieme.</string>
     <string name="signin_opencode_needs_update">Per accedere serve OpenCode 2.3 o più recente. Prima cerca gli aggiornamenti.</string>
-    <string name="signin_approve_opencode">Controlla che la pagina mostri %1$s, poi conferma. Buddy torna da solo.</string>
-    <string name="signin_remote_opencode">Su qualsiasi dispositivo, apri il link qui sotto, accedi a OpenCode e conferma il codice. Buddy completa da solo.</string>
+    <string name="signin_approve_opencode">Controlla che la pagina mostri %1$s, poi conferma. BestBuddy torna da solo.</string>
+    <string name="signin_remote_opencode">Su qualsiasi dispositivo, apri il link qui sotto, accedi a OpenCode e conferma il codice. BestBuddy completa da solo.</string>
     <string name="signin_opencode_sign_out">Esci da OpenCode</string>
     <string name="signin_opencode_sign_out_title">Uscire da OpenCode?</string>
-    <string name="signin_opencode_sign_out_text">I modelli Zen, e quelli Go senza chiave Go, smettono di funzionare in Buddy finché non accedi di nuovo. I modelli gratuiti restano. Questo rimuove anche un account OpenCode aggiunto nel terminale.</string>
+    <string name="signin_opencode_sign_out_text">I modelli Zen, e quelli Go senza chiave Go, smettono di funzionare in BestBuddy finché non accedi di nuovo. I modelli gratuiti restano. Questo rimuove anche un account OpenCode aggiunto nel terminale.</string>
     <string name="signin_opencode_sign_out_failed">L\'uscita non è stata completata. %1$s</string>
     <string name="go_key_add">Aggiungi una chiave OpenCode Go</string>
     <string name="go_key_change">Cambia la chiave OpenCode Go</string>
     <string name="go_key_title">Chiave OpenCode Go</string>
-    <string name="go_key_info">Incolla la chiave API dalla tua OpenCode Console. Buddy la dà a OpenCode, che la tiene nel Linux di Buddy: i modelli Go funzionano solo tramite OpenCode stesso. Buddy non ne tiene copie e i backup la lasciano fuori.</string>
+    <string name="go_key_info">Incolla la chiave API dalla tua OpenCode Console. BestBuddy la dà a OpenCode, che la tiene nel Linux di BestBuddy: i modelli Go funzionano solo tramite OpenCode stesso. BestBuddy non ne tiene copie e i backup la lasciano fuori.</string>
     <string name="go_key_hint">La tua chiave OpenCode</string>
     <string name="go_key_wrong">Non sembra una chiave.</string>
     <string name="go_key_saving">Consegna della chiave a OpenCode…</string>
@@ -3059,7 +3059,7 @@
     <string name="go_key_on">Chiave OpenCode Go salvata.</string>
     <string name="go_key_remove">Rimuovi chiave</string>
     <string name="go_key_remove_title">Rimuovere la chiave OpenCode Go?</string>
-    <string name="go_key_remove_text">Buddy toglie la sua chiave da OpenCode. I modelli Go avranno poi bisogno del tuo account OpenCode o di una chiave Go aggiunta nel terminale.</string>
+    <string name="go_key_remove_text">BestBuddy toglie la sua chiave da OpenCode. I modelli Go avranno poi bisogno del tuo account OpenCode o di una chiave Go aggiunta nel terminale.</string>
     <string name="go_key_remove_failed">OpenCode non ha rimosso la chiave. %1$s</string>
     <string name="go_key_removed">Chiave OpenCode Go rimossa.</string>
     <string name="conn_opencode_go">OpenCode Go</string>
@@ -3067,12 +3067,12 @@
     <string name="conn_opencode_account_in">Account OpenCode collegato</string>
     <string name="models_opencode_zen">OpenCode Zen (addebitato sul tuo account)</string>
     <string name="agents_opencode_account">Account OpenCode</string>
-    <string name="backup_opencode_left_out">I registri delle chat di OpenCode non sono inclusi: Buddy non è riuscito a toglierne gli accessi di OpenCode.</string>
-    <string name="backup_opencode_kept">I registri delle chat di OpenCode non sono stati ripristinati: Buddy non è riuscito a toglierne gli accessi. Installa OpenCode, poi ripristina di nuovo.</string>
-    <string name="backup_opencode_not_restored">I registri delle chat di OpenCode non sono stati ripristinati: Buddy non è riuscito a toglierne gli accessi mantenendo quelli di questo telefono.</string>
+    <string name="backup_opencode_left_out">I registri delle chat di OpenCode non sono inclusi: BestBuddy non è riuscito a toglierne gli accessi di OpenCode.</string>
+    <string name="backup_opencode_kept">I registri delle chat di OpenCode non sono stati ripristinati: BestBuddy non è riuscito a toglierne gli accessi. Installa OpenCode, poi ripristina di nuovo.</string>
+    <string name="backup_opencode_not_restored">I registri delle chat di OpenCode non sono stati ripristinati: BestBuddy non è riuscito a toglierne gli accessi mantenendo quelli di questo telefono.</string>
     <string name="storage_title">Spazio</string>
-    <string name="storage_row">Cosa tiene Buddy su questo telefono e cosa puoi liberare</string>
-    <string name="storage_uses">Buddy occupa %1$s</string>
+    <string name="storage_row">Cosa tiene BestBuddy su questo telefono e cosa puoi liberare</string>
+    <string name="storage_uses">BestBuddy occupa %1$s</string>
     <string name="storage_free">%1$s liberi sul telefono</string>
     <string name="storage_measuring">Misurazione… %1$s finora</string>
     <string name="storage_measuring_short">Misurazione…</string>
@@ -3090,19 +3090,19 @@
     <string name="storage_caches">Cache dei download</string>
     <string name="storage_caches_info">Download di npm e pip. Vengono scaricati di nuovo quando servono.</string>
     <string name="storage_tmp">File temporanei di Linux</string>
-    <string name="storage_tmp_info">/tmp nel Linux di Buddy</string>
+    <string name="storage_tmp_info">/tmp nel Linux di BestBuddy</string>
     <string name="storage_steps">Immagini dei passi</string>
     <string name="storage_steps_info">Ciò che mostra Vedi i passi, per le ultime 3 esecuzioni di ogni chat</string>
     <string name="storage_backups">Backup</string>
     <plurals name="storage_backups_count">
-        <item quantity="one">%1$d backup in Downloads/Buddy, non contato sopra</item>
-        <item quantity="other">%1$d backup in Downloads/Buddy, non contati sopra</item>
+        <item quantity="one">%1$d backup in Downloads/BestBuddy, non contato sopra</item>
+        <item quantity="other">%1$d backup in Downloads/BestBuddy, non contati sopra</item>
     </plurals>
-    <string name="storage_backups_info">In Downloads/Buddy, fatti su questo telefono</string>
+    <string name="storage_backups_info">In Downloads/BestBuddy, fatti su questo telefono</string>
     <string name="storage_backup_delete">Eliminare questo backup?</string>
     <string name="storage_projects_info">Progetti e cartelle proprie delle chat</string>
     <string name="storage_agent_info">Programma, impostazioni e conversazioni</string>
-    <string name="storage_rest">Il Linux di Buddy e il resto</string>
+    <string name="storage_rest">Il Linux di BestBuddy e il resto</string>
     <string name="storage_rest_info">L\'app, il suo Linux, le impostazioni e tutto ciò che non è elencato sopra. Non si elimina qui.</string>
     <string name="storage_open">Apri</string>
     <string name="storage_clear">Svuota</string>
@@ -3158,7 +3158,7 @@
     <string name="auto_state_no_time">al limite, nessun orario indicato</string>
     <string name="auto_state_not_set_up">non configurato</string>
     <string name="auto_sheet_title">Gli agenti di Auto</string>
-    <string name="auto_sheet_footer">Gli orari vengono dal messaggio di ogni agente. Uno che non indica un orario viene riprovato ogni ora mentre Buddy aspetta.</string>
+    <string name="auto_sheet_footer">Gli orari vengono dal messaggio di ogni agente. Uno che non indica un orario viene riprovato ogni ora mentre BestBuddy aspetta.</string>
     <string name="auto_untick_running">%1$s finisce quello che sta facendo. Il tuo prossimo messaggio andrà a %2$s.</string>
     <string name="auto_untick_running_none">%1$s finisce quello che sta facendo. Spunta un altro agente per il tuo prossimo messaggio.</string>
     <string name="auto_pick_model">Scegli invece un modello</string>
@@ -3166,11 +3166,11 @@
     <string name="auto_chip_waiting">Auto · in attesa</string>
     <string name="auto_note_before">Auto: %1$s ha raggiunto il suo limite, di nuovo disponibile tra circa %2$s. Si continua con %3$s.</string>
     <string name="auto_note_before_no_time">Auto: %1$s ha raggiunto il suo limite. Si continua con %2$s.</string>
-    <string name="auto_note_all_out">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. %1$s torna tra circa %2$s, e Buddy continuerà allora con lui.</string>
-    <string name="auto_note_all_out_mixed">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. %1$s torna tra circa %2$s, e Buddy riprova gli altri ogni ora. Continua con il primo che torna.</string>
-    <string name="auto_note_all_out_hourly">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. Nessuno ha indicato un orario, quindi Buddy li riprova ogni ora e continua con il primo che torna.</string>
+    <string name="auto_note_all_out">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. %1$s torna tra circa %2$s, e BestBuddy continuerà allora con lui.</string>
+    <string name="auto_note_all_out_mixed">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. %1$s torna tra circa %2$s, e BestBuddy riprova gli altri ogni ora. Continua con il primo che torna.</string>
+    <string name="auto_note_all_out_hourly">Auto: tutti gli agenti gratuiti hanno raggiunto il loro limite. Nessuno ha indicato un orario, quindi BestBuddy li riprova ogni ora e continua con il primo che torna.</string>
     <string name="auto_note_busy">Auto: %1$s è sovraccarico in questo momento. Si continua con %2$s.</string>
-    <string name="auto_note_all_busy">Auto: tutti gli agenti gratuiti sono sovraccarichi o al limite in questo momento. Buddy riprova ogni minuto e continua con il primo che risponde.</string>
+    <string name="auto_note_all_busy">Auto: tutti gli agenti gratuiti sono sovraccarichi o al limite in questo momento. BestBuddy riprova ogni minuto e continua con il primo che risponde.</string>
     <string name="auto_waiting_card">Auto sta aspettando un agente gratuito.</string>
     <string name="auto_last_tried">Ultimo tentativo: %1$s.</string>
     <string name="auto_stop_waiting">Smetti di aspettare</string>
@@ -3189,10 +3189,10 @@
     <string name="account_tagline_muse">Usa il tuo account Meta o una chiave API</string>
     <string name="models_default_vibe">Modello predefinito di Vibe</string>
     <string name="models_default_muse">Modello predefinito di Muse Code</string>
-    <string name="setup_step_signin_vibe">Con il tuo account Mistral, o una chiave API Mistral incollata in Buddy. Va bene anche il piano gratuito di Mistral.</string>
-    <string name="setup_step_signin_muse">Con il tuo account Meta (si apre il browser; conferma lì il codice) o una chiave API di Meta incollata in Buddy.</string>
-    <string name="setup_step_install_vibe">Buddy scarica il suo piccolo Linux e %1$s (circa 180 MB con Python).</string>
-    <string name="setup_step_install_muse">Buddy scarica il suo piccolo Linux e %1$s di Meta (circa 420 MB).</string>
+    <string name="setup_step_signin_vibe">Con il tuo account Mistral, o una chiave API Mistral incollata in BestBuddy. Va bene anche il piano gratuito di Mistral.</string>
+    <string name="setup_step_signin_muse">Con il tuo account Meta (si apre il browser; conferma lì il codice) o una chiave API di Meta incollata in BestBuddy.</string>
+    <string name="setup_step_install_vibe">BestBuddy scarica il suo piccolo Linux e %1$s (circa 180 MB con Python).</string>
+    <string name="setup_step_install_muse">BestBuddy scarica il suo piccolo Linux e %1$s di Meta (circa 420 MB).</string>
     <string name="agents_on_vibe">Con la tua chiave API di Mistral</string>
     <string name="agents_on_mistral">Con il tuo account Mistral</string>
     <string name="agents_on_muse">Con il tuo account Meta</string>
@@ -3203,36 +3203,36 @@
     <string name="onboarding_brain_vibe">Usa il tuo account Mistral o una chiave API (va bene anche il piano gratuito di Mistral).</string>
     <string name="onboarding_brain_muse">Usa il tuo account Meta o una chiave API di Meta.</string>
     <string name="onboarding_agent_sign_in_vibe">Accedi con il tuo account Mistral o incolla una chiave API Mistral.</string>
-    <string name="onboarding_agent_sign_in_muse">Accedi con il tuo account Meta: si apre il browser; conferma lì il codice e Buddy torna da solo. Va bene anche una chiave API di Meta.</string>
-    <string name="onboarding_agent_download_vibe">Scarica circa 180 MB una volta sola (il Linux di Buddy, Python e Mistral Vibe).</string>
-    <string name="onboarding_agent_download_muse">Scarica circa 420 MB una volta sola (il Linux di Buddy e Muse Code di Meta).</string>
-    <string name="signin_install_sub_vibe">Esegue Mistral Vibe dentro Buddy con la tua chiave API di Mistral (va bene anche il piano gratuito di Mistral).</string>
-    <string name="signin_install_sub_muse">Esegue Muse Code di Meta dentro Buddy con il tuo account Meta o una chiave API di Meta.</string>
-    <string name="signin_install_size_vibe">Scarica circa 180 MB una volta sola: il Linux di Buddy, Python e Mistral Vibe. Una volta installato occupa circa 600 MB. Usa il Wi-Fi se puoi.</string>
-    <string name="signin_install_size_muse">Scarica circa 420 MB una volta sola: il Linux di Buddy e Muse Code di Meta. Usa il Wi-Fi se puoi.</string>
+    <string name="onboarding_agent_sign_in_muse">Accedi con il tuo account Meta: si apre il browser; conferma lì il codice e BestBuddy torna da solo. Va bene anche una chiave API di Meta.</string>
+    <string name="onboarding_agent_download_vibe">Scarica circa 180 MB una volta sola (il Linux di BestBuddy, Python e Mistral Vibe).</string>
+    <string name="onboarding_agent_download_muse">Scarica circa 420 MB una volta sola (il Linux di BestBuddy e Muse Code di Meta).</string>
+    <string name="signin_install_sub_vibe">Esegue Mistral Vibe dentro BestBuddy con la tua chiave API di Mistral (va bene anche il piano gratuito di Mistral).</string>
+    <string name="signin_install_sub_muse">Esegue Muse Code di Meta dentro BestBuddy con il tuo account Meta o una chiave API di Meta.</string>
+    <string name="signin_install_size_vibe">Scarica circa 180 MB una volta sola: il Linux di BestBuddy, Python e Mistral Vibe. Una volta installato occupa circa 600 MB. Usa il Wi-Fi se puoi.</string>
+    <string name="signin_install_size_muse">Scarica circa 420 MB una volta sola: il Linux di BestBuddy e Muse Code di Meta. Usa il Wi-Fi se puoi.</string>
     <string name="signin_title_vibe">Accedi a Mistral Vibe</string>
-    <string name="signin_sub_vibe">Usa il tuo account Mistral: si apre il browser, accedi e Buddy ottiene da solo una chiave API per Vibe. Oppure incolla una chiave che hai creato. Va bene anche il piano gratuito di Mistral.</string>
-    <string name="signin_remote_vibe">Su qualsiasi dispositivo, apri il link qui sotto e accedi al tuo account Mistral. Buddy finisce da solo.</string>
-    <string name="signin_approve_vibe">Accedi al tuo account Mistral nella pagina. Buddy prende la chiave e torna da solo.</string>
+    <string name="signin_sub_vibe">Usa il tuo account Mistral: si apre il browser, accedi e BestBuddy ottiene da solo una chiave API per Vibe. Oppure incolla una chiave che hai creato. Va bene anche il piano gratuito di Mistral.</string>
+    <string name="signin_remote_vibe">Su qualsiasi dispositivo, apri il link qui sotto e accedi al tuo account Mistral. BestBuddy finisce da solo.</string>
+    <string name="signin_approve_vibe">Accedi al tuo account Mistral nella pagina. BestBuddy prende la chiave e torna da solo.</string>
     <string name="signin_with_mistral">Accedi con Mistral</string>
     <string name="signin_title_muse">Accedi a Muse Code</string>
-    <string name="signin_sub_muse">Usa il tuo account Meta: il browser si apre con un codice; confermalo lì e Buddy torna da solo. Oppure incolla una chiave API di Meta.</string>
+    <string name="signin_sub_muse">Usa il tuo account Meta: il browser si apre con un codice; confermalo lì e BestBuddy torna da solo. Oppure incolla una chiave API di Meta.</string>
     <string name="signin_with_meta">Accedi con Meta</string>
     <string name="signin_key_add">Aggiungi una chiave API</string>
     <string name="signin_key_change">Usa un\'altra chiave</string>
-    <string name="signin_remote_muse">Su qualsiasi dispositivo apri il link qui sotto, accedi al tuo account Meta e conferma il codice. Buddy finisce da solo.</string>
+    <string name="signin_remote_muse">Su qualsiasi dispositivo apri il link qui sotto, accedi al tuo account Meta e conferma il codice. BestBuddy finisce da solo.</string>
     <string name="signin_key_title_vibe">Chiave API di Mistral</string>
     <string name="signin_key_title_muse">Chiave API di Meta</string>
-    <string name="signin_key_info_vibe">Crea una chiave nella pagina che apre «Ottieni una chiave», copiala e incollala qui. Resta nel Linux di Buddy, nel file di Vibe (~/.vibe/.env).</string>
-    <string name="signin_key_info_muse">Crea una chiave nella pagina che apre «Ottieni una chiave» (dev.meta.ai), copiala e incollala qui. Muse Code la conserva nel Linux di Buddy (~/.config/muse/auth.json).</string>
+    <string name="signin_key_info_vibe">Crea una chiave nella pagina che apre «Ottieni una chiave», copiala e incollala qui. Resta nel Linux di BestBuddy, nel file di Vibe (~/.vibe/.env).</string>
+    <string name="signin_key_info_muse">Crea una chiave nella pagina che apre «Ottieni una chiave» (dev.meta.ai), copiala e incollala qui. Muse Code la conserva nel Linux di BestBuddy (~/.config/muse/auth.json).</string>
     <string name="signin_key_get">Ottieni una chiave</string>
     <string name="signin_key_hint">Incolla la chiave</string>
     <string name="signin_key_wrong">Non sembra una chiave. Incolla la chiave intera, senza spazi.</string>
     <string name="signin_key_busy">Prima completa o annulla l\'accesso, poi salva la chiave.</string>
     <string name="signin_key_failed">La chiave non è stata salvata:\n%1$s</string>
-    <string name="signin_key_timeout">Ci ha messo più di un minuto, quindi Buddy l\'ha fermato.</string>
+    <string name="signin_key_timeout">Ci ha messo più di un minuto, quindi BestBuddy l\'ha fermato.</string>
     <string name="signin_key_saved_vibe">Funziona con la tua chiave API Mistral. Quanto costa dipende dal piano di quella chiave su Mistral.</string>
-    <string name="signin_vibe_account">Accesso eseguito con il tuo account Mistral: Buddy ne ha ottenuto una chiave API per Vibe. Quanto costa dipende dal tuo piano su Mistral.</string>
+    <string name="signin_vibe_account">Accesso eseguito con il tuo account Mistral: BestBuddy ne ha ottenuto una chiave API per Vibe. Quanto costa dipende dal tuo piano su Mistral.</string>
     <string name="signin_key_saved_muse">Funziona con la chiave API di Meta che hai aggiunto.</string>
     <string name="signin_muse_account">Funziona con il tuo account Meta.</string>
 </resources>

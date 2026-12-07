@@ -410,7 +410,7 @@
     <string name="card_label_from">%1$s · DARI %2$s</string>
     <string name="outside_terminal">Terminal ponsel ini</string>
     <string name="outside_computer">Sebuah komputer</string>
-    <string name="monitor_outside">Di luar Buddy</string>
+    <string name="monitor_outside">Di luar BestBuddy</string>
     <string name="monitor_outside_hidden">Di layar tersembunyinya sendiri · langkah terakhir %1$s</string>
     <string name="monitor_outside_screen">Di layar Anda · langkah terakhir %1$s</string>
     <string name="monitor_outside_bring">Bawa ke layar saya</string>
@@ -489,7 +489,7 @@
     <string name="chat_approvals_info">Cara chat ini bertanya kepada Anda sebelum agennya bertindak. Tetap begitu sampai Anda mengubahnya; chat baru dimulai dengan Tanya.</string>
     <string name="chat_approvals_ask">Tanya</string>
     <string name="chat_approvals_ask_info">Tiap aplikasi mengikuti pengaturannya di %1$s.</string>
-    <string name="chat_approvals_strict_info">Juga di aplikasi yang disetel ke %1$s, Buddy bertanya sebelum mengirim, memposting, membeli, atau menghapus.</string>
+    <string name="chat_approvals_strict_info">Juga di aplikasi yang disetel ke %1$s, BestBuddy bertanya sebelum mengirim, memposting, membeli, atau menghapus.</string>
     <string name="chat_approvals_apps_set">Tempat agen bertindak, dengan setelan tiap aplikasi di %1$s. Perubahan di sini berlaku di semua chat.</string>
     <string name="chat_approvals_routine">Rutin diizinkan</string>
     <string name="chat_approvals_routine_info">Langkah rutin langsung berjalan di semua aplikasi tanpa kartu: mengirim pesan, atau langkah yang akan ditanyakan peninjau. Setiap langkah dicatat di chat. Membayar, membeli, menghapus, memasang, kata sandi, dan setelan keamanan tetap menanyakan Anda, begitu juga semua hal di aplikasi perbankan dan pembayaran, Setelan, dan toko aplikasi.</string>
@@ -663,7 +663,7 @@
     <string name="chat_edited">diedit</string>
     <string name="setup_voice_pause">Berhenti mendengarkan setelah jeda</string>
     <string name="setup_voice_auto">Otomatis</string>
-    <string name="setup_voice_pause_info">Buddy berhenti dan mengirim saat kata-kata yang didengarnya tidak berubah selama itu, meski ada musik atau lalu lintas di sekitar. Otomatis: mesin suara yang memutuskan, dan ia menunggu sunyi.</string>
+    <string name="setup_voice_pause_info">BestBuddy berhenti dan mengirim saat kata-kata yang didengarnya tidak berubah selama itu, meski ada musik atau lalu lintas di sekitar. Otomatis: mesin suara yang memutuskan, dan ia menunggu sunyi.</string>
     <string name="setup_voice_max">Rekaman terpanjang</string>
     <string name="setup_voice_no_limit">Tanpa batas</string>
     <string name="chat_copy_whole_reply">Salin seluruh balasan</string>
@@ -680,16 +680,16 @@
     <string name="hub_continuing">Melanjutkan sesi %1$s sebelumnya. Jika masih terbuka di terminal, tutup dulu di sana.</string>
     <string name="hub_still_working_attachments">Chat ini masih berjalan. Kirim lampiran setelah selesai.</string>
     <string name="hub_service_off">%1$s dinonaktifkan (Setelan → Agen dan model). Aktifkan, atau pilih model lain untuk chat ini.</string>
-    <string name="hub_accessibility_dead">Layanan aksesibilitas Buddy tidak berjalan, padahal aktif: Android menghentikan Buddy dan tidak memulai layanannya lagi, jadi agen tidak bisa menjangkau ponsel. Nonaktifkan lalu aktifkan lagi Buddy di Setelan Android → Aksesibilitas. Agar tidak terulang: izinkan Buddy mulai otomatis di setelan aplikasi ponsel, jika ada, dan beri mikrofon “Saat aplikasi digunakan”, bukan “Hanya kali ini”.</string>
-    <string name="hub_accessibility_off">Layanan aksesibilitas Buddy nonaktif, jadi agen tidak bisa menjangkau ponsel. Aktifkan Buddy di Setelan Android → Aksesibilitas.</string>
-    <string name="voice_mic_while_using">Pilih “Saat aplikasi digunakan”: dengan “Hanya kali ini”, Android menghentikan Buddy semenit setelah Anda meninggalkannya, bahkan di tengah tugas.</string>
+    <string name="hub_accessibility_dead">Layanan aksesibilitas BestBuddy tidak berjalan, padahal aktif: Android menghentikan BestBuddy dan tidak memulai layanannya lagi, jadi agen tidak bisa menjangkau ponsel. Nonaktifkan lalu aktifkan lagi BestBuddy di Setelan Android → Aksesibilitas. Agar tidak terulang: izinkan BestBuddy mulai otomatis di setelan aplikasi ponsel, jika ada, dan beri mikrofon “Saat aplikasi digunakan”, bukan “Hanya kali ini”.</string>
+    <string name="hub_accessibility_off">Layanan aksesibilitas BestBuddy nonaktif, jadi agen tidak bisa menjangkau ponsel. Aktifkan BestBuddy di Setelan Android → Aksesibilitas.</string>
+    <string name="voice_mic_while_using">Pilih “Saat aplikasi digunakan”: dengan “Hanya kali ini”, Android menghentikan BestBuddy semenit setelah Anda meninggalkannya, bahkan di tengah tugas.</string>
     <!-- Status right after a message is sent, until the agent's first step. -->
     <string name="hub_thinking">Berpikir…</string>
     <string name="hub_still_waiting">Masih menunggu jawaban model…</string>
     <string name="hub_still_reading_local">Masih membaca… Model di komputermu sendiri bisa butuh beberapa menit, terutama untuk jawaban pertama.</string>
     <!-- "the top of the chat" = the model chip under the chat title. -->
     <string name="hub_no_answer">Model tidak menjawab. Mungkin sedang sibuk: coba lagi, atau pilih model lain di bagian atas chat.</string>
-    <string name="hub_helper_gone">Proses ini terputus: helper yang menjalankan agen di Linux Buddy berhenti. Kirim lagi pesan Anda.</string>
+    <string name="hub_helper_gone">Proses ini terputus: helper yang menjalankan agen di Linux BestBuddy berhenti. Kirim lagi pesan Anda.</string>
     <string name="hub_helper_killed">Android menghentikan proses agen. Beberapa ponsel menghentikan proses latar belakang aplikasi saat jumlahnya banyak, misalnya dengan beberapa sub-agen. Agar tetap berjalan: Setelan → Sistem → Opsi developer → Nonaktifkan pembatasan proses turunan.</string>
     <!-- After picking a model for the chat. %1$s = model name. -->
     <string name="hub_model_set">Model: %1$s</string>
@@ -1228,7 +1228,7 @@
     <string name="setup_custom_colour">Warna kustom</string>
     <string name="setup_mirror">Server unduhan</string>
     <string name="setup_mirror_default">Default</string>
-    <string name="setup_mirror_info">Dari mana Linux Buddy, paket-paketnya, dan agen yang dipasang dengan npm (Codex, OpenCode) diunduh. Biarkan Default kecuali pemasangan gagal atau sangat lambat di tempat Anda. Dengan server lain, Linux Buddy juga memakai server DNS jaringan Anda.</string>
+    <string name="setup_mirror_info">Dari mana Linux BestBuddy, paket-paketnya, dan agen yang dipasang dengan npm (Codex, OpenCode) diunduh. Biarkan Default kecuali pemasangan gagal atau sangat lambat di tempat Anda. Dengan server lain, Linux BestBuddy juga memakai server DNS jaringan Anda.</string>
     <string name="setup_mirror_default_sub">Server Alpine dan npm sendiri</string>
     <string name="setup_mirror_china">Tiongkok daratan</string>
     <string name="setup_mirror_russia">Rusia</string>
@@ -1280,14 +1280,14 @@
     <string name="setup_tailnet_no_address">Tailscale tidak terhubung di ponsel ini, jadi komputer tidak bisa menjangkaunya sekarang.</string>
     <string name="setup_tailnet_computer">Komputer %1$d</string>
     <string name="setup_tailnet_pair_info">Di komputer, dengan Tailscale aktif, jalankan ini di terminal. Ponsel ini lalu meminta persetujuan Anda, dan Claude Code di komputer mendapat alat ponsel dengan kuncinya sendiri.</string>
-    <string name="tools_card_pair">Pasangkan komputer “%1$s” (Tailscale %2$s)? Komputer ini mendapat alat ponsel Buddy dengan kuncinya sendiri, yang bisa Anda hapus di Setelan.</string>
+    <string name="tools_card_pair">Pasangkan komputer “%1$s” (Tailscale %2$s)? Komputer ini mendapat alat ponsel BestBuddy dengan kuncinya sendiri, yang bisa Anda hapus di Setelan.</string>
 
     <!-- Settings screen: Voice. -->
     <string name="setup_voice">Suara</string>
-    <string name="setup_assist">Saat Buddy jadi asisten ponsel</string>
-    <string name="setup_assist_info">Pilih Buddy di Setelan Android → Aplikasi → Aplikasi default → Aplikasi asisten digital. Menekan lama tombol daya lalu memulai Buddy: Bicara mengirim satu permintaan, Suara langsung memulai percakapan lisan (perlu Codex masuk; jika tidak, jadi Bicara).</string>
+    <string name="setup_assist">Saat BestBuddy jadi asisten ponsel</string>
+    <string name="setup_assist_info">Pilih BestBuddy di Setelan Android → Aplikasi → Aplikasi default → Aplikasi asisten digital. Menekan lama tombol daya lalu memulai BestBuddy: Bicara mengirim satu permintaan, Suara langsung memulai percakapan lisan (perlu Codex masuk; jika tidak, jadi Bicara).</string>
     <string name="setup_assist_unlocked">Hanya saat ponsel tidak terkunci</string>
-    <string name="setup_assist_unlocked_info">Menekan lama tombol daya tidak melakukan apa-apa di layar kunci atau saat siaga. Tombol suara headset atau mobil Bluetooth tetap memulai Buddy.</string>
+    <string name="setup_assist_unlocked_info">Menekan lama tombol daya tidak melakukan apa-apa di layar kunci atau saat siaga. Tombol suara headset atau mobil Bluetooth tetap memulai BestBuddy.</string>
     <string name="setup_live_agent">Suara langsung memakai</string>
     <string name="setup_live_agent_default">Default</string>
     <string name="setup_live_agent_info">Suara langsung dari menahan gelembung atau tombol daya memulai chat baru dengan agen ini. Default adalah agen default-mu (sekarang %1$s).</string>
@@ -1299,9 +1299,9 @@
     <string name="setup_voice_input_claude">Dikte Claude Code dengan paket Claude Anda: sangat akurat. Mendukung bahasa Inggris, Prancis, Jerman, Spanyol, Italia, Portugis, Belanda, Turki, Rusia, Jepang, dan lainnya, tetapi tidak untuk bahasa Arab: untuk bahasa Arab, BestBuddy menggunakan pengenalan ucapan ponsel. Kata-kata muncul saat Anda berhenti sejenak.</string>
     <string name="setup_voice_input_chatgpt">Suara ChatGPT melalui Codex, dengan paket ChatGPT Anda. Memahami bahasa apa pun, bahkan yang dicampur dalam satu kalimat. Hanya ucapan Anda yang digunakan: balasan suara ChatGPT dibisukan dan ChatGPT tidak dapat menjalankan apa pun.</string>
     <string name="setup_voice_input_phone">Pengenalan ucapan ponsel Anda (Google di sebagian besar ponsel). Teks muncul langsung saat Anda berbicara; mendeteksi bahasa mana yang sedang Anda gunakan.</string>
-    <string name="setup_voice_input_parakeet">Model ucapan Parakeet dari NVIDIA, berjalan di ponsel ini: gratis, dan apa yang Anda ucapkan tidak pernah keluar dari ponsel. Sangat akurat dalam bahasa Inggris dan 24 bahasa Eropa lainnya, dan bisa membedakannya sendiri. Tidak untuk bahasa Arab, Turki, atau Jepang: untuk bahasa itu, Buddy menggunakan pengenalan ucapan ponsel. Kata-kata muncul saat Anda berhenti berbicara.</string>
+    <string name="setup_voice_input_parakeet">Model ucapan Parakeet dari NVIDIA, berjalan di ponsel ini: gratis, dan apa yang Anda ucapkan tidak pernah keluar dari ponsel. Sangat akurat dalam bahasa Inggris dan 24 bahasa Eropa lainnya, dan bisa membedakannya sendiri. Tidak untuk bahasa Arab, Turki, atau Jepang: untuk bahasa itu, BestBuddy menggunakan pengenalan ucapan ponsel. Kata-kata muncul saat Anda berhenti berbicara.</string>
     <string name="parakeet_low_memory">Ponsel ini punya memori %1$s. Parakeet memakai sekitar 1,2 GB darinya selama dimuat: sejak chat atau balon dibuka sampai 5 menit setelah terakhir dipakai. Jadi Android mungkin menutupnya.</string>
-    <string name="parakeet_source">Model ucapan dari NVIDIA (CC BY 4.0), dari Hugging Face. Berjalan dengan sherpa-onnx %1$s (Apache-2.0) dan ONNX Runtime (MIT), dari rilis sherpa-onnx di GitHub. Buddy memeriksa setiap unduhan dengan checksum-nya.</string>
+    <string name="parakeet_source">Model ucapan dari NVIDIA (CC BY 4.0), dari Hugging Face. Berjalan dengan sherpa-onnx %1$s (Apache-2.0) dan ONNX Runtime (MIT), dari rilis sherpa-onnx di GitHub. BestBuddy memeriksa setiap unduhan dengan checksum-nya.</string>
     <string name="setup_voice_output">Output suara</string>
     <string name="setup_voice_output_chatgpt">Balasan dibacakan dengan suara alami ChatGPT (paket ChatGPT Anda, melalui Codex). Ini dihitung dalam penggunaan suara ChatGPT Anda; jika tidak tersedia, suara ponsel yang akan membacakan.</string>
     <string name="setup_voice_output_phone">Suara text-to-speech ponsel Anda, dalam bahasa balasan.</string>
@@ -1309,15 +1309,15 @@
     <string name="voice_elevenlabs_sign_in">Masuk ke ElevenLabs</string>
     <string name="voice_elevenlabs_signed_in">Sudah masuk ke ElevenLabs</string>
     <string name="voice_elevenlabs_cancel">Batalkan masuk</string>
-    <string name="voice_elevenlabs_signing_in">Halaman ElevenLabs terbuka: setujui di sana, lalu kembali. Kunci yang dibuatnya disimpan di penyimpanan terenkripsi Buddy.</string>
+    <string name="voice_elevenlabs_signing_in">Halaman ElevenLabs terbuka: setujui di sana, lalu kembali. Kunci yang dibuatnya disimpan di penyimpanan terenkripsi BestBuddy.</string>
     <string name="voice_elevenlabs_not_signed_in">Belum masuk ke ElevenLabs</string>
     <string name="voice_elevenlabs_paste_key">Tempel kunci saja</string>
-    <string name="voice_elevenlabs_paste_info">Kunci API dari elevenlabs.io → Developers → API keys. Buddy menyimpannya terenkripsi, di luar jangkauan agen.</string>
+    <string name="voice_elevenlabs_paste_info">Kunci API dari elevenlabs.io → Developers → API keys. BestBuddy menyimpannya terenkripsi, di luar jangkauan agen.</string>
     <string name="voice_elevenlabs_save_key">Simpan kunci</string>
     <string name="voice_elevenlabs_voice">Suara ElevenLabs</string>
     <string name="voice_elevenlabs_pick">Pilih suara</string>
     <string name="voice_elevenlabs_sign_out">Keluar dari ElevenLabs</string>
-    <string name="voice_elevenlabs_sign_out_info">Buddy melupakan kunci. Kunci itu tetap ada di akun ElevenLabs Anda sampai Anda menghapusnya di sana.</string>
+    <string name="voice_elevenlabs_sign_out_info">BestBuddy melupakan kunci. Kunci itu tetap ada di akun ElevenLabs Anda sampai Anda menghapusnya di sana.</string>
     <string name="voice_elevenlabs_failed">ElevenLabs tidak bisa membacakan ini: %1$s</string>
     <!-- Spoken aloud to preview the chosen ChatGPT voice. Mixing two languages is on purpose (it shows the voice switches languages): keep a greeting in another language. -->
     <string name="setup_voice_sample">Bonjour ! Halo, saya BestBuddy. Beginilah suara saya.</string>
@@ -1373,8 +1373,8 @@
     <string name="setup_chat_bubble">Balon chat</string>
     <!-- ✕ is the close target that appears while dragging the bubble. -->
     <string name="setup_chat_bubble_info">Mengambang di atas aplikasi lain. Tarik ke ✕ untuk menyembunyikannya; kartu persetujuan tetap muncul saat agen memerlukan persetujuan Anda.</string>
-    <string name="setup_bubble_hide_in_app">Sembunyikan saat Buddy terbuka</string>
-    <string name="setup_bubble_hide_in_app_info">Tidak ada balon di atas layar Buddy sendiri. Balon tetap muncul di sana untuk kartu persetujuan atau pertanyaan, dan kembali saat Anda keluar dari Buddy.</string>
+    <string name="setup_bubble_hide_in_app">Sembunyikan saat BestBuddy terbuka</string>
+    <string name="setup_bubble_hide_in_app_info">Tidak ada balon di atas layar BestBuddy sendiri. Balon tetap muncul di sana untuk kartu persetujuan atau pertanyaan, dan kembali saat Anda keluar dari BestBuddy.</string>
     <!-- Setting: what a tap on the floating bubble does. Title above three short choices. -->
     <string name="setup_tap_action">Saat balon diketuk</string>
     <!-- Choice: a tap opens the floating chat panel. Keep it short (it shares a row with two more). -->
@@ -1442,7 +1442,7 @@
     <!-- %1$s = SHA-256 checksum of the download. -->
     <string name="linux_download_corrupt">Download Alpine rusak (sha256 %1$s)</string>
     <string name="linux_move_failed">Tidak dapat memindahkan Alpine ke tempatnya</string>
-    <string name="linux_install_busy">Masih ada penginstalan lain yang berjalan di Linux milik Buddy (misalnya Chromium untuk browser latar belakang, atau alat sebuah agen). Coba lagi setelah selesai.</string>
+    <string name="linux_install_busy">Masih ada penginstalan lain yang berjalan di Linux milik BestBuddy (misalnya Chromium untuk browser latar belakang, atau alat sebuah agen). Coba lagi setelah selesai.</string>
     <!-- %1$d = HTTP status code, e.g. 404. -->
     <string name="linux_download_failed_http">Download gagal: HTTP %1$d</string>
     <!-- %1$s = a file path inside the downloaded archive. -->
@@ -1951,34 +1951,34 @@
     <string name="background_title">Mode latar belakang</string>
     <string name="background_row">Agen bekerja di layarnya sendiri selagi Anda memakai ponsel</string>
     <string name="background_intro">Dalam mode latar belakang, agen bekerja di layarnya sendiri yang tidak Anda lihat. Layar, keyboard, dan tombol Kembali tetap milik Anda, dan agen terus bekerja saat ponsel terkunci.</string>
-    <string name="background_how">Android hanya mengizinkan Proses debug nirkabel membuat layar seperti itu, jadi Buddy menyambungkan diri dengannya satu kali, langsung di ponsel ini. Tidak perlu komputer.</string>
-    <string name="background_step1">1. Ketuk Siapkan. Buddy membuka Opsi developer dan mencarikan Proses debug nirkabel untuk Anda.</string>
-    <string name="background_step2">2. Buddy mengaktifkan Proses debug nirkabel (Wi-Fi harus terhubung) dan membuka “Sambungkan perangkat dengan kode penyambungan”.</string>
-    <string name="background_step3">3. Buddy membaca kodenya, menyambungkan, lalu membawa Anda kembali ke sini. Jika terhenti di suatu langkah, lakukan langkah itu sendiri dan Buddy akan melanjutkan.</string>
+    <string name="background_how">Android hanya mengizinkan Proses debug nirkabel membuat layar seperti itu, jadi BestBuddy menyambungkan diri dengannya satu kali, langsung di ponsel ini. Tidak perlu komputer.</string>
+    <string name="background_step1">1. Ketuk Siapkan. BestBuddy membuka Opsi developer dan mencarikan Proses debug nirkabel untuk Anda.</string>
+    <string name="background_step2">2. BestBuddy mengaktifkan Proses debug nirkabel (Wi-Fi harus terhubung) dan membuka “Sambungkan perangkat dengan kode penyambungan”.</string>
+    <string name="background_step3">3. BestBuddy membaca kodenya, menyambungkan, lalu membawa Anda kembali ke sini. Jika terhenti di suatu langkah, lakukan langkah itu sendiri dan BestBuddy akan melanjutkan.</string>
     <string name="background_setup">Siapkan</string>
     <string name="background_open_options">Buka Opsi developer</string>
-    <string name="background_installing">Mengambil adb untuk Linux Buddy…</string>
+    <string name="background_installing">Mengambil adb untuk Linux BestBuddy…</string>
     <string name="background_waiting">Menunggu “Sambungkan perangkat dengan kode penyambungan” di Proses debug nirkabel…</string>
     <string name="background_pairing">Menyambungkan…</string>
     <string name="background_starting">Memulai pembantu…</string>
-    <string name="background_using_screen">Buddy sedang memakai layar sebentar…</string>
+    <string name="background_using_screen">BestBuddy sedang memakai layar sebentar…</string>
     <string name="background_ready">Siap</string>
     <string name="background_ready_info">Aktifkan per chat: Opsi chat → Bekerja di latar belakang.</string>
     <string name="background_paired">Tersambung</string>
-    <string name="background_asleep">Pembantunya tidak berjalan. Pembantu dimulai bersama tugas latar belakang pertama, atau sekarang. Setelah ponsel dimulai ulang, ketuk Mulai sekarang: Buddy mengaktifkan Proses debug nirkabel untuk itu (Wi-Fi harus terhubung).</string>
+    <string name="background_asleep">Pembantunya tidak berjalan. Pembantu dimulai bersama tugas latar belakang pertama, atau sekarang. Setelah ponsel dimulai ulang, ketuk Mulai sekarang: BestBuddy mengaktifkan Proses debug nirkabel untuk itu (Wi-Fi harus terhubung).</string>
     <string name="background_start_now">Mulai sekarang</string>
     <string name="background_failed">Tidak berhasil: %1$s</string>
-    <string name="background_needs_linux">Mode latar belakang memerlukan Linux Buddy. Instal agen dulu.</string>
+    <string name="background_needs_linux">Mode latar belakang memerlukan Linux BestBuddy. Instal agen dulu.</string>
     <string name="background_needs_dev">Aktifkan Opsi developer dulu: Setelan → Tentang ponsel → ketuk Nomor build 7 kali.</string>
-    <string name="background_needs_service">Aktifkan layanan aksesibilitas Buddy dulu.</string>
-    <string name="background_no_dialog">Buddy tidak melihat dialog penyambungan tepat waktu. Coba lagi.</string>
+    <string name="background_needs_service">Aktifkan layanan aksesibilitas BestBuddy dulu.</string>
+    <string name="background_no_dialog">BestBuddy tidak melihat dialog penyambungan tepat waktu. Coba lagi.</string>
     <string name="background_remove">Hapus</string>
-    <string name="background_remove_text">Buddy melupakan penyambungan dan menghentikan pembantunya. Chat kembali bekerja di layar asli.</string>
+    <string name="background_remove_text">BestBuddy melupakan penyambungan dan menghentikan pembantunya. Chat kembali bekerja di layar asli.</string>
     <string name="background_default">Chat baru bekerja di latar belakang</string>
     <string name="background_default_info">Setiap chat tetap punya tombolnya sendiri di Opsi chat.</string>
     <string name="background_restart">Mulai lagi setelah ponsel dimulai ulang</string>
-    <string name="background_restart_info">Setelah ponsel dimulai ulang, Buddy mengaktifkan Proses debug nirkabel dan memulai pembantunya sendiri, begitu kunci ponsel dibuka. Ini memerlukan Wi-Fi setelah mulai ulang, di jaringan yang selalu mengizinkan Proses debug nirkabel. Jika tidak berhasil, ketuk Mulai sekarang.</string>
-    <string name="background_restart_cant">Ponsel ini tidak mengizinkan Buddy mengaktifkan Proses debug nirkabel sendiri, jadi fitur ini tidak bisa berfungsi di sini: setelah mulai ulang, ketuk Mulai sekarang.</string>
+    <string name="background_restart_info">Setelah ponsel dimulai ulang, BestBuddy mengaktifkan Proses debug nirkabel dan memulai pembantunya sendiri, begitu kunci ponsel dibuka. Ini memerlukan Wi-Fi setelah mulai ulang, di jaringan yang selalu mengizinkan Proses debug nirkabel. Jika tidak berhasil, ketuk Mulai sekarang.</string>
+    <string name="background_restart_cant">Ponsel ini tidak mengizinkan BestBuddy mengaktifkan Proses debug nirkabel sendiri, jadi fitur ini tidak bisa berfungsi di sini: setelah mulai ulang, ketuk Mulai sekarang.</string>
     <string name="chat_bg_connected">Terhubung</string>
     <string name="chat_bg_disconnected">Tidak terhubung</string>
     <string name="chat_bg_not_set_up">Belum disiapkan</string>
@@ -1996,20 +1996,20 @@
     <string name="helper_stopped">Dihentikan</string>
     <string name="helper_of">Sub-agen dari “%1$s”</string>
     <string name="helper_this_chat">Chat ini</string>
-    <string name="background_security">Proses debug nirkabel memungkinkan perangkat yang tersambung mengendalikan ponsel ini. Buddy hanya menyambungkan dirinya sendiri, di ponsel ini, dan pembantunya hanya mendengarkan di sini.</string>
+    <string name="background_security">Proses debug nirkabel memungkinkan perangkat yang tersambung mengendalikan ponsel ini. BestBuddy hanya menyambungkan dirinya sendiri, di ponsel ini, dan pembantunya hanya mendengarkan di sini.</string>
     <string name="background_brought">Dipindahkan ke layar Anda: langkah ini memerlukan Anda. Mode latar belakang kini nonaktif untuk chat ini.</string>
     <string name="chat_background">Bekerja di latar belakang</string>
     <string name="chat_background_info">Agen memakai layarnya sendiri dan Anda tetap bisa memakai ponsel. Langkah yang memerlukan Anda, seperti login, akan muncul di layar Anda.</string>
     <string name="background_preview">Layar latar belakang</string>
     <string name="background_show">Tampilkan di layar saya</string>
-    <string name="background_usb_note">Buddy juga mengaktifkan Proses debug USB. Dengan begitu, pembantu tetap berjalan saat Wi-Fi terputus dan Android menonaktifkan Proses debug nirkabel. Biarkan tetap aktif.</string>
+    <string name="background_usb_note">BestBuddy juga mengaktifkan Proses debug USB. Dengan begitu, pembantu tetap berjalan saat Wi-Fi terputus dan Android menonaktifkan Proses debug nirkabel. Biarkan tetap aktif.</string>
     <string name="background_shell">Perintah ponsel</string>
     <string name="background_shell_switch">Agen boleh menjalankan perintah di ponsel</string>
     <string name="background_shell_info">Di chat dengan alat Linux, agen bisa menjalankan perintah langsung di ponsel, seperti “adb shell”: menginstal dan membuka aplikasi, mengubah setelan, membaca log dan file. Pesan atau halaman web yang dibacanya bisa mencoba menipunya agar menjalankan perintah.</string>
     <string name="background_shell_ask">Tanya sebelum setiap perintah</string>
     <string name="background_shell_ask_info">Kartu persetujuan menampilkan perintahnya lebih dulu. Tanpa itu, tidak ada yang menghalangi agen yang tertipu dari ponsel Anda: sebuah perintah bahkan bisa mengetuk kartu persetujuan.</string>
     <string name="background_install">Instal aplikasi tanpa dialog Android</string>
-    <string name="background_install_info">Aplikasi dari Linux milik Buddy diinstal oleh helper setelah Anda menyetujui di kartu Buddy sendiri. Penginstal Android tidak terbuka, jadi kartu itu satu-satunya pertanyaan. Pembaruan Buddy sendiri diinstal dengan cara yang sama setelah Anda mengetuk Perbarui. Helper harus sedang berjalan.</string>
+    <string name="background_install_info">Aplikasi dari Linux milik BestBuddy diinstal oleh helper setelah Anda menyetujui di kartu BestBuddy sendiri. Penginstal Android tidak terbuka, jadi kartu itu satu-satunya pertanyaan. Pembaruan BestBuddy sendiri diinstal dengan cara yang sama setelah Anda mengetuk Perbarui. Helper harus sedang berjalan.</string>
     <string name="tools_card_install">Instal di ponsel ini, tanpa dialog Android sendiri?\n\n%1$s</string>
     <string name="chat_shell_ask_info">Hanya untuk chat ini: kartu persetujuan menampilkan setiap perintah ponsel lebih dulu. Jika mati, tidak ada lagi yang menghalangi agen yang tertipu di chat ini dari ponsel Anda. Chat lain mengikuti Setelan → Mode latar belakang.</string>
     <string name="tools_card_shell">Jalankan di ponsel:\n%1$s</string>
@@ -2160,8 +2160,8 @@
     <string name="setup_step_signin_others">%1$s adalah otak default-mu, tapi yang ini sudah siap: %2$s. Jadikan salah satunya default dan BestBuddy langsung bisa dipakai.</string>
     <string name="setup_switch_default">Ganti default</string>
     <string name="setup_switch_default_title">Otak default</string>
-    <string name="signin_api_key_on">%1$s berjalan dengan layanan yang tersimpan di Buddy: pilih model di menu model chat, atau default-nya di Setelan → Agen dan model.</string>
-    <string name="signin_api_key_on_plan">Chat juga bisa memakai model dari layanan yang tersimpan di Buddy (pilih di menu model chat). Suara dan fitur paket lainnya memakai paketmu.</string>
+    <string name="signin_api_key_on">%1$s berjalan dengan layanan yang tersimpan di BestBuddy: pilih model di menu model chat, atau default-nya di Setelan → Agen dan model.</string>
+    <string name="signin_api_key_on_plan">Chat juga bisa memakai model dari layanan yang tersimpan di BestBuddy (pilih di menu model chat). Suara dan fitur paket lainnya memakai paketmu.</string>
     <string name="fdroid_download_note">Unduhan ini berasal dari pembuatnya, bukan dari F-Droid, jadi F-Droid belum memeriksanya.</string>
     <string name="api_keys_local_info">Untuk server Anda sendiri (Ollama, LM Studio, llama.cpp): kosongkan kunci API. Di PC, ganti localhost dengan alamatnya di Wi-Fi Anda, misalnya http://192.168.1.20:11434/v1.</string>
     <string name="main_section_pinned">Disematkan</string>
@@ -2182,7 +2182,7 @@
     <string name="chat_rename_save">Simpan</string>
     <string name="onphone_title">Model di ponsel ini</string>
     <string name="onphone_row_none">Jalankan model di ponsel itu sendiri, offline</string>
-    <string name="onphone_intro">Unduh model dan Buddy menjalankannya di ponsel itu sendiri: tidak ada yang keluar dari ponsel, dan berfungsi tanpa internet. Model kecil bisa menangani permintaan sederhana (baterai, timer, melihat sekilas sebuah aplikasi) dan keliru di tugas yang lebih panjang. Pilih di menu model chat OpenCode, di bagian \"Di ponsel ini\"; chat tersebut memakai mode ringan.</string>
+    <string name="onphone_intro">Unduh model dan BestBuddy menjalankannya di ponsel itu sendiri: tidak ada yang keluar dari ponsel, dan berfungsi tanpa internet. Model kecil bisa menangani permintaan sederhana (baterai, timer, melihat sekilas sebuah aplikasi) dan keliru di tugas yang lebih panjang. Pilih di menu model chat OpenCode, di bagian \"Di ponsel ini\"; chat tersebut memakai mode ringan.</string>
     <string name="onphone_runs_on">Berjalan di</string>
     <string name="onphone_dev_auto">Otomatis</string>
     <string name="onphone_dev_npu">NPU</string>
@@ -2205,7 +2205,7 @@
     <string name="onphone_no_space">Ruang tidak cukup: perlu %1$s, tersedia %2$s.</string>
     <string name="onphone_delete_title">Hapus %s?</string>
     <string name="onphone_delete_text">Model dihapus dari ponsel. Kamu bisa mengunduhnya lagi kapan saja.</string>
-    <string name="onphone_source">Mesinnya adalah build Android resmi llama.cpp (%s) dari GitHub; modelnya dari Hugging Face. Buddy memeriksa setiap unduhan dengan checksum-nya.</string>
+    <string name="onphone_source">Mesinnya adalah build Android resmi llama.cpp (%s) dari GitHub; modelnya dari Hugging Face. BestBuddy memeriksa setiap unduhan dengan checksum-nya.</string>
     <string name="onphone_service">Di ponsel ini</string>
     <string name="onphone_note_gemma_e2b">Dari Google. Cepat di NPU Snapdragon: untuk permintaan sederhana satu langkah.</string>
     <string name="onphone_note_gemma_e4b">Dari Google. Lebih besar dan kira-kira setengah kecepatan E2B. Butuh banyak memori kosong.</string>
@@ -2265,13 +2265,13 @@
     <string name="tool_share">Bagikan</string>
     <string name="tool_share_info">Membuka menu berbagi Android dengan teks atau file</string>
     <string name="tool_save_to_downloads">Simpan ke Downloads</string>
-    <string name="tool_save_to_downloads_info">Menyalin file dari Linux Buddy ke folder Downloads Anda</string>
+    <string name="tool_save_to_downloads_info">Menyalin file dari Linux BestBuddy ke folder Downloads Anda</string>
     <string name="tool_install_apk">Instal aplikasi</string>
     <string name="tool_install_apk_info">Membuka penginstal Android untuk aplikasi buatan agen; Anda yang mengetuk Instal</string>
     <string name="tool_wait_for_install">Tunggu instalasi</string>
     <string name="tool_wait_for_install_info">Menunggu sampai Anda menginstal atau mengupdate aplikasi</string>
-    <string name="tool_update_buddy">Update Buddy</string>
-    <string name="tool_update_buddy_info">Memeriksa versi Buddy baru dan membuka update-nya</string>
+    <string name="tool_update_buddy">Update BestBuddy</string>
+    <string name="tool_update_buddy_info">Memeriksa versi BestBuddy baru dan membuka update-nya</string>
     <string name="tool_device_status">Status ponsel</string>
     <string name="tool_device_status_info">Baterai, jaringan, tanggal dan waktu, ruang penyimpanan kosong</string>
     <string name="tool_notifications">Baca notifikasi</string>
@@ -2287,7 +2287,7 @@
     <string name="tool_media">Kontrol media</string>
     <string name="tool_media_info">Memutar, menjeda, atau melewati musik dan video</string>
     <string name="tool_clipboard_read">Baca papan klip</string>
-    <string name="tool_clipboard_read_info">Membaca yang terakhir Anda salin; Buddy bertanya setiap kali</string>
+    <string name="tool_clipboard_read_info">Membaca yang terakhir Anda salin; BestBuddy bertanya setiap kali</string>
     <string name="tool_clipboard_write">Salin ke papan klip</string>
     <string name="tool_clipboard_write_info">Menaruh teks di papan klip untuk Anda tempel</string>
     <string name="tool_set_alarm">Pasang alarm</string>
@@ -2351,7 +2351,7 @@
     <string name="hub_tool_call_log">Membaca log panggilan</string>
     <string name="hub_tool_sms_list">Membaca SMS</string>
     <string name="setup_face_too_big">Animasi itu lebih dari 16 MB, jadi balon menampilkannya sebagai gambar diam.</string>
-    <string name="background_older">Pembantu dari sebelum pembaruan masih berjalan, jadi chat latar belakang mungkin masih berfungsi. Untuk memulai yang baru, Buddy perlu Debugging nirkabel sekali: ketuk Mulai sekarang.</string>
+    <string name="background_older">Pembantu dari sebelum pembaruan masih berjalan, jadi chat latar belakang mungkin masih berfungsi. Untuk memulai yang baru, BestBuddy perlu Debugging nirkabel sekali: ketuk Mulai sekarang.</string>
 
     <!-- Routines: tasks saved as their steps, done again without the agent (RoutinesActivity, the routine tool). -->
     <string name="routines_title">Rutinitas</string>
@@ -2381,13 +2381,13 @@
     <string name="routines_step_wait">Tunggu</string>
     <string name="routines_blanks_info">Apa yang harus diketik kali ini?</string>
     <string name="routines_blanks_need">Isi setiap isian.</string>
-    <string name="routines_need_access">Layanan aksesibilitas Buddy mati, jadi ia tidak bisa memakai layar.</string>
+    <string name="routines_need_access">Layanan aksesibilitas BestBuddy mati, jadi ia tidak bisa memakai layar.</string>
     <string name="routines_done_title">“%1$s” selesai</string>
     <string name="routines_done_text">Semua langkah berhasil.</string>
     <string name="routines_stopped_title">“%1$s” berhenti</string>
     <string name="routines_finish">Minta agen menyelesaikannya</string>
     <string name="shortcut_talk">Bicara</string>
-    <string name="shortcut_talk_long">Bicara dengan Buddy</string>
+    <string name="shortcut_talk_long">Bicara dengan BestBuddy</string>
     <string name="shortcut_bubble">Balon</string>
     <string name="shortcut_bubble_long">Tampilkan balon</string>
     <string name="shortcut_routine_gone">Rutinitas ini sudah dihapus.</string>
@@ -2411,7 +2411,7 @@
         <item quantity="other">%d rutinitas</item>
     </plurals>
 
-    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in Buddy's Linux. -->
+    <!-- Files for Linux tools (#76): any size, straight into the chat's folder in BestBuddy's Linux. -->
     <string name="linux_file_sending">Mengirim %1$s ke alat Linux</string>
     <string name="linux_file_progress">%1$s dari %2$s</string>
     <string name="linux_file_done">%1$s, %2$s → %3$s</string>
@@ -2422,7 +2422,7 @@
     <string name="linux_file_write_failed">%1$s tidak terkirim ke alat Linux: %2$s. Bagian yang tersalin dihapus.</string>
     <string name="linux_file_gone">%1$s tidak terkirim ke alat Linux: file hilang saat dibaca (aplikasi asalnya menutupnya, atau dipindahkan). Bagian yang tersalin dihapus.</string>
     <string name="share_linux_title">Terlalu besar untuk dilampirkan</string>
-    <string name="share_linux_text">%1$s: lebih dari 25 MB batas lampiran. Kirim langsung ke folder chat ini di Linux Buddy saja? Agen mendapat jalurnya, untuk alat seperti unzip.</string>
+    <string name="share_linux_text">%1$s: lebih dari 25 MB batas lampiran. Kirim langsung ke folder chat ini di Linux BestBuddy saja? Agen mendapat jalurnya, untuk alat seperti unzip.</string>
     <string name="share_linux_send">Kirim ke Linux</string>
     <string name="chat_linux_files_keep">Simpan file yang dikirim ke alat Linux setelah chat</string>
     <string name="chat_linux_files_keep_info">Saat chat dihapus, file pindah ke ~/.buddy/work/incoming alih-alih ikut terhapus</string>
@@ -2458,23 +2458,23 @@
     <string name="computers_title">Komputer tempat agen bisa bekerja</string>
     <string name="computers_intro">Agen menjalankan perintah di komputer Anda sendiri lewat SSH, seperti yang Anda lakukan di terminal. Perintahnya tampil di kartu lebih dulu.</string>
     <string name="computers_mode_each">Bertanya sebelum setiap perintah</string>
-    <string name="computers_remove_text">Agen tidak bisa lagi menjangkaunya. Kunci Buddy tetap ada di authorized_keys komputer itu sampai Anda menghapusnya di sana.</string>
+    <string name="computers_remove_text">Agen tidak bisa lagi menjangkaunya. Kunci BestBuddy tetap ada di authorized_keys komputer itu sampai Anda menghapusnya di sana.</string>
     <string name="computers_add">Tambah komputer</string>
-    <string name="computers_need_linux">Menambah komputer memerlukan Alat Linux Buddy: pasang dulu di Setelan.</string>
+    <string name="computers_need_linux">Menambah komputer memerlukan Alat Linux BestBuddy: pasang dulu di Setelan.</string>
     <string name="computers_name">Nama</string>
     <string name="computers_name_default">PC saya</string>
     <string name="computers_host">Alamat (nama Tailscale atau IP)</string>
     <string name="computers_user">Pengguna di komputer itu</string>
     <string name="computers_port">Port SSH</string>
     <string name="computers_key_info">Tambahkan baris ini ke ~/.ssh/authorized_keys di komputer (di Windows: aktifkan OpenSSH Server, lalu file yang sama di folder pengguna Anda, atau administrators_authorized_keys untuk akun admin):</string>
-    <string name="computers_key_making">Membuat kunci Buddy…</string>
-    <string name="computers_key_failed">Buddy tidak bisa membuat kuncinya: %1$s</string>
+    <string name="computers_key_making">Membuat kunci BestBuddy…</string>
+    <string name="computers_key_failed">BestBuddy tidak bisa membuat kuncinya: %1$s</string>
     <string name="computers_copy_key">Salin kunci</string>
     <string name="computers_key_copied">Kunci disalin</string>
     <string name="computers_check_add">Periksa dan tambahkan</string>
     <string name="computers_fill_in">Isi nama, alamat, dan pengguna.</string>
-    <string name="computers_checking">Memeriksa apakah komputer mengizinkan Buddy masuk…</string>
-    <string name="computers_check_failed">Komputer tidak mengizinkan Buddy masuk:\n%1$s</string>
+    <string name="computers_checking">Memeriksa apakah komputer mengizinkan BestBuddy masuk…</string>
+    <string name="computers_check_failed">Komputer tidak mengizinkan BestBuddy masuk:\n%1$s</string>
     <string name="computers_added">%1$s ditambahkan</string>
     <string name="tools_card_computer">Jalankan di %1$s:\n%2$s</string>
     <string name="activity_computer">Di %1$s</string>
@@ -2489,7 +2489,7 @@
     <string name="cmd_sheet_ended">Chat ini sedang tidak bekerja.</string>
     <string name="cmd_sheet_processes">Berjalan di bawah %1$s</string>
     <string name="cmd_sheet_loading">Mencari…</string>
-    <string name="cmd_sheet_no_agent">%1$s tidak sedang berjalan di Linux Buddy saat ini.</string>
+    <string name="cmd_sheet_no_agent">%1$s tidak sedang berjalan di Linux BestBuddy saat ini.</string>
     <string name="cmd_sheet_none">Tidak ada yang berjalan di bawah %1$s saat ini.</string>
     <string name="cmd_sheet_proc_line">pid %1$d · berjalan selama %2$s · CPU %3$s</string>
     <string name="cmd_sheet_proc_line_idle">pid %1$d · berjalan selama %2$s</string>
@@ -2500,10 +2500,10 @@
     <string name="cmd_sheet_stop_text">Proses ini berhenti bersama semua yang dimulainya. %1$s tetap bekerja dan melihatnya gagal.</string>
     <string name="cmd_sheet_done">Perintah ini sudah selesai.</string>
     <string name="walk_button">Siapkan yang belum ada (%1$d)</string>
-    <string name="walk_step">%1$s (%2$d dari %3$d): izinkan, lalu kembali ke Buddy</string>
+    <string name="walk_step">%1$s (%2$d dari %3$d): izinkan, lalu kembali ke BestBuddy</string>
     <string name="walk_all_set">Semua siap</string>
     <string name="walk_left_title">Masih belum ada</string>
-    <string name="walk_left_text">Ini masih nonaktif: %1$s. Buddy tetap berfungsi tanpanya, dengan kemampuan lebih sedikit.</string>
+    <string name="walk_left_text">Ini masih nonaktif: %1$s. BestBuddy tetap berfungsi tanpanya, dengan kemampuan lebih sedikit.</string>
     <string name="walk_again">Telusuri lagi</string>
     <string name="walk_notify">Notifikasi</string>
     <string name="walk_exact">Alarm &amp; pengingat</string>
@@ -2520,9 +2520,9 @@
     <string name="schedule_events_info">Pesan juga dikirim saat salah satu ini terjadi, dengan jarak minimal 10 menit.</string>
     <string name="schedule_wifi_any">Jaringan apa saja</string>
     <string name="schedule_wifi_location">Izinkan lokasi untuk memilih jaringan: Android hanya menampilkan nama Wi-Fi ke aplikasi yang punya akses lokasi.</string>
-    <string name="schedule_wifi_named_note">Jika Buddy tidak bisa membaca nama jaringan (lokasi nonaktif), ini tidak berjalan.</string>
+    <string name="schedule_wifi_named_note">Jika BestBuddy tidak bisa membaca nama jaringan (lokasi nonaktif), ini tidak berjalan.</string>
     <string name="schedule_bt_any">Perangkat apa saja</string>
-    <string name="schedule_bt_allow">Izinkan perangkat di sekitar: Android hanya memberi tahu Buddy tentang perangkat Bluetooth dengan izin ini.</string>
+    <string name="schedule_bt_allow">Izinkan perangkat di sekitar: Android hanya memberi tahu BestBuddy tentang perangkat Bluetooth dengan izin ini.</string>
     <string name="schedule_bt_none">Tidak ada perangkat yang disambungkan.</string>
     <string name="schedule_cap">Jumlah eksekusi dari peristiwa per hari</string>
     <string name="schedule_cap_info">Paling banyak sejumlah ini, agar Wi-Fi yang putus-sambung tidak menghabiskan kuota paket Anda.</string>
@@ -2534,36 +2534,36 @@
     <string name="walk_bluetooth">Perangkat di sekitar</string>
     <string name="walk_location">Lokasi</string>
     <string name="background_mute">Bisukan aplikasi di layar tersembunyi</string>
-    <string name="background_mute_info">Aplikasi yang tampil di depan pada layar tersembunyi tidak mengeluarkan suara (misalnya video yang mulai sendiri), kecuali juga ada di layar Anda. Buddy mengembalikan suaranya saat aplikasi itu meninggalkan layar tersembunyi, dan tidak pernah menyentuh aplikasi yang Anda bisukan sendiri. Pembantu harus berjalan.</string>
+    <string name="background_mute_info">Aplikasi yang tampil di depan pada layar tersembunyi tidak mengeluarkan suara (misalnya video yang mulai sendiri), kecuali juga ada di layar Anda. BestBuddy mengembalikan suaranya saat aplikasi itu meninggalkan layar tersembunyi, dan tidak pernah menyentuh aplikasi yang Anda bisukan sendiri. Pembantu harus berjalan.</string>
 
     <!-- Keep Wireless debugging on (DebugLock). -->
     <string name="debug_lock">Biarkan debugging nirkabel tetap aktif</string>
-    <string name="debug_lock_info">Saat ponsel mematikannya, Buddy menyalakannya lagi (di Wi-Fi), agar helper selalu bisa dimulai lagi.</string>
+    <string name="debug_lock_info">Saat ponsel mematikannya, BestBuddy menyalakannya lagi (di Wi-Fi), agar helper selalu bisa dimulai lagi.</string>
     <string name="debug_lock_channel">Debugging nirkabel</string>
     <string name="debug_lock_off_title">Debugging nirkabel mati</string>
-    <string name="debug_lock_off_text">Ponsel mematikannya dan Buddy tidak bisa menyalakannya lagi. Mode latar belakang berhenti sampai aktif lagi: ketuk untuk memulainya.</string>
+    <string name="debug_lock_off_text">Ponsel mematikannya dan BestBuddy tidak bisa menyalakannya lagi. Mode latar belakang berhenti sampai aktif lagi: ketuk untuk memulainya.</string>
 
     <!-- Copilot and Pi as agents: setup, sign-in, account and model strings. -->
     <string name="onboarding_brain_copilot">Menggunakan paket GitHub Copilot Anda (Copilot Free juga bisa).</string>
-    <string name="onboarding_agent_sign_in_copilot">Login dengan akun GitHub Anda: Buddy menampilkan kode, Anda memasukkannya di halaman GitHub, dan Buddy akan menyelesaikannya dengan sendirinya.</string>
-    <string name="onboarding_agent_download_copilot">Mendownload sekitar 190 MB, cukup sekali (Linux Buddy, Node.js, dan GitHub Copilot CLI).</string>
-    <string name="signin_install_sub_copilot">Menjalankan GitHub Copilot CLI di dalam Buddy dengan paket GitHub Copilot Anda (Copilot Free juga bisa).</string>
-    <string name="signin_install_size_copilot">Mendownload sekitar 190 MB, cukup sekali: Linux Buddy, Node.js, dan GitHub Copilot CLI. Setelah diinstal, ukurannya sekitar 300 MB. Gunakan Wi-Fi jika bisa.</string>
+    <string name="onboarding_agent_sign_in_copilot">Login dengan akun GitHub Anda: BestBuddy menampilkan kode, Anda memasukkannya di halaman GitHub, dan BestBuddy akan menyelesaikannya dengan sendirinya.</string>
+    <string name="onboarding_agent_download_copilot">Mendownload sekitar 190 MB, cukup sekali (Linux BestBuddy, Node.js, dan GitHub Copilot CLI).</string>
+    <string name="signin_install_sub_copilot">Menjalankan GitHub Copilot CLI di dalam BestBuddy dengan paket GitHub Copilot Anda (Copilot Free juga bisa).</string>
+    <string name="signin_install_size_copilot">Mendownload sekitar 190 MB, cukup sekali: Linux BestBuddy, Node.js, dan GitHub Copilot CLI. Setelah diinstal, ukurannya sekitar 300 MB. Gunakan Wi-Fi jika bisa.</string>
     <string name="signin_title_github">Login ke GitHub</string>
-    <string name="signin_sub_copilot">Gunakan akun GitHub yang memiliki Copilot. Buddy menampilkan kode; masukkan di halaman GitHub dan Buddy akan menyelesaikannya dengan sendirinya.</string>
+    <string name="signin_sub_copilot">Gunakan akun GitHub yang memiliki Copilot. BestBuddy menampilkan kode; masukkan di halaman GitHub dan BestBuddy akan menyelesaikannya dengan sendirinya.</string>
     <string name="signin_with_github">Login dengan GitHub</string>
-    <string name="signin_remote_copilot">Buka link di sini atau di perangkat mana pun, login ke GitHub, dan masukkan kodenya. “Buka di sini” menyalin kode untuk Anda. Buddy akan menyelesaikannya dengan sendirinya.</string>
+    <string name="signin_remote_copilot">Buka link di sini atau di perangkat mana pun, login ke GitHub, dan masukkan kodenya. “Buka di sini” menyalin kode untuk Anda. BestBuddy akan menyelesaikannya dengan sendirinya.</string>
     <string name="signin_copilot_via_gh">Copilot memakai login GitHub dari Setelan → Agen dan model → GitHub. Untuk logout Copilot, logout dari GitHub di sana.</string>
     <string name="account_tagline_copilot">Menggunakan paket GitHub Copilot Anda</string>
     <string name="models_default_copilot">Model default Copilot</string>
-    <string name="setup_step_install_copilot">Buddy mendownload Linux kecil miliknya sendiri dan %1$s dari GitHub (sekitar 190 MB dengan Node.js).</string>
-    <string name="setup_step_signin_copilot">Dengan akun GitHub Anda. Buddy menampilkan kode untuk dimasukkan di halaman GitHub, lalu menyelesaikannya dengan sendirinya.</string>
+    <string name="setup_step_install_copilot">BestBuddy mendownload Linux kecil miliknya sendiri dan %1$s dari GitHub (sekitar 190 MB dengan Node.js).</string>
+    <string name="setup_step_signin_copilot">Dengan akun GitHub Anda. BestBuddy menampilkan kode untuk dimasukkan di halaman GitHub, lalu menyelesaikannya dengan sendirinya.</string>
     <string name="onboarding_brain_pi">Menggunakan paket Claude, ChatGPT, atau GitHub Copilot Anda, atau kunci API, yang Anda hubungkan di layar Pi sendiri.</string>
     <string name="onboarding_pi_provider">penyedia yang Anda hubungkan ke sana</string>
     <string name="onboarding_agent_sign_in_pi">Hubungkan penyedia di layar Pi sendiri: ketik /login di sana dan pilih paket Anda atau kunci API.</string>
-    <string name="onboarding_agent_download_pi">Mendownload sekitar 220 MB, cukup sekali (Linux Buddy, Node.js, dan Pi).</string>
-    <string name="signin_install_sub_pi">Menjalankan Pi di dalam Buddy dengan penyedia yang Anda hubungkan: paket Claude, ChatGPT, atau GitHub Copilot Anda, atau kunci API.</string>
-    <string name="signin_install_size_pi">Mendownload sekitar 220 MB, cukup sekali: Linux Buddy, Node.js, dan Pi. Gunakan Wi-Fi jika bisa.</string>
+    <string name="onboarding_agent_download_pi">Mendownload sekitar 220 MB, cukup sekali (Linux BestBuddy, Node.js, dan Pi).</string>
+    <string name="signin_install_sub_pi">Menjalankan Pi di dalam BestBuddy dengan penyedia yang Anda hubungkan: paket Claude, ChatGPT, atau GitHub Copilot Anda, atau kunci API.</string>
+    <string name="signin_install_size_pi">Mendownload sekitar 220 MB, cukup sekali: Linux BestBuddy, Node.js, dan Pi. Gunakan Wi-Fi jika bisa.</string>
     <string name="signin_pi_ready">Pi siap</string>
     <string name="signin_pi_connected">Terhubung: %1$s. Pilih model per chat lewat tombol model di bagian atas chat.</string>
     <string name="signin_pi_connect_title">Hubungkan penyedia</string>
@@ -2571,7 +2571,7 @@
     <string name="signin_pi_connect_note">Masuk di sini dengan paket Claude, ChatGPT, atau GitHub Copilot Anda. Untuk penyedia lain atau kunci API, layar Pi terbuka: ketik %1$s di sana. %2$s di sana menghapus satu.</string>
     <string name="account_tagline_pi">Menggunakan paket atau kunci API yang Anda hubungkan</string>
     <string name="models_default_pi">Model default Pi</string>
-    <string name="setup_step_install_pi">Buddy mendownload Linux kecil miliknya sendiri dan %1$s (sekitar 220 MB dengan Node.js).</string>
+    <string name="setup_step_install_pi">BestBuddy mendownload Linux kecil miliknya sendiri dan %1$s (sekitar 220 MB dengan Node.js).</string>
     <string name="setup_step_signin_pi">Hubungkan penyedia di layar Pi sendiri (/login di sana): paket Claude, ChatGPT, atau GitHub Copilot Anda, atau kunci API.</string>
 
     <!-- Agents and models (2.4.0): what new chats use, what's connected, Add a connection, Sign in with OpenRouter, one API service's screen. -->
@@ -2616,7 +2616,7 @@
     <string name="agents_add">Tambah koneksi</string>
     <string name="agents_installed">Agen terpasang</string>
     <string name="agents_not_installed">%1$s, belum terpasang</string>
-    <string name="agents_installed_info">Ini program milik agen itu sendiri, yang berjalan di dalam Buddy. Itulah sebabnya paket Claude dan ChatGPT Anda bisa dipakai di sini.</string>
+    <string name="agents_installed_info">Ini program milik agen itu sendiri, yang berjalan di dalam BestBuddy. Itulah sebabnya paket Claude dan ChatGPT Anda bisa dipakai di sini.</string>
     <string name="agents_more">Lainnya</string>
     <string name="agents_github_none">Tidak terhubung</string>
     <plurals name="agents_defaults_set">
@@ -2648,14 +2648,14 @@
     <string name="conn_signed_in">Sudah masuk</string>
     <string name="conn_ready">Siap</string>
     <string name="conn_add_foot">Masuk ke sebuah paket akan memasang agennya dulu jika belum ada.</string>
-    <string name="conn_or_choice_info">Masuk, dan OpenRouter membuatkan kunci khusus untuk Buddy: tidak ada yang perlu disalin. Atau tempel kunci yang Anda buat di OpenRouter.</string>
+    <string name="conn_or_choice_info">Masuk, dan OpenRouter membuatkan kunci khusus untuk BestBuddy: tidak ada yang perlu disalin. Atau tempel kunci yang Anda buat di OpenRouter.</string>
     <string name="conn_or_sign_in">Masuk dengan OpenRouter</string>
     <string name="conn_or_paste">Tempel kunci</string>
-    <string name="conn_or_needs_service_title">Layanan Buddy nonaktif</string>
-    <string name="conn_or_needs_service">OpenRouter mengirim Anda kembali ke Buddy di sebuah alamat di ponsel ini, yang hanya menjawab saat layanan aksesibilitas Buddy aktif. Aktifkan lalu coba lagi, atau tempel kunci saja.</string>
+    <string name="conn_or_needs_service_title">Layanan BestBuddy nonaktif</string>
+    <string name="conn_or_needs_service">OpenRouter mengirim Anda kembali ke BestBuddy di sebuah alamat di ponsel ini, yang hanya menjawab saat layanan aksesibilitas BestBuddy aktif. Aktifkan lalu coba lagi, atau tempel kunci saja.</string>
     <string name="conn_or_busy">Mengambil kunci dari OpenRouter…</string>
-    <string name="conn_or_page_done">Anda bisa kembali ke Buddy.</string>
-    <string name="conn_or_page_expired">Proses masuk ini sudah kedaluwarsa atau sudah dipakai. Mulai lagi di Buddy.</string>
+    <string name="conn_or_page_done">Anda bisa kembali ke BestBuddy.</string>
+    <string name="conn_or_page_expired">Proses masuk ini sudah kedaluwarsa atau sudah dipakai. Mulai lagi di BestBuddy.</string>
     <string name="conn_or_failed">Gagal masuk ke OpenRouter: %1$s</string>
     <string name="conn_or_no_free">OpenRouter tidak mencantumkan model gratis saat ini, jadi pemilihnya menampilkan semua modelnya. Yang gratis berakhiran “:free”.</string>
     <string name="conn_status_signed_in">Sudah masuk</string>
@@ -2667,16 +2667,16 @@
     <string name="conn_status_no_tools">Tidak bisa memakai alat</string>
     <string name="conn_balance_left">Sisa %1$s</string>
     <string name="conn_free_left">Sisa %1$d permintaan model gratis hari ini.</string>
-    <string name="conn_or_own_key">OpenRouter membuatkan kunci khusus untuk Buddy. Hapus di halaman Keys OpenRouter untuk memutus akses Buddy.</string>
+    <string name="conn_or_own_key">OpenRouter membuatkan kunci khusus untuk BestBuddy. Hapus di halaman Keys OpenRouter untuk memutus akses BestBuddy.</string>
     <string name="conn_checked">Diperiksa saat Anda menghubungkan</string>
     <string name="conn_checking">Memeriksa…</string>
     <string name="conn_not_checked">Belum diperiksa.</string>
     <string name="conn_check_answers">Model menjawab</string>
     <string name="conn_check_tools">Bisa memanggil alat, jadi bisa memakai ponsel</string>
     <string name="conn_check_tools_failed">Tidak memanggil alat saat diminta</string>
-    <string name="conn_no_tools_warning">%1$s menjawab, tetapi tidak bisa memanggil alat saat diuji Buddy. Dengan begini ia tidak bisa memakai ponsel.</string>
-    <string name="conn_check_fits">Alat dan instruksi Buddy (sekitar %1$s token) muat di memorinya yang %2$s. Prompt milik agen sendiri ditambahkan di atasnya.</string>
-    <string name="conn_check_fits_not">Alat dan instruksi Buddy saja (sekitar %1$s token) sudah tidak muat di memorinya yang %2$s.</string>
+    <string name="conn_no_tools_warning">%1$s menjawab, tetapi tidak bisa memanggil alat saat diuji BestBuddy. Dengan begini ia tidak bisa memakai ponsel.</string>
+    <string name="conn_check_fits">Alat dan instruksi BestBuddy (sekitar %1$s token) muat di memorinya yang %2$s. Prompt milik agen sendiri ditambahkan di atasnya.</string>
+    <string name="conn_check_fits_not">Alat dan instruksi BestBuddy saja (sekitar %1$s token) sudah tidak muat di memorinya yang %2$s.</string>
     <string name="conn_check_no_model">Tidak ada model yang tercantum untuk diperiksa.</string>
     <string name="conn_check_no_call">Menjawab dengan kata-kata alih-alih memanggil alat.</string>
     <string name="conn_checked_how">%1$s, ditanya seperti cara %2$s, %3$s</string>
@@ -2705,18 +2705,18 @@
     <string name="signin_pi_paste_hint">Kode yang ditampilkan halaman</string>
     <string name="signin_pi_send_code">Kirim kode</string>
     <string name="signin_pi_enter_code">Masukkan kode ini di halaman (tersalin saat Anda membukanya):</string>
-    <string name="signin_pi_copy_code">Masuk di halaman, salin kode yang ditampilkan, lalu kembali: Buddy akan melanjutkannya.</string>
+    <string name="signin_pi_copy_code">Masuk di halaman, salin kode yang ditampilkan, lalu kembali: BestBuddy akan melanjutkannya.</string>
     <string name="signin_pi_checking">Memeriksa…</string>
     <string name="signin_pi_signed_in">Pi sudah masuk dengan %1$s</string>
     <string name="signin_pi_failed">Belum masuk:\n%1$s</string>
     <string name="debug_lock_ask_title">Izinkan debugging nirkabel di Wi-Fi ini</string>
     <string name="debug_lock_ask_text">Ponsel Anda mematikannya lagi di titik akses Wi-Fi ini (jaringan mesh punya beberapa). Ketuk di sini dan aktifkan Debugging nirkabel: ponsel Anda lalu bertanya. Centang “Selalu izinkan di jaringan ini” dan ketuk Izinkan.</string>
 
-    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in Buddy. -->
+    <!-- Services (2.4.0): a service's optional key, its models shown in pickers, Pi and the services saved in BestBuddy. -->
     <string name="api_keys_key_optional_hint">Kunci API (opsional)</string>
     <string name="conn_shown">Ditampilkan di pemilih</string>
     <string name="conn_shown_count">%1$d dari %2$d</string>
-    <string name="signin_services_also">Chat %1$s juga bisa memakai model dari layanan yang tersimpan di Buddy: pilih salah satu di menu model chat.</string>
+    <string name="signin_services_also">Chat %1$s juga bisa memakai model dari layanan yang tersimpan di BestBuddy: pilih salah satu di menu model chat.</string>
     <string name="chat_attach_files_linux_sub">PDF, dokumen, apa saja. Di atas 25 MB, file langsung masuk ke alat Linux chat ini, berapa pun ukurannya.</string>
     <string name="chat_attach_big_to_linux">Terlalu besar untuk dilampirkan: dikirim ke alat Linux chat ini. Setelah sampai, lihat di File (opsi chat).</string>
     <string name="chat_attach_in_linux">Di alat Linux</string>
@@ -2733,7 +2733,7 @@
     <string name="conn_fact_opencode_account">Tanpa akun dan tanpa masuk: langsung berfungsi begitu OpenCode terpasang.</string>
     <string name="conn_fact_opencode_privacy">Beberapa model gratis menyimpan apa yang Anda kirim dan memakainya untuk menyempurnakan model. Halaman Zen OpenCode menyebutkan yang mana.</string>
     <string name="conn_agy_free">Paket gratis Antigravity</string>
-    <string name="conn_fact_agy_get">Paket $0 dari Google, dengan kuota yang terisi lagi setiap minggu. Dalam pemakaian Buddy sendiri, paket ini berhenti setelah sekitar 300 permintaan dan kembali sekitar seminggu kemudian. Google menetapkan kuotanya dan dapat mengubahnya.</string>
+    <string name="conn_fact_agy_get">Paket $0 dari Google, dengan kuota yang terisi lagi setiap minggu. Dalam pemakaian BestBuddy sendiri, paket ini berhenti setelah sekitar 300 permintaan dan kembali sekitar seminggu kemudian. Google menetapkan kuotanya dan dapat mengubahnya.</string>
     <string name="conn_fact_agy_account">Anda masuk dengan akun Google.</string>
     <string name="conn_fact_agy_privacy">Google memakai apa yang Anda kirim untuk menyempurnakan produknya, dan orang di Google dapat membacanya. Jangan kirim apa pun yang rahasia.</string>
     <string name="conn_fact_or_get">Model yang namanya berakhiran “:free”: 50 permintaan sehari, 20 semenit. 1000 sehari setelah akun membeli 10 kredit.</string>
@@ -2749,7 +2749,7 @@
     <string name="conn_fact_gemini_privacy">Google memakai apa yang Anda kirim untuk menyempurnakan produknya, dan peninjau dapat membacanya: jangan kirim hal pribadi atau rahasia. Di EEA, Swiss, dan Inggris Raya, ketentuan berbayar yang berlaku, dan data tidak dipakai seperti itu.</string>
     <string name="conn_fact_gemini_region">Hanya di negara yang dicantumkan Google untuk Gemini API.</string>
     <string name="conn_plans_lead">Masuk dengan paket yang sudah Anda bayar: tanpa kunci API dan tanpa tagihan kedua.</string>
-    <string name="conn_keys_lead">Kunci dari layanan yang menagih sesuai pemakaian, ke akun pemilik kunci itu. Buddy menyimpan kunci secara terenkripsi di ponsel, dan agen tidak pernah melihatnya.</string>
+    <string name="conn_keys_lead">Kunci dari layanan yang menagih sesuai pemakaian, ke akun pemilik kunci itu. BestBuddy menyimpan kunci secara terenkripsi di ponsel, dan agen tidak pernah melihatnya.</string>
     <string name="conn_keys_many">Banyak model di balik satu kunci</string>
     <string name="conn_keys_makers">Dari perusahaan pembuat modelnya</string>
     <string name="conn_keys_fast">Cepat</string>
@@ -2766,17 +2766,17 @@
     <string name="conn_servers_yours">Server Anda</string>
     <string name="conn_servers_title">Server model Anda sendiri</string>
     <string name="conn_servers_what">Server apa pun yang memakai format OpenAI: %1$s dan lainnya.</string>
-    <string name="conn_servers_address">Masukkan alamatnya dan Buddy memuat model yang disajikannya. Untuk server di komputer, itu adalah alamat komputer di jaringan Anda, bukan localhost.</string>
+    <string name="conn_servers_address">Masukkan alamatnya dan BestBuddy memuat model yang disajikannya. Untuk server di komputer, itu adalah alamat komputer di jaringan Anda, bukan localhost.</string>
     <string name="conn_servers_private">Privat: apa yang Anda kirim menuju server Anda dan tetap di jaringan Anda.</string>
     <string name="conn_servers_key">Tidak perlu kunci, kecuali server Anda memintanya.</string>
     <string name="conn_servers_start">Dengan alamat biasanya sudah terisi:</string>
     <string name="conn_servers_add">Tambah server</string>
-    <!-- Files (2.4.0): the browser of Buddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
+    <!-- Files (2.4.0): the browser of BestBuddy's Linux (Projects and a chat's own folders), its rows in Settings and in a chat's options. -->
     <string name="files_title">File</string>
-    <string name="files_row_info">Isi Linux Buddy: upload file berukuran berapa pun, buka, bagikan, atau hapus</string>
-    <string name="chat_files_row">Proyek dan file chat ini di Linux Buddy</string>
+    <string name="files_row_info">Isi Linux BestBuddy: upload file berukuran berapa pun, buka, bagikan, atau hapus</string>
+    <string name="chat_files_row">Proyek dan file chat ini di Linux BestBuddy</string>
     <string name="chat_files_row_size">Proyek dan file chat ini · %1$s dikirim ke chat ini</string>
-    <string name="files_intro">Isi Linux Buddy, tempat agen dengan alat Linux bekerja. Upload file ke sebuah folder untuk mereka, atau ambil hasil buatan mereka.</string>
+    <string name="files_intro">Isi Linux BestBuddy, tempat agen dengan alat Linux bekerja. Upload file ke sebuah folder untuk mereka, atau ambil hasil buatan mereka.</string>
     <string name="files_projects">Ruang kerja</string>
     <string name="files_projects_info">Ruang kerja para agen, satu folder per proyek</string>
     <string name="files_projects_shared_info">Chat ini bekerja di sini, seperti semua chat tanpa folder proyek</string>
@@ -2826,7 +2826,7 @@
     <string name="files_show_more">Tampilkan lagi (tersisa %1$d)</string>
     <string name="files_list_failed">Tidak dapat menampilkan folder ini: %1$s</string>
     <string name="files_link">Link ke %1$s</string>
-    <string name="files_link_info">Link yang dibuat di dalam Linux Buddy. Buddy tidak pernah membuka atau mengikuti link di sini: tujuannya bisa berada di luar folder-folder ini.</string>
+    <string name="files_link_info">Link yang dibuat di dalam Linux BestBuddy. BestBuddy tidak pernah membuka atau mengikuti link di sini: tujuannya bisa berada di luar folder-folder ini.</string>
     <string name="files_open">Buka</string>
     <string name="files_share">Bagikan</string>
     <string name="files_save">Simpan ke Downloads</string>
@@ -2849,7 +2849,7 @@
     <string name="files_delete_failed">Tidak semuanya dapat dihapus. %1$s</string>
     <string name="files_saving">Menyimpan %1$s ke Downloads… %2$s</string>
     <plurals name="files_saved_many">
-        <item quantity="other">%1$d file disimpan ke Downloads/Buddy.</item>
+        <item quantity="other">%1$d file disimpan ke Downloads/BestBuddy.</item>
     </plurals>
     <string name="files_save_failed">Tidak dapat menyimpan %1$s: %2$s</string>
     <string name="files_rename_failed">Tidak dapat mengganti nama %1$s: %2$s</string>
@@ -2861,7 +2861,7 @@
     <string name="files_attachments_hint">Ini salinan dari yang Anda lampirkan di chat ini. Untuk memberi agen file lain, upload ke ruang kerja atau ke file yang dikirim ke alat Linux.</string>
     <string name="debug_lock_settings_text">Mode latar belakang tidak bisa dimulai lagi sampai ini aktif. Jika ponsel bertanya, centang “Selalu izinkan di jaringan ini”, lalu ketuk Izinkan.</string>
     <string name="debug_lock_turn_on">Aktifkan</string>
-    <string name="debug_lock_by_hand">Aktifkan Debugging nirkabel di sini, lalu kembali ke Buddy.</string>
+    <string name="debug_lock_by_hand">Aktifkan Debugging nirkabel di sini, lalu kembali ke BestBuddy.</string>
 
     <!-- A chat's team (Team): Chat options, the setup sheet, the chat -->
     <string name="chat_team">Tim</string>
@@ -2937,7 +2937,7 @@
     <string name="team_card_change">Ubah tim?</string>
     <string name="hub_tool_team_start">Mengusulkan tim</string>
     <string name="tool_team_start">Mulai tim</string>
-    <string name="tool_team_start_info">Agen chat membuka penyiapan tim Buddy dengan yang Anda minta; tim dimulai saat Anda mengetuk “Mulai tim” di sana</string>
+    <string name="tool_team_start_info">Agen chat membuka penyiapan tim BestBuddy dengan yang Anda minta; tim dimulai saat Anda mengetuk “Mulai tim” di sana</string>
     <string name="team_card_add">Tambahkan %1$s di %2$s</string>
     <string name="team_card_remove">Hapus %1$s</string>
     <string name="team_card_rename">Ganti nama %1$s menjadi %2$s</string>
@@ -2988,7 +2988,7 @@
     <string name="team_started_busy_agent">Tim aktif. Pemimpin masih bekerja, jadi agen dan model yang Anda pilih untuknya tidak diubah (ubah di atas setelah selesai).</string>
     <string name="team_changed_busy_agent">Pemimpin masih bekerja, jadi agen dan model yang Anda pilih untuknya tidak diubah (ubah di atas setelah selesai).</string>
     <string name="team_carry_on">%1$s menjawab: pemimpin melanjutkan.</string>
-    <string name="background_type_code">Buddy belum mendapatkan kode penyambungan. Jika “Sambungkan perangkat dengan kode penyambungan” terbuka, biarkan terbuka dan ketik kode 6 digitnya di sini.</string>
+    <string name="background_type_code">BestBuddy belum mendapatkan kode penyambungan. Jika “Sambungkan perangkat dengan kode penyambungan” terbuka, biarkan terbuka dan ketik kode 6 digitnya di sini.</string>
     <string name="background_no_code">Belum terbuka</string>
     <string name="takeover_nothing">Tidak ada yang terbuka di layar tersembunyinya.</string>
     <string name="takeover_bar_title">Layar %1$s ada padamu</string>
@@ -3029,16 +3029,16 @@
     <string name="signin_opencode_signed_in">Masuk ke OpenCode: %1$s</string>
     <string name="signin_opencode_account_note">Akun OpenCode kamu membawa model paket Go dan model Zen yang ditagihkan ke akunmu. Model itu masuk ke menu model. Instruksi, skill, dan alat organisasimu di OpenCode Console ikut terbawa.</string>
     <string name="signin_opencode_needs_update">Masuk butuh OpenCode 2.3 atau lebih baru. Periksa pembaruan dulu.</string>
-    <string name="signin_approve_opencode">Pastikan halaman menampilkan %1$s, lalu setujui. Buddy kembali sendiri.</string>
-    <string name="signin_remote_opencode">Di perangkat mana pun, buka tautan di bawah, masuk ke OpenCode, dan setujui kodenya. Buddy menyelesaikannya sendiri.</string>
+    <string name="signin_approve_opencode">Pastikan halaman menampilkan %1$s, lalu setujui. BestBuddy kembali sendiri.</string>
+    <string name="signin_remote_opencode">Di perangkat mana pun, buka tautan di bawah, masuk ke OpenCode, dan setujui kodenya. BestBuddy menyelesaikannya sendiri.</string>
     <string name="signin_opencode_sign_out">Keluar dari OpenCode</string>
     <string name="signin_opencode_sign_out_title">Keluar dari OpenCode?</string>
-    <string name="signin_opencode_sign_out_text">Model Zen, dan model Go tanpa kunci Go, berhenti bekerja di Buddy sampai kamu masuk lagi. Model gratis tetap ada. Ini juga menghapus akun OpenCode yang ditambahkan di terminal.</string>
+    <string name="signin_opencode_sign_out_text">Model Zen, dan model Go tanpa kunci Go, berhenti bekerja di BestBuddy sampai kamu masuk lagi. Model gratis tetap ada. Ini juga menghapus akun OpenCode yang ditambahkan di terminal.</string>
     <string name="signin_opencode_sign_out_failed">Keluar tidak selesai. %1$s</string>
     <string name="go_key_add">Tambahkan kunci OpenCode Go</string>
     <string name="go_key_change">Ganti kunci OpenCode Go</string>
     <string name="go_key_title">Kunci OpenCode Go</string>
-    <string name="go_key_info">Tempel kunci API dari OpenCode Console kamu. Buddy memberikannya ke OpenCode, yang menyimpannya di Linux Buddy: model Go hanya bekerja lewat OpenCode sendiri. Buddy tidak menyimpan salinan, dan cadangan tidak menyertakannya.</string>
+    <string name="go_key_info">Tempel kunci API dari OpenCode Console kamu. BestBuddy memberikannya ke OpenCode, yang menyimpannya di Linux BestBuddy: model Go hanya bekerja lewat OpenCode sendiri. BestBuddy tidak menyimpan salinan, dan cadangan tidak menyertakannya.</string>
     <string name="go_key_hint">Kunci OpenCode kamu</string>
     <string name="go_key_wrong">Itu tidak terlihat seperti kunci.</string>
     <string name="go_key_saving">Memberikan kunci ke OpenCode…</string>
@@ -3048,7 +3048,7 @@
     <string name="go_key_on">Kunci OpenCode Go disimpan.</string>
     <string name="go_key_remove">Hapus kunci</string>
     <string name="go_key_remove_title">Hapus kunci OpenCode Go?</string>
-    <string name="go_key_remove_text">Buddy mengeluarkan kuncinya dari OpenCode. Model Go lalu memerlukan akun OpenCode kamu atau kunci Go yang kamu tambahkan di terminal.</string>
+    <string name="go_key_remove_text">BestBuddy mengeluarkan kuncinya dari OpenCode. Model Go lalu memerlukan akun OpenCode kamu atau kunci Go yang kamu tambahkan di terminal.</string>
     <string name="go_key_remove_failed">OpenCode tidak menghapus kunci. %1$s</string>
     <string name="go_key_removed">Kunci OpenCode Go dihapus.</string>
     <string name="conn_opencode_go">OpenCode Go</string>
@@ -3056,12 +3056,12 @@
     <string name="conn_opencode_account_in">Akun OpenCode sudah masuk</string>
     <string name="models_opencode_zen">OpenCode Zen (ditagihkan ke akunmu)</string>
     <string name="agents_opencode_account">Akun OpenCode</string>
-    <string name="backup_opencode_left_out">Catatan obrolan OpenCode tidak ada di dalamnya: Buddy tidak bisa mengeluarkan data masuk OpenCode dari catatan itu.</string>
-    <string name="backup_opencode_kept">Catatan obrolan OpenCode tidak dipulihkan: Buddy tidak bisa mengeluarkan data masuk dari catatan itu. Pasang OpenCode, lalu pulihkan lagi.</string>
-    <string name="backup_opencode_not_restored">Catatan obrolan OpenCode tidak dipulihkan: Buddy tidak bisa mengeluarkan data masuk dari catatan itu sambil mempertahankan data masuk ponsel ini.</string>
+    <string name="backup_opencode_left_out">Catatan obrolan OpenCode tidak ada di dalamnya: BestBuddy tidak bisa mengeluarkan data masuk OpenCode dari catatan itu.</string>
+    <string name="backup_opencode_kept">Catatan obrolan OpenCode tidak dipulihkan: BestBuddy tidak bisa mengeluarkan data masuk dari catatan itu. Pasang OpenCode, lalu pulihkan lagi.</string>
+    <string name="backup_opencode_not_restored">Catatan obrolan OpenCode tidak dipulihkan: BestBuddy tidak bisa mengeluarkan data masuk dari catatan itu sambil mempertahankan data masuk ponsel ini.</string>
     <string name="storage_title">Penyimpanan</string>
-    <string name="storage_row">Apa yang disimpan Buddy di ponsel ini, dan apa yang bisa Anda kosongkan</string>
-    <string name="storage_uses">Buddy memakai %1$s</string>
+    <string name="storage_row">Apa yang disimpan BestBuddy di ponsel ini, dan apa yang bisa Anda kosongkan</string>
+    <string name="storage_uses">BestBuddy memakai %1$s</string>
     <string name="storage_free">%1$s kosong di ponsel</string>
     <string name="storage_measuring">Mengukur… sejauh ini %1$s</string>
     <string name="storage_measuring_short">Mengukur…</string>
@@ -3078,18 +3078,18 @@
     <string name="storage_caches">Cache download</string>
     <string name="storage_caches_info">Download npm dan pip. Akan didownload lagi saat diperlukan.</string>
     <string name="storage_tmp">File sementara Linux</string>
-    <string name="storage_tmp_info">/tmp di Linux Buddy</string>
+    <string name="storage_tmp_info">/tmp di Linux BestBuddy</string>
     <string name="storage_steps">Gambar langkah</string>
     <string name="storage_steps_info">Yang ditampilkan Lihat langkah, untuk 3 proses terakhir tiap chat</string>
     <string name="storage_backups">Cadangan</string>
     <plurals name="storage_backups_count">
-        <item quantity="other">%1$d cadangan di Downloads/Buddy, tidak dihitung di atas</item>
+        <item quantity="other">%1$d cadangan di Downloads/BestBuddy, tidak dihitung di atas</item>
     </plurals>
-    <string name="storage_backups_info">Di Downloads/Buddy, dibuat di ponsel ini</string>
+    <string name="storage_backups_info">Di Downloads/BestBuddy, dibuat di ponsel ini</string>
     <string name="storage_backup_delete">Hapus cadangan ini?</string>
     <string name="storage_projects_info">Proyek dan folder milik chat</string>
     <string name="storage_agent_info">Program, setelan, dan percakapan</string>
-    <string name="storage_rest">Linux Buddy dan sisanya</string>
+    <string name="storage_rest">Linux BestBuddy dan sisanya</string>
     <string name="storage_rest_info">Aplikasi, Linux-nya, setelan, dan semua yang tidak tercantum di atas. Tidak dihapus di sini.</string>
     <string name="storage_open">Buka</string>
     <string name="storage_clear">Kosongkan</string>
@@ -3145,7 +3145,7 @@
     <string name="auto_state_no_time">mencapai batas, tanpa waktu</string>
     <string name="auto_state_not_set_up">belum disiapkan</string>
     <string name="auto_sheet_title">Agen Otomatis</string>
-    <string name="auto_sheet_footer">Waktu berasal dari pesan masing-masing agen. Agen yang tidak memberi waktu dicoba lagi setiap jam selama Buddy menunggu.</string>
+    <string name="auto_sheet_footer">Waktu berasal dari pesan masing-masing agen. Agen yang tidak memberi waktu dicoba lagi setiap jam selama BestBuddy menunggu.</string>
     <string name="auto_untick_running">%1$s menyelesaikan yang sedang dikerjakannya. Pesan berikutnya akan ke %2$s.</string>
     <string name="auto_untick_running_none">%1$s menyelesaikan yang sedang dikerjakannya. Centang agen lain untuk pesan berikutnya.</string>
     <string name="auto_pick_model">Pilih model saja</string>
@@ -3153,11 +3153,11 @@
     <string name="auto_chip_waiting">Otomatis · menunggu</string>
     <string name="auto_note_before">Otomatis: %1$s mencapai batasnya, kembali sekitar %2$s lagi. Dilanjutkan dengan %3$s.</string>
     <string name="auto_note_before_no_time">Otomatis: %1$s mencapai batasnya. Dilanjutkan dengan %2$s.</string>
-    <string name="auto_note_all_out">Otomatis: semua agen gratis mencapai batasnya. %1$s kembali sekitar %2$s lagi, dan Buddy melanjutkan dengannya saat itu.</string>
-    <string name="auto_note_all_out_mixed">Otomatis: semua agen gratis mencapai batasnya. %1$s kembali sekitar %2$s lagi, dan Buddy mencoba yang lain setiap jam. Buddy melanjutkan dengan yang pertama kembali.</string>
-    <string name="auto_note_all_out_hourly">Otomatis: semua agen gratis mencapai batasnya. Tidak ada yang memberi waktu, jadi Buddy mencobanya setiap jam dan melanjutkan dengan yang pertama kembali.</string>
+    <string name="auto_note_all_out">Otomatis: semua agen gratis mencapai batasnya. %1$s kembali sekitar %2$s lagi, dan BestBuddy melanjutkan dengannya saat itu.</string>
+    <string name="auto_note_all_out_mixed">Otomatis: semua agen gratis mencapai batasnya. %1$s kembali sekitar %2$s lagi, dan BestBuddy mencoba yang lain setiap jam. BestBuddy melanjutkan dengan yang pertama kembali.</string>
+    <string name="auto_note_all_out_hourly">Otomatis: semua agen gratis mencapai batasnya. Tidak ada yang memberi waktu, jadi BestBuddy mencobanya setiap jam dan melanjutkan dengan yang pertama kembali.</string>
     <string name="auto_note_busy">Otomatis: %1$s sedang kelebihan beban. Dilanjutkan dengan %2$s.</string>
-    <string name="auto_note_all_busy">Otomatis: semua agen gratis sedang kelebihan beban atau mencapai batasnya. Buddy mencoba lagi setiap menit dan melanjutkan dengan yang pertama menjawab.</string>
+    <string name="auto_note_all_busy">Otomatis: semua agen gratis sedang kelebihan beban atau mencapai batasnya. BestBuddy mencoba lagi setiap menit dan melanjutkan dengan yang pertama menjawab.</string>
     <string name="auto_waiting_card">Otomatis sedang menunggu agen gratis.</string>
     <string name="auto_last_tried">Terakhir dicoba %1$s.</string>
     <string name="auto_stop_waiting">Berhenti menunggu</string>
@@ -3174,10 +3174,10 @@
     <string name="account_tagline_muse">Menggunakan akun Meta Anda atau kunci API</string>
     <string name="models_default_vibe">Model default Vibe</string>
     <string name="models_default_muse">Model default Muse Code</string>
-    <string name="setup_step_signin_vibe">Dengan akun Mistral Anda, atau kunci API Mistral yang ditempel di Buddy. Paket gratis Mistral juga bisa.</string>
-    <string name="setup_step_signin_muse">Dengan akun Meta Anda (browser terbuka; konfirmasi kodenya di sana) atau kunci API Meta yang ditempel di Buddy.</string>
-    <string name="setup_step_install_vibe">Buddy mendownload Linux kecilnya sendiri dan %1$s (sekitar 180 MB dengan Python).</string>
-    <string name="setup_step_install_muse">Buddy mendownload Linux kecilnya sendiri dan %1$s dari Meta (sekitar 420 MB).</string>
+    <string name="setup_step_signin_vibe">Dengan akun Mistral Anda, atau kunci API Mistral yang ditempel di BestBuddy. Paket gratis Mistral juga bisa.</string>
+    <string name="setup_step_signin_muse">Dengan akun Meta Anda (browser terbuka; konfirmasi kodenya di sana) atau kunci API Meta yang ditempel di BestBuddy.</string>
+    <string name="setup_step_install_vibe">BestBuddy mendownload Linux kecilnya sendiri dan %1$s (sekitar 180 MB dengan Python).</string>
+    <string name="setup_step_install_muse">BestBuddy mendownload Linux kecilnya sendiri dan %1$s dari Meta (sekitar 420 MB).</string>
     <string name="agents_on_vibe">Dengan kunci API Mistral Anda</string>
     <string name="agents_on_mistral">Dengan akun Mistral Anda</string>
     <string name="agents_on_muse">Dengan akun Meta Anda</string>
@@ -3188,36 +3188,36 @@
     <string name="onboarding_brain_vibe">Memakai akun Mistral Anda atau kunci API (paket gratis Mistral juga bisa).</string>
     <string name="onboarding_brain_muse">Menggunakan akun Meta Anda atau kunci API Meta.</string>
     <string name="onboarding_agent_sign_in_vibe">Masuk dengan akun Mistral Anda, atau tempel kunci API Mistral.</string>
-    <string name="onboarding_agent_sign_in_muse">Login dengan akun Meta Anda: browser terbuka; konfirmasi kodenya di sana dan Buddy akan kembali dengan sendirinya. Kunci API Meta juga bisa.</string>
-    <string name="onboarding_agent_download_vibe">Mendownload sekitar 180 MB, cukup sekali (Linux Buddy, Python, dan Mistral Vibe).</string>
-    <string name="onboarding_agent_download_muse">Mendownload sekitar 420 MB, cukup sekali (Linux Buddy dan Muse Code dari Meta).</string>
-    <string name="signin_install_sub_vibe">Menjalankan Mistral Vibe di dalam Buddy dengan kunci API Mistral Anda (paket gratis Mistral juga bisa).</string>
-    <string name="signin_install_sub_muse">Menjalankan Muse Code dari Meta di dalam Buddy dengan akun Meta Anda atau kunci API Meta.</string>
-    <string name="signin_install_size_vibe">Mendownload sekitar 180 MB, cukup sekali: Linux Buddy, Python, dan Mistral Vibe. Setelah diinstal, ukurannya sekitar 600 MB. Gunakan Wi-Fi jika bisa.</string>
-    <string name="signin_install_size_muse">Mendownload sekitar 420 MB, cukup sekali: Linux Buddy dan Muse Code dari Meta. Gunakan Wi-Fi jika bisa.</string>
+    <string name="onboarding_agent_sign_in_muse">Login dengan akun Meta Anda: browser terbuka; konfirmasi kodenya di sana dan BestBuddy akan kembali dengan sendirinya. Kunci API Meta juga bisa.</string>
+    <string name="onboarding_agent_download_vibe">Mendownload sekitar 180 MB, cukup sekali (Linux BestBuddy, Python, dan Mistral Vibe).</string>
+    <string name="onboarding_agent_download_muse">Mendownload sekitar 420 MB, cukup sekali (Linux BestBuddy dan Muse Code dari Meta).</string>
+    <string name="signin_install_sub_vibe">Menjalankan Mistral Vibe di dalam BestBuddy dengan kunci API Mistral Anda (paket gratis Mistral juga bisa).</string>
+    <string name="signin_install_sub_muse">Menjalankan Muse Code dari Meta di dalam BestBuddy dengan akun Meta Anda atau kunci API Meta.</string>
+    <string name="signin_install_size_vibe">Mendownload sekitar 180 MB, cukup sekali: Linux BestBuddy, Python, dan Mistral Vibe. Setelah diinstal, ukurannya sekitar 600 MB. Gunakan Wi-Fi jika bisa.</string>
+    <string name="signin_install_size_muse">Mendownload sekitar 420 MB, cukup sekali: Linux BestBuddy dan Muse Code dari Meta. Gunakan Wi-Fi jika bisa.</string>
     <string name="signin_title_vibe">Masuk ke Mistral Vibe</string>
-    <string name="signin_sub_vibe">Gunakan akun Mistral Anda: browser terbuka, Anda masuk, dan Buddy mendapatkan kunci API untuk Vibe dengan sendirinya. Atau tempel kunci yang Anda buat. Paket gratis Mistral juga bisa.</string>
-    <string name="signin_remote_vibe">Di perangkat mana pun, buka tautan di bawah dan masuk ke akun Mistral Anda. Buddy menyelesaikannya sendiri.</string>
-    <string name="signin_approve_vibe">Masuk ke akun Mistral Anda di halaman itu. Buddy mengambil kuncinya dan kembali dengan sendirinya.</string>
+    <string name="signin_sub_vibe">Gunakan akun Mistral Anda: browser terbuka, Anda masuk, dan BestBuddy mendapatkan kunci API untuk Vibe dengan sendirinya. Atau tempel kunci yang Anda buat. Paket gratis Mistral juga bisa.</string>
+    <string name="signin_remote_vibe">Di perangkat mana pun, buka tautan di bawah dan masuk ke akun Mistral Anda. BestBuddy menyelesaikannya sendiri.</string>
+    <string name="signin_approve_vibe">Masuk ke akun Mistral Anda di halaman itu. BestBuddy mengambil kuncinya dan kembali dengan sendirinya.</string>
     <string name="signin_with_mistral">Masuk dengan Mistral</string>
     <string name="signin_title_muse">Login ke Muse Code</string>
-    <string name="signin_sub_muse">Gunakan akun Meta Anda: browser terbuka dengan sebuah kode; konfirmasi di sana dan Buddy akan kembali dengan sendirinya. Atau tempel kunci API Meta.</string>
+    <string name="signin_sub_muse">Gunakan akun Meta Anda: browser terbuka dengan sebuah kode; konfirmasi di sana dan BestBuddy akan kembali dengan sendirinya. Atau tempel kunci API Meta.</string>
     <string name="signin_with_meta">Login dengan Meta</string>
     <string name="signin_key_add">Tambahkan kunci API</string>
     <string name="signin_key_change">Gunakan kunci lain</string>
-    <string name="signin_remote_muse">Di perangkat mana pun, buka tautan di bawah, login ke akun Meta Anda, dan konfirmasi kodenya. Buddy menyelesaikannya sendiri.</string>
+    <string name="signin_remote_muse">Di perangkat mana pun, buka tautan di bawah, login ke akun Meta Anda, dan konfirmasi kodenya. BestBuddy menyelesaikannya sendiri.</string>
     <string name="signin_key_title_vibe">Kunci API Mistral</string>
     <string name="signin_key_title_muse">Kunci API Meta</string>
-    <string name="signin_key_info_vibe">Buat kunci di halaman yang dibuka “Dapatkan kunci”, salin, lalu tempel di sini. Kunci tetap di Linux Buddy, di file milik Vibe sendiri (~/.vibe/.env).</string>
-    <string name="signin_key_info_muse">Buat kunci di halaman yang dibuka “Dapatkan kunci” (dev.meta.ai), salin, lalu tempel di sini. Muse Code menyimpannya di Linux Buddy (~/.config/muse/auth.json).</string>
+    <string name="signin_key_info_vibe">Buat kunci di halaman yang dibuka “Dapatkan kunci”, salin, lalu tempel di sini. Kunci tetap di Linux BestBuddy, di file milik Vibe sendiri (~/.vibe/.env).</string>
+    <string name="signin_key_info_muse">Buat kunci di halaman yang dibuka “Dapatkan kunci” (dev.meta.ai), salin, lalu tempel di sini. Muse Code menyimpannya di Linux BestBuddy (~/.config/muse/auth.json).</string>
     <string name="signin_key_get">Dapatkan kunci</string>
     <string name="signin_key_hint">Tempel kunci</string>
     <string name="signin_key_wrong">Itu tidak terlihat seperti kunci. Tempel kunci lengkapnya, tanpa spasi.</string>
     <string name="signin_key_busy">Selesaikan atau batalkan proses masuk dulu, lalu simpan kuncinya.</string>
     <string name="signin_key_failed">Kunci tidak disimpan:\n%1$s</string>
-    <string name="signin_key_timeout">Prosesnya lebih dari satu menit, jadi Buddy menghentikannya.</string>
+    <string name="signin_key_timeout">Prosesnya lebih dari satu menit, jadi BestBuddy menghentikannya.</string>
     <string name="signin_key_saved_vibe">Berjalan dengan kunci API Mistral Anda. Biayanya tergantung paket kunci itu di Mistral.</string>
-    <string name="signin_vibe_account">Masuk dengan akun Mistral Anda: Buddy mendapatkan kunci API untuk Vibe dari akun itu. Biayanya tergantung paket Anda di Mistral.</string>
+    <string name="signin_vibe_account">Masuk dengan akun Mistral Anda: BestBuddy mendapatkan kunci API untuk Vibe dari akun itu. Biayanya tergantung paket Anda di Mistral.</string>
     <string name="signin_key_saved_muse">Berjalan dengan kunci API Meta yang Anda tambahkan.</string>
     <string name="signin_muse_account">Berjalan dengan akun Meta Anda.</string>
 </resources>

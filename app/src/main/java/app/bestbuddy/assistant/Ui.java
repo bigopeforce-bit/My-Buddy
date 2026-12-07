@@ -1791,7 +1791,7 @@ final class Ui {
         return d;
     }
 
-    static final String PRIVACY_URL = "https://github.com/bigopeforce-bit/My-BestBuddy/blob/main/docs/PRIVACY.md";
+    static final String PRIVACY_URL = "https://github.com/bigopeforce-bit/My-Buddy/blob/main/docs/PRIVACY.md";
 
     /**
      * Opens Android's accessibility settings, after the user has agreed to what BestBuddy's accessibility service does

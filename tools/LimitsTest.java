@@ -128,7 +128,7 @@ public final class LimitsTest {
         return s.length() > 80 ? s.substring(0, 79) + "…" : s;
     }
 
-    /** The errors Buddy shows from a fixture's events: an error result's "result", a buddy_error's "text". */
+    /** The errors BestBuddy shows from a fixture's events: an error result's "result", a buddy_error's "text". */
     static List<String> errors(File f) throws Exception {
         List<String> out = new ArrayList<>();
         for (String line : new String(Files.readAllBytes(f.toPath()), StandardCharsets.UTF_8).split("\n")) {
