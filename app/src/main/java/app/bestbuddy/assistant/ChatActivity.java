@@ -2584,19 +2584,20 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
      * until Save.
      */
     private void jarvisSheet() {
+        final Dialog[] d = new Dialog[1];
         LinearLayout c = protect(column(this));
         c.addView(title(this, "Jarvis manager", 18));
         TextView body = text(this, JarvisManagers.brief(this, ses.id), 13, TEXT);
-        body.setTypeface(Typeface.MONOSPACE);
+        body.setTypeface(android.graphics.Typeface.MONOSPACE);
         body.setTextIsSelectable(true);
         body.setPaddingRelative(0, dp(this, 8), 0, dp(this, 8));
         c.addView(body);
         LinearLayout actions = row(this);
         actions.setGravity(Gravity.END);
-        TextView refresh = pill(this, "Refresh", CARD, TEXT);
+        Button refresh = button(this, "Refresh", false);
         refresh.setOnClickListener(v -> body.setText(JarvisManagers.brief(ChatActivity.this, ses.id)));
         actions.addView(refresh);
-        TextView clear = pill(this, "Clear mission", CARD, TEXT);
+        Button clear = button(this, "Clear mission", false);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         lp.setMarginStart(dp(this, 8));
         clear.setLayoutParams(lp);
@@ -2622,11 +2623,11 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
                 tt.addView(text(this, meta, 12, MUTED));
                 r.addView(tt, weight1());
                 r.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
-                r.setOnClickListener(v -> startActivity(new android.content.Intent(ChatActivity.this, ChatActivity.class).putExtra("id", t.id)));
+                r.setOnClickListener(v -> { if (d[0] != null) d[0].dismiss(); startActivity(new android.content.Intent(ChatActivity.this, ChatActivity.class).putExtra("id", t.id)); });
                 c.addView(r, full());
             }
         }
-        sheet(this, c);
+        d[0] = bottomSheet(this, c);
     }
 
     private void scheduleSheet() {

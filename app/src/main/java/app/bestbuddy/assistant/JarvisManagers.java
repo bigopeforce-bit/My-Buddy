@@ -226,6 +226,11 @@ final class JarvisManagers {
         return id != null && !id.isEmpty() && !VOICE.equals(id) && load(c).containsKey(id);
     }
 
+    static String ownerOrVoice(String owner) {
+        if (owner == null || owner.trim().isEmpty()) return VOICE;
+        return owner.trim();
+    }
+
     static synchronized TeamDef team(Context c, String owner, String name) {
         if (name == null || name.trim().isEmpty()) return null;
         Manager m = of(c, owner);
