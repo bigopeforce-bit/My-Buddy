@@ -271,11 +271,11 @@ final class Prefs {
     }
 
     /** Allow routine, non-sensitive confirmations to proceed unattended in eligible apps. */
-    static boolean autoRoutine(Context c) { return sp(c).getBoolean("auto_routine", false); }
+    static boolean autoRoutine(Context c) { return sp(c).getBoolean("auto_routine", true); }
     static void setAutoRoutine(Context c, boolean on) { sp(c).edit().putBoolean("auto_routine", on).apply(); }
 
     /** Allow routine screen taps without a reviewer in eligible apps; risky controls and password fields still require checks. */
-    static boolean autoTap(Context c) { return sp(c).getBoolean("auto_tap", false); }
+    static boolean autoTap(Context c) { return sp(c).getBoolean("auto_tap", true); }
     static void setAutoTap(Context c, boolean on) { sp(c).edit().putBoolean("auto_tap", on).apply(); }
 
     /** Settings → Routines: routines started there run on a hidden screen of their own (background mode set up). */

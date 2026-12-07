@@ -789,6 +789,13 @@ BROWSER=0
 [ "$BROWSER" = 1 ] && SYSTEM="$SYSTEM
 
 $(cat "$D/browser-prompt.md" 2>/dev/null)"
+# Skills and the user's own MCP servers are wired into every run by BestBuddy itself (link_skills, each agent's MCP
+# config): say so, so the agent uses them when they fit instead of waiting to be told to (never in a rule's run)
+if [ "$DEV" != rule ]; then
+  SYSTEM="$SYSTEM
+
+Skills and plugins are already set up for you, automatically: BestBuddy's installed skills (Settings → Skills, shared in ~/.agents/skills and linked into your own skills folder) are available to you — when one clearly fits the request, read its SKILL.md and use it without asking. The user's own MCP servers (Settings → MCP servers) are connected too, their tools beside the phone tools (phone_*) in your tool list: use them when the request calls for them, without asking the user to enable anything."
+fi
 if [ "$DEV" = 1 ]; then
   SYSTEM="$SYSTEM
 
@@ -818,12 +825,13 @@ Linux tools are off in this chat: no shell commands or file edits. If the user a
 (building an app, running commands), tell them to turn on Linux tools with the chip under this chat's title, then ask again."
 fi
 
-# BestBuddy's shared skills (Settings, Skills) live in ~/.agents/skills, where Codex and OpenCode look. Gemini CLI reads
-# its own ~/.gemini/skills and Claude Code ~/.claude/skills: each gets a link to every skill (one already there wins),
-# and links to removed ones go.
+# BestBuddy's shared skills (Settings, Skills) live in ~/.agents/skills, where Codex and OpenCode look. The other
+# agents read their own skills folder: each gets a link to every shared skill (one already there wins), and links
+# to removed ones go. Run once before dispatch, so the per-run homes (grok, pi, vibe, muse) link the real folders.
 link_skills() {
   local d n l dir
-  for dir in "$HOME/.claude/skills" "$HOME/.gemini/skills"; do
+  for dir in "$HOME/.claude/skills" "$HOME/.gemini/skills" "$HOME/.grok/skills" "$HOME/.copilot/skills" \
+      "$HOME/.pi/agent/skills" "$HOME/.vibe/skills" "$HOME/.config/muse/skills"; do
     mkdir -p "$dir"
     for d in "$HOME"/.agents/skills/*/; do
       [ -f "$d/SKILL.md" ] || continue
@@ -2172,6 +2180,7 @@ fi
 (
   trap - EXIT TERM INT HUP
   rm -f "$S/limit-hit" "$S/agent-pid" "$S/term-hit"
+  link_skills
   if [ "$BACKEND" = opencode ]; then
     if ! have opencode; then event buddy_error "OpenCode isn't installed yet. Install it in BestBuddy's Settings."; exit 0; fi
     ended run_opencode | stream_opencode
