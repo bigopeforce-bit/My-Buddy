@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package app.bestbuddy.assistant;
 
 import java.io.ByteArrayOutputStream;
 import java.util.ArrayList;

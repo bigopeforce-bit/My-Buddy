@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package app.bestbuddy.assistant;
 
 /** Cases for EndOfSpeech and ClaudePrompt (issue #118). Run by tools/voice-test.sh; exits 1 when one fails. */
 public final class VoiceTest {

@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package app.bestbuddy.assistant;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

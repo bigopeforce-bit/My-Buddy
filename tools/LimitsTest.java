@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package app.bestbuddy.assistant;
 
 import java.io.File;
 import java.nio.charset.StandardCharsets;
