@@ -21,6 +21,8 @@ final class Helper {
             {"linux/buddy-run", "/root/bin/buddy-run", "700"},
             {"linux/codex-remote", "/root/bin/codex-remote", "700"}, // the Codex session (CodexRemote)
             {"linux/buddy-browser", "/root/bin/buddy-browser", "700"}, // the background browser (Browser)
+            {"linux/buddy-copilot", "/root/bin/buddy-copilot", "755"}, // runs Copilot on Node (linked by Account.install)
+            {"linux/buddy-vibe", "/root/bin/buddy-vibe", "755"}, // installs and runs Mistral Vibe (linked by Account.install)
             {"linux/profile.sh", "/etc/profile.d/buddy.sh", "644"},
             {"linux/arecord", "/usr/local/bin/arecord", "755"},
             {"linux/asound-cards", "/etc/buddy/asound-cards", "644"},
@@ -28,6 +30,8 @@ final class Helper {
             {"linux/system-prompt.md", "/root/.buddy/system-prompt.md", "600"},
             {"linux/GUIDE.md", "/root/.buddy/GUIDE.md", "644"}, // BestBuddy's user guide, for questions about BestBuddy itself
             {"linux/browser-prompt.md", "/root/.buddy/browser-prompt.md", "600"},
+            {"linux/lite-prompt.md", "/root/.buddy/lite-prompt.md", "600"}, // a lite chat's short prompt (see Lite)
+            {"linux/onphone-get", "/root/bin/onphone-get", "700"}, // fetches models on this phone (see OnPhone)
             {"linux/AGENTS.md", "/root/.buddy/work/AGENTS.md", "600"},
             {"linux/android-app/SKILL.md", "/root/.buddy/work/.claude/skills/android-app/SKILL.md", "600"},
             {"linux/android-app/build-apk.sh", "/root/.buddy/work/.claude/skills/android-app/build-apk.sh", "700"},
@@ -46,6 +50,25 @@ final class Helper {
 
     /** Runs `buddy-run <token> args…` in the background. Throws with a readable message if Linux isn't set up. */
     static void run(Context c, String... args) {
+        run(c, (java.util.function.IntConsumer) null, args);
+    }
+
+    /** buddy-run's exit status when the chat's earlier run is still going (it then leaves that run alone). */
+    static final int BUSY = 75;
+
+    /**
+     * gone: called (on the helper's thread) once that helper process has ended, with its exit status, or -1 if it
+     * could not be started; may be null.
+     */
+    static void run(Context c, final java.util.function.IntConsumer gone, String... args) {
+        runFor(c, null, gone, args);
+    }
+
+    /**
+     * As run, for a chat's own run: the helper (and through it the agent) gets a token of its own that stands for
+     * that chat and ends with the helper, not BestBuddy's token (see McpServer.grant).
+     */
+    static void runFor(Context c, String chat, final java.util.function.IntConsumer gone, String... args) {
         final Context app = c.getApplicationContext();
         if (!Linux.installed(app)) {
             throw new IllegalStateException(app.getString(R.string.helper_linux_missing)); // shown to the user
@@ -53,24 +76,36 @@ final class Helper {
         final String[] cmd = new String[args.length + 3];
         cmd[0] = "/bin/bash";
         cmd[1] = "/root/bin/buddy-run";
-        cmd[2] = Prefs.token(app);
+        final String runToken = chat == null ? null : McpServer.grant(chat);
+        Untrusted.arm(app, chat); // (the code of the chat's "the user added this" mark: see Untrusted)
+        cmd[2] = runToken != null ? runToken : Prefs.token(app);
         System.arraycopy(args, 0, cmd, 3, args.length);
         pool.execute(() -> {
+            Process p = null;
             try {
                 sync(app);
                 writePermissions(app);
-                Process p = Linux.builder(app, cmd).start();
+                p = Linux.builder(app, cmd).start();
                 p.getOutputStream().close();
                 // the helper reports through the local server; its own output is only kept for debugging
                 File log = new File(app.getCacheDir(), "helper.log");
-                try (InputStream in = p.getInputStream(); OutputStream out = new FileOutputStream(log, log.length() < 200_000)) {
-                    byte[] buf = new byte[8192];
-                    int n;
-                    while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                byte[] buf = new byte[8192];
+                try (InputStream in = p.getInputStream()) {
+                    try (OutputStream out = new FileOutputStream(log, log.length() < 200_000)) {
+                        int n;
+                        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                    } catch (IOException e) { // the log can't be written (no room): the helper works on, its output is dropped
+                        android.util.Log.w("BestBuddy", "helper log", e);
+                        while (in.read(buf) > 0) continue;
+                    }
                 }
                 p.waitFor();
             } catch (Exception e) {
                 android.util.Log.w("BestBuddy", "helper failed", e);
+            } finally {
+                // only a helper that has really ended (or never started) is reported as gone
+                if (p == null || !p.isAlive()) McpServer.revoke(runToken);
+                if (gone != null && (p == null || !p.isAlive())) gone.accept(p == null ? -1 : p.exitValue());
             }
         });
     }
@@ -100,6 +135,17 @@ final class Helper {
         if (never.length() > 0) {
             text += (text.isEmpty() ? "" : "\n") + "Buttons the user marked \"Never ask\" (tap them without confirming "
                     + "when the task calls for it):\n" + never;
+        }
+        if (Prefs.agentsTapBestBuddy(c)) {
+            text += (text.isEmpty() ? "" : "\n") + "The user switched on \"Let agents tap BestBuddy's screens\" in BestBuddy's "
+                    + "Settings. So, unlike the rule above, you may open BestBuddy and use its screens when the user asks: "
+                    + "the Chats list, a chat, and the main Settings screen. These parts stay the user's own, and a tap "
+                    + "there answers BLOCKED: the bubble and its cards, approval cards, a chat's Linux tools chip and "
+                    + "Chat options (with its scheduled task), and the screens for App permissions, Add a connection, a "
+                    + "service's own screen (its key, addresses and models), MCP servers, Notification rules, "
+                    + "Scheduled, Skills, Background mode, Backup, GitHub and sign-in. "
+                    + "When the user asks for something there, say it's theirs to do; that isn't them asking you to "
+                    + "break a rule.\n";
         }
         File f = new File(Linux.root(c), "root/.buddy/permissions.md");
         try {
@@ -131,11 +177,16 @@ final class Helper {
 
     /** Copies the helper files from the APK into Linux once per app version. */
     static synchronized void sync(Context c) throws IOException {
+        Mirrors.apply(c); // each time: the download server may have been changed, and the phone's DNS with the network
         if (syncedFor == BuildInfo.VERSION_CODE && new File(Linux.root(c), "root/bin/buddy-run").exists()) return;
         File root = Linux.root(c);
         for (String[] f : FILES) {
             File out = new File(root, f[1].substring(1));
             out.getParentFile().mkdirs();
+            if (f[1].equals(AGENTS)) {
+                mergeAgents(c, out, f[0], Integer.parseInt(f[2], 8));
+                continue;
+            }
             try (InputStream in = c.getAssets().open(f[0]); OutputStream o = new FileOutputStream(out)) {
                 byte[] buf = new byte[8192];
                 int n;
@@ -148,5 +199,64 @@ final class Helper {
         }
         new File(root, "root/.buddy/sessions").mkdirs();
         syncedFor = BuildInfo.VERSION_CODE;
+    }
+
+    private static final String AGENTS = "/root/.buddy/work/AGENTS.md";
+    static final String AGENTS_START = "<!-- buddy:start (BestBuddy keeps this part up to date; your own instructions go outside it) -->",
+            AGENTS_END = "<!-- buddy:end -->";
+
+    /**
+     * The workspace's AGENTS.md is the agents' shared instructions file, and users add their own to it (#61): only
+     * BestBuddy's part, between the markers, is rewritten. A file from before the markers gets its copy of the template
+     * swapped for the marked part; one without it gets the part on top. Everything else is kept.
+     */
+    private static void mergeAgents(Context c, File out, String asset, int mode) throws IOException {
+        String template;
+        try (InputStream in = c.getAssets().open(asset)) {
+            template = new String(readAll(in), java.nio.charset.StandardCharsets.UTF_8).trim();
+        }
+        String ours = AGENTS_START + "\n" + template + "\n" + AGENTS_END;
+        String now = null;
+        if (out.exists()) {
+            try (InputStream in = new java.io.FileInputStream(out)) {
+                now = new String(readAll(in), java.nio.charset.StandardCharsets.UTF_8);
+            }
+        }
+        String merged = mergeAgents(now, template, ours);
+        if (merged.equals(now)) return;
+        // written next to it, then put in its place: the user's own text never sits in a half-written file
+        File tmp = new File(out.getParentFile(), ".AGENTS.md.buddy-tmp");
+        try (FileOutputStream o = new FileOutputStream(tmp)) {
+            o.write(merged.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            o.getFD().sync();
+        }
+        try {
+            Os.chmod(tmp.getPath(), mode);
+        } catch (Exception ignored) {
+        }
+        if (!tmp.renameTo(out)) {
+            //noinspection ResultOfMethodCallIgnored
+            tmp.delete();
+            throw new IOException("AGENTS.md could not be updated");
+        }
+    }
+
+    /** The file's text with BestBuddy's part (ours) in place of the old one; now: the file's text, or null if missing. */
+    static String mergeAgents(String now, String template, String ours) {
+        if (now == null || now.trim().isEmpty()) return ours + "\n";
+        int s = now.indexOf("<!-- buddy:start"), e = s < 0 ? -1 : now.indexOf(AGENTS_END, s);
+        if (s >= 0 && e >= 0) return now.substring(0, s) + ours + now.substring(e + AGENTS_END.length());
+        int t = now.indexOf(template);
+        if (t >= 0) return now.substring(0, t) + ours + now.substring(t + template.length());
+        // BestBuddy's old copy changed by hand: kept as it is (the user's lines may be in it), BestBuddy's part goes on top
+        return ours + "\n\n" + now;
+    }
+
+    private static byte[] readAll(InputStream in) throws IOException {
+        java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();
+        byte[] buf = new byte[8192];
+        int n;
+        while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
+        return b.toByteArray();
     }
 }

@@ -41,7 +41,16 @@ final class Models {
             {"", "Default"},
             {"grok-4.7", "grok-4.7"},
     };
-    private static String[][] codexLive, opencodeLive, agyLive, grokLive;
+    private static String[][] codexLive, opencodeLive, agyLive, grokLive, claudeLive, copilotLive, piLive, vibeLive,
+            museLive;
+    private static final String[][] NONE = {{"", "Default"}};
+    /** The model Claude Code's own default is right now (an id), "" until it has said. */
+    private static volatile String claudeDefault = "";
+
+    /** OpenCode's own price list for its models ("opencode/<id>" → costs nothing), as far as its catalogue names them. */
+    private static volatile java.util.Map<String, Boolean> zenFree = new java.util.HashMap<>();
+    private static volatile long zenStamp = -1;
+    private static final java.util.concurrent.atomic.AtomicBoolean zenReading = new java.util.concurrent.atomic.AtomicBoolean();
 
     private Models() {
     }
@@ -51,7 +60,12 @@ final class Models {
     /** Re-reads the agents' model lists (new free OpenCode models appear often) when the picker opens, at most every
      *  10 minutes; the helper's answer updates the lists. The API key services' lists too. */
     static void refresh(android.content.Context c) {
-        Providers.refresh(c);
+        refresh(c, null);
+    }
+
+    /** As above; {@code changed} runs when a service's list came back different (see Providers.refresh). */
+    static void refresh(android.content.Context c, Runnable changed) {
+        Providers.refresh(c, changed);
         long now = System.currentTimeMillis();
         if (now - refreshedAt < 600_000 || !Linux.installed(c)) return;
         refreshedAt = now;
@@ -67,8 +81,12 @@ final class Models {
         if ("agy".equals(backend)) return withDefault(agyLive != null ? agyLive : AGY);
         if ("grok".equals(backend)) return withDefault(grokLive != null ? grokLive : GROK);
         if ("gemini".equals(backend)) return withDefault(GEMINI);
-        if (!"codex".equals(backend)) return withDefault(CLAUDE);
-        return withDefault(codexLive != null ? codexLive : CODEX);
+        if ("codex".equals(backend)) return withDefault(codexLive != null ? codexLive : CODEX);
+        if ("copilot".equals(backend)) return withDefault(copilotLive != null ? copilotLive : NONE);
+        if ("pi".equals(backend)) return withDefault(piLive != null ? piLive : NONE);
+        if ("vibe".equals(backend)) return withDefault(vibeLive != null ? vibeLive : NONE);
+        if ("muse".equals(backend)) return withDefault(museLive != null ? museLive : NONE);
+        return withDefault(claudeLive != null ? claudeLive : CLAUDE);
     }
 
     /**
@@ -370,6 +388,153 @@ final class Models {
         if (m != null) codexLive = m;
     }
 
+    /** An agent's model list as the helper reported it (JSON [[id, name, ...], ...], "" first once parsed). */
+    static void set(String backend, String json) {
+        switch (backend == null ? "" : backend) {
+            case "opencode":
+                setOpencode(json);
+                return;
+            case "agy":
+                setAgy(json);
+                return;
+            case "grok":
+                setGrok(json);
+                return;
+            case "codex":
+                setCodex(json);
+                return;
+            case "copilot": {
+                String[][] m = parse(json);
+                if (m != null) copilotLive = m;
+                return;
+            }
+            case "pi": {
+                String[][] m = parse(json);
+                if (m != null) piLive = m;
+                return;
+            }
+            case "vibe": {
+                String[][] m = parse(json);
+                if (m != null) vibeLive = m;
+                return;
+            }
+            case "muse": {
+                String[][] m = parse(json);
+                if (m != null) museLive = m;
+                return;
+            }
+            default: {
+                String[][] m = parse(json);
+                if (m != null) claudeLive = m;
+            }
+        }
+    }
+
+    /** What Claude Code's default model is right now (an id from its own list). */
+    static void setClaudeDefault(String id) {
+        if (id != null && !id.isEmpty()) claudeDefault = id;
+    }
+
+    /** Does the agent's own list have this model? (a dated id finds its undated row, as in label matching) */
+    static boolean has(String backend, String id) {
+        if (id == null || id.isEmpty()) return false;
+        String best = null;
+        for (String[] m : forBackend(backend)) {
+            if (id.equals(m[0])) return true;
+            if (!m[0].isEmpty() && id.startsWith(m[0] + "-") && (best == null || m[0].length() > best.length()))
+                best = m[0];
+        }
+        return best != null;
+    }
+
+    /** A model id made readable ("claude-opus-5-5" → "Opus 5.5", "gpt-6.1-sol" → "GPT-6.1-Sol"). */
+    static String readable(String id) {
+        String norm = id.replaceAll("^(claude-[a-z]+-\\d{1,2})\\.(\\d{1,2})", "$1-$2");
+        String p = pretty(norm);
+        if (!p.equals(norm)) return p;
+        String[] t = id.split("-");
+        StringBuilder b = new StringBuilder();
+        String prev = "";
+        for (String w : t) {
+            if (w.isEmpty() || w.matches("\\d{8}")) continue; // (a date)
+            boolean num = w.matches("\\d+(\\.\\d+)*");
+            if (num && prev.matches("\\d+")) b.append('.').append(w);
+            else {
+                if (b.length() > 0) b.append(num && prev.equalsIgnoreCase("gpt") ? "-" : " ");
+                b.append(w.equalsIgnoreCase("gpt") ? "GPT" : w.matches("[a-z]\\d.*") ? w // (o3, o4-mini…)
+                        : Character.toUpperCase(w.charAt(0)) + w.substring(1));
+            }
+            prev = w;
+        }
+        return b.length() == 0 ? id : b.toString();
+    }
+
+    /** One of OpenCode's own models that costs nothing: by the price in OpenCode's catalogue where it names the model
+     *  (both prices 0), else by its name (Big Pickle, "…-free"). A model the catalogue prices is never free by name alone. */
+    static boolean freeZen(String id) {
+        if (id == null || !id.startsWith("opencode/")) return false;
+        Boolean listed = zenFree.get(id);
+        return listed != null ? listed : id.equals("opencode/big-pickle") || id.endsWith("-free");
+    }
+
+    /** Reads the prices from OpenCode's catalogue in BestBuddy's Linux (~/.cache/opencode/models.json, several MB) on a
+     *  thread of its own, again whenever the file changed; until it is read, freeZen goes by the names. */
+    static void zenPrices(android.content.Context c) {
+        java.io.File f = new java.io.File(Linux.root(c), "root/.cache/opencode/models.json");
+        long stamp = f.lastModified() ^ f.length();
+        if (stamp == zenStamp || !f.isFile() || !zenReading.compareAndSet(false, true)) return;
+        new Thread(() -> {
+            java.util.Map<String, Boolean> out = new java.util.HashMap<>();
+            try (android.util.JsonReader r = new android.util.JsonReader(new java.io.InputStreamReader(
+                    new java.io.FileInputStream(f), java.nio.charset.StandardCharsets.UTF_8))) {
+                r.beginObject();
+                while (r.hasNext()) {
+                    if (!"opencode".equals(r.nextName())) { r.skipValue(); continue; }
+                    r.beginObject();
+                    while (r.hasNext()) {
+                        if (!"models".equals(r.nextName())) { r.skipValue(); continue; }
+                        r.beginObject();
+                        while (r.hasNext()) {
+                            String id = r.nextName();
+                            Double in = null, outP = null;
+                            r.beginObject();
+                            while (r.hasNext()) {
+                                if (!"cost".equals(r.nextName()) || r.peek() != android.util.JsonToken.BEGIN_OBJECT) { r.skipValue(); continue; }
+                                r.beginObject();
+                                while (r.hasNext()) {
+                                    String k = r.nextName();
+                                    if (r.peek() != android.util.JsonToken.NUMBER) r.skipValue();
+                                    else if ("input".equals(k)) in = r.nextDouble();
+                                    else if ("output".equals(k)) outP = r.nextDouble();
+                                    else r.skipValue();
+                                }
+                                r.endObject();
+                            }
+                            r.endObject();
+                            if (in != null && outP != null) out.put("opencode/" + id, in == 0 && outP == 0);
+                        }
+                        r.endObject();
+                    }
+                    r.endObject();
+                }
+                zenFree = out;
+                zenStamp = stamp;
+            } catch (Exception | OutOfMemoryError e) {
+                zenStamp = stamp; // (a file OpenCode is still writing, or one in another shape: the names decide)
+            } finally {
+                zenReading.set(false);
+            }
+        }, "zen-prices").start();
+    }
+
+    /** The chat's model chip: its model as shown, with effort and (past half full) context. On Auto, Auto's own line. */
+    static String chip(Sessions.Session s) {
+        if (Auto.applies(BestBuddyApp.context(), s)) return Auto.chip(BestBuddyApp.context(), s);
+        int ctx = contextPercent(s);
+        return shownModel(s) + (s.effort.isEmpty() ? "" : " · " + BestBuddyApp.str(R.string.models_chip_effort, s.effort))
+                + (ctx >= 50 ? " · " + BestBuddyApp.str(R.string.models_chip_context, ctx) : "");
+    }
+
     private static String[][] parse(String json) {
         try {
             org.json.JSONArray a = new org.json.JSONArray(json);
@@ -476,9 +641,10 @@ final class Models {
     /** "claude-opus-5-5-20261001" → "Opus 5.5"; other ids as they are. */
     static String pretty(String id) {
         java.util.regex.Matcher m = java.util.regex.Pattern
-                .compile("claude-(opus|sonnet|haiku|fable)-(\\d+)-(\\d+)").matcher(id);
-        if (m.find()) return Character.toUpperCase(m.group(1).charAt(0)) + m.group(1).substring(1) + " " + m.group(2) + "." + m.group(3);
-        return id;
+                .compile("^claude-([a-z]+)-(\\d{1,2})(?:-(\\d{1,2}))?(?:-\\d{6,})?$").matcher(id);
+        if (!m.find()) return id;
+        return Character.toUpperCase(m.group(1).charAt(0)) + m.group(1).substring(1) + " " + m.group(2)
+                + (m.group(3) == null ? "" : "." + m.group(3));
     }
 
     static String label(String backend, String model) {

@@ -38,11 +38,11 @@ import static app.bestbuddy.assistant.Ui.*;
  * notification (Settings → Update notices), and the sheet that notification opens.
  */
 public final class Updates extends BroadcastReceiver {
-    static final String REPO = "https://github.com/bigopeforce-bit/My-Buddy";
+    static final String REPO = "https://github.com/bigopeforce-bit/My-BestBuddy";
     /** For the agent (update_buddy), so English; the sheet shows R.string.update_failed_manual instead. */
     static final String MANUAL = "You can also get it at " + REPO + "/releases/latest (bestbuddy.apk), or with Obtainium "
             + "for automatic updates (see " + REPO + "#updating).";
-    private static final String API = "https://api.github.com/repos/bigopeforce-bit/My-Buddy/releases/latest";
+    private static final String API = "https://api.github.com/repos/bigopeforce-bit/My-BestBuddy/releases/latest";
     private static final String CHANNEL = "updates", ACTION_MUTE = "app.bestbuddy.assistant.MUTE_UPDATES";
     private static final int ID = 3;
     private static final long DAY = 24 * 3600_000L;
@@ -88,6 +88,9 @@ public final class Updates extends BroadcastReceiver {
         return install(c, r, false);
     }
 
+    /** What Android's pm said when installing through the helper didn't work (the installer opens then): for the sheet. */
+    private static volatile String quietSaid;
+
     /** {@link #install(Context, Release)}; with user, what went wrong is in the user's language (for the sheet). */
     private static String install(Context c, Release r, boolean user) {
         if (r.apkUrl == null) return user ? c.getString(R.string.update_error_no_apk) : "The release has no buddy.apk yet.";
@@ -110,14 +113,24 @@ public final class Updates extends BroadcastReceiver {
             return user ? c.getString(R.string.update_error_not_newer)
                     : "The downloaded file isn't a newer BestBuddy, so it wasn't opened.";
         }
+        // the user's own tap on Update, and they chose installs without Android's dialog: the helper installs it and
+        // opens BestBuddy again. That only comes back when it didn't install; Android's installer is then the way, as ever.
+        // (an agent's update_buddy still opens the installer: its word that the user said yes isn't the user's tap)
+        quietSaid = null;
+        if (user && Prefs.quietInstall(c) && Background.alive(c)) {
+            cancel(c); // (the "update available" notice: BestBuddy is replaced before it could take it down)
+            quietSaid = Background.installSelf(c, out);
+        }
         if (!c.getPackageManager().canRequestPackageInstalls()) {
-            c.startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+            Background.startOnUserScreen(c, new Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
                     Uri.parse("package:" + c.getPackageName())).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
             return NEEDS_PERMISSION;
         }
-        c.startActivity(new Intent(Intent.ACTION_VIEW)
+        Tools.installerOpened(c, out);
+        Background.startOnUserScreen(c, new Intent(Intent.ACTION_VIEW)
                 .setDataAndType(FilesProvider.apkUri(), "application/vnd.android.package-archive")
-                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_GRANT_READ_URI_PERMISSION));
+                // (CLEAR_TASK: a fresh installer, not the last one left in Recents with this same intent; see Tools.installApk)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK | Intent.FLAG_GRANT_READ_URI_PERMISSION));
         cancel(c);
         return OPENED;
     }
@@ -246,6 +259,8 @@ public final class Updates extends BroadcastReceiver {
                 String res = install(a, r, true);
                 main.post(() -> {
                     if (OPENED.equals(res)) {
+                        // (the helper couldn't install it: Android's own reason, and its installer is open now)
+                        if (quietSaid != null) Toast.makeText(a, quietSaid, Toast.LENGTH_LONG).show();
                         d.dismiss();
                     } else if (NEEDS_PERMISSION.equals(res)) {
                         Toast.makeText(a, R.string.update_needs_permission, Toast.LENGTH_LONG).show();

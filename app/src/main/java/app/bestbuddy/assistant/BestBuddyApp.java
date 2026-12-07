@@ -11,6 +11,10 @@ public class BestBuddyApp extends Application {
     public void onCreate() {
         super.onCreate();
         ctx = this;
+        // BestBuddy starts (opened, or woken by the phone after a restart or an update): its accessibility service, if
+        // Android dropped it and BestBuddy may put it back
+        BestBuddyService.restoreAccess(this);
+        HomeShortcuts.routinesChanged(this); // routine buttons on the home screen: those of deleted routines greyed out
     }
 
     static Context context() {

@@ -122,6 +122,7 @@ final class Theme {
                     : "glass".equals(surface) ? 0xFFA8B9CE
                     : "cyberpunk".equals(surface) ? 0xFFB9A6D9
                     : "dynamic".equals(surface) ? systemColor(c, "system_neutral2_200", 0xFF93A2B8) : 0xFF93A2B8;
+            Ui.TEXT2 = blend(Ui.TEXT, Ui.MUTED, 0.45f); // secondary text, between TEXT and MUTED on every surface
             Ui.OK = 0xFF35C98A;
             Ui.ERR = 0xFFF0736F;
             Ui.USER = blend(accent, Ui.BG, 0.24f);
@@ -145,6 +146,7 @@ final class Theme {
                     : "glass".equals(surface) ? 0xFF60758F : "cyberpunk".equals(surface) ? 0xFF76638F
                     : "dynamic".equals(surface) && Build.VERSION.SDK_INT >= 31
                     ? systemColor(c, "system_neutral2_700", 0xFF5F6F86) : 0xFF5F6F86;
+            Ui.TEXT2 = blend(Ui.TEXT, Ui.MUTED, 0.45f); // secondary text, between TEXT and MUTED on every surface
             Ui.OK = 0xFF12A66A;
             Ui.ERR = 0xFFD93A3F;
             Ui.USER = blend(accent, Ui.CARD, 0.16f);
@@ -188,7 +190,7 @@ final class Theme {
         load(a);
         Window w = a.getWindow();
         w.setStatusBarColor(Ui.BG);
-        w.setNavigationBarColor(Ui.NAV);
+        w.setNavigationBarColor(Ui.BG); // the nav floats as a pill on BG
         int flags = w.getDecorView().getSystemUiVisibility();
         if (Ui.DARK) {
             flags &= ~(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);

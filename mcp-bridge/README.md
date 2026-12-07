@@ -1,18 +1,20 @@
 # BestBuddy phone bridge (stdio)
 
-**This needs the free BestBuddy app on your Android phone: [download the APK](https://github.com/ghorbelhamdi/buddy-android/releases/latest/download/buddy.apk) or see [BestBuddy on GitHub](https://github.com/ghorbelhamdi/buddy-android).** BestBuddy lets AI agents read your screen, tap and type, and asks before anything risky. No root, no adb, no PC.
+**This needs the free BestBuddy app on your Android phone: [download the APK](https://github.com/ghorbelhamdi/buddy-android/releases/latest/download/buddy.apk) or see [BestBuddy on GitHub](https://github.com/ghorbelhamdi/buddy-android).** BestBuddy lets AI agents read your screen, tap and type, and asks before anything risky. No root, no adb.
 
-BestBuddy's phone tools (read the screen, tap, type, scroll, open apps, screenshots, notifications, the background browser…) are a local MCP server inside the BestBuddy app on your Android phone: `http://127.0.0.1:8765/mcp`. Most agents connect to it directly; BestBuddy's **Settings → Phone tools in your own sessions** gives the command for Claude Code, Codex, OpenCode, Antigravity and Grok.
+BestBuddy's phone tools (read the screen, tap, type, scroll, open apps, screenshots, notifications, the background browser…) are an MCP server inside the BestBuddy app on your Android phone. This bridge speaks MCP over stdio and passes every request on to BestBuddy, for any MCP client that starts servers as a command. It has no dependencies (Node 18+).
 
-This bridge is for MCP clients that can only start a server as a command. It speaks MCP over stdio and passes every request on to BestBuddy. It has no dependencies (Node 18+).
+## From a computer (over Tailscale)
+
+With the phone and the computer on the same tailnet, switch on **Settings → Phone tools in your own sessions → Phone tools on Tailscale** in BestBuddy. It shows the phone's address. Then:
 
 ```bash
-BUDDY_TOKEN=<token from BestBuddy's Settings> npx -y buddy-phone-bridge
+claude mcp add -s user phone -e BUDDY_URL=http://<phone's Tailscale address>:8765 -- npx -y buddy-phone-bridge
 ```
 
-Or from a copy of this folder: `BUDDY_TOKEN=<token> node bridge.mjs`.
+On Windows (not WSL), Claude Code starts npx through cmd: `... -- cmd /c npx -y buddy-phone-bridge`.
 
-MCP client config:
+Or in any MCP client's config:
 
 ```json
 {
@@ -20,15 +22,27 @@ MCP client config:
     "phone": {
       "command": "npx",
       "args": ["-y", "buddy-phone-bridge"],
-      "env": { "BUDDY_TOKEN": "<token from BestBuddy's Settings>" }
+      "env": { "BUDDY_URL": "http://<phone's Tailscale address>:8765" }
     }
   }
 }
 ```
 
-- `BUDDY_TOKEN`: the token BestBuddy shows (with or without `Bearer `).
-- `BUDDY_URL`: BestBuddy's address, if not `http://127.0.0.1:8765/mcp`.
+The first time the agent uses a phone tool, the phone asks you to pair this computer, on a card that names it and its Tailscale address. Approve it and the bridge keeps the key it gets in your settings folder (`~/.config/buddy-phone-bridge/keys.json`, or `%APPDATA%\buddy-phone-bridge\keys.json` on Windows), so later starts need no card. Remove the computer in BestBuddy's Settings and its key stops working: the next call asks to pair again.
 
-Run it on the phone itself (Termux, for example): BestBuddy only listens on `127.0.0.1`. When BestBuddy can't be reached, the bridge still lists the tools (from `tools.json`, a copy of BestBuddy's list) and each call says why it couldn't run; that's also what happens in the Dockerfile's container, which has no phone.
+## On the phone itself (Termux)
+
+```bash
+BUDDY_TOKEN=<token from BestBuddy's Settings> npx -y buddy-phone-bridge
+```
+
+Most agents on the phone connect to `http://127.0.0.1:8765/mcp` directly instead: BestBuddy's Settings give the command for Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot and Pi.
+
+## Settings
+
+- `BUDDY_URL`: BestBuddy's address, `http://127.0.0.1:8765` if not set (with or without `/mcp`).
+- `BUDDY_TOKEN`: a token to use instead of pairing (with or without `Bearer `).
+
+When BestBuddy can't be reached, the bridge still lists the tools (from `tools.json`, a copy of BestBuddy's list) and each call says why it couldn't run; that's also what happens in the Dockerfile's container, which has no phone.
 
 BestBuddy is an independent project, not made by or affiliated with Anthropic, OpenAI, Google or xAI.

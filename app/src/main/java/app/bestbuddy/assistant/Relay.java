@@ -12,7 +12,7 @@ import java.util.Locale;
 import java.util.Map;
 
 /**
- * An agent's requests to another service's API with an API key saved in BestBuddy (Settings → API keys): the agent is
+ * An agent's requests to a service saved in BestBuddy (Settings → Agents and models), with its API key: the agent is
  * pointed at http://127.0.0.1:8765/llm/&lt;service&gt;/a/… (its Anthropic-style address) or …/o/… (its OpenAI-style one),
  * with BestBuddy's per-install token, and this sends each request on with the real key, streaming the reply back. The key
  * stays in BestBuddy's encrypted storage (Secrets) and never enters BestBuddy's Linux, so no agent, command or page it reads
@@ -34,7 +34,7 @@ final class Relay {
     }
 
     /** Anthropic's own API takes the key as x-api-key; other services (and OpenAI) as a bearer token. */
-    private static boolean xApiKey(boolean anthropic, String base) {
+    static boolean xApiKey(boolean anthropic, String base) {
         return anthropic && "api.anthropic.com".equals(Uri.parse(base).getHost());
     }
 
@@ -60,8 +60,9 @@ final class Relay {
     }
 
     /**
-     * The service's models, straight from the app (the key is here): [{id, name, window, efforts}], window the context
-     * size in tokens (0 if not said), efforts the reasoning levels it lists. Services keep the list in different places
+     * The service's models, straight from the app (the key is here): [{id, name, window, efforts, image}], window the
+     * context size in tokens (0 if not said), efforts the reasoning levels it lists, image when it says the model takes
+     * pictures. Services keep the list in different places
      * (DeepSeek's Anthropic-style address has none, its main one has), so the usual ones are tried in turn. Throws with
      * the service's own error when none answers.
      */
@@ -89,13 +90,52 @@ final class Relay {
                     continue;
                 }
                 org.json.JSONArray list = parseModels(body);
-                if (list.length() > 0) return list;
+                if (list.length() > 0) {
+                    runningContext(list, origin, anthropic, key, b);
+                    return list;
+                }
             } catch (org.json.JSONException ignored) { // not a model list
             } finally {
                 con.disconnect();
             }
         }
         throw new Exception(error != null ? error : BestBuddyApp.str(R.string.signin_api_models_none));
+    }
+
+    /**
+     * A llama.cpp server's model list has no context size BestBuddy reads (it names the one the model was trained with,
+     * not the one the server runs it with, which is what counts and is often much smaller). The server says the
+     * running one at /props. Without a size the agent can't tell when a chat is about to overrun the server and has
+     * to be shortened. Asked only of the user's own server (this phone or their network), and only for models whose
+     * size the list left out; if the server has no /props or it says nothing, the list stays as it is.
+     */
+    private static void runningContext(org.json.JSONArray list, String origin, boolean anthropic, String key, String b) {
+        if (!Providers.isLocal(origin)) return;
+        boolean unknown = false;
+        for (int i = 0; i < list.length(); i++) unknown |= list.optJSONObject(i).optLong("window") <= 0;
+        if (!unknown) return;
+        HttpURLConnection con = null;
+        try {
+            con = (HttpURLConnection) new URL(origin + "/props").openConnection();
+            con.setConnectTimeout(3_000);
+            con.setReadTimeout(5_000);
+            con.setInstanceFollowRedirects(false);
+            // (the key, as for the list: a server started with one may ask for it here too)
+            if (xApiKey(anthropic, b)) con.setRequestProperty("x-api-key", key);
+            else if (!key.isEmpty()) con.setRequestProperty("Authorization", "Bearer " + key);
+            if (con.getResponseCode() != 200) return;
+            org.json.JSONObject settings = new org.json.JSONObject(read(con.getInputStream()))
+                    .optJSONObject("default_generation_settings");
+            long window = settings == null ? 0 : settings.optLong("n_ctx", 0);
+            if (window <= 0) return;
+            for (int i = 0; i < list.length(); i++) {
+                org.json.JSONObject m = list.optJSONObject(i);
+                if (m.optLong("window") <= 0) m.put("window", window);
+            }
+        } catch (Exception ignored) { // not a llama.cpp server
+        } finally {
+            if (con != null) con.disconnect();
+        }
     }
 
     /** What a test request to a service's API found: it answered, it has no such API, or no clear answer. */
@@ -173,7 +213,7 @@ final class Relay {
     }
 
     /** The error a service's JSON answer states, "" if it isn't one: a web page's words about models mean nothing. */
-    private static String errorText(String body) {
+    static String errorText(String body) {
         try {
             org.json.JSONObject o = new org.json.JSONObject(body.trim());
             org.json.JSONObject e = o.optJSONObject("error");
@@ -234,47 +274,101 @@ final class Relay {
             }
             org.json.JSONObject effort = m.optJSONObject("effort");
             org.json.JSONArray levels = effort == null ? null : effort.optJSONArray("supported_levels");
-            out.put(new org.json.JSONObject().put("id", id).put("name", name.isEmpty() ? id : name).put("window", window)
-                    .put("free", free)
-                    .put("efforts", levels == null ? new org.json.JSONArray() : levels));
+            org.json.JSONObject o = new org.json.JSONObject().put("id", id).put("name", name.isEmpty() ? id : name)
+                    .put("window", window).put("free", free)
+                    .put("efforts", levels == null ? new org.json.JSONArray() : levels);
+            // what it takes in, where the service says (OpenRouter: architecture.input_modalities)
+            org.json.JSONObject arch = m.optJSONObject("architecture");
+            org.json.JSONArray takes = arch == null ? null : arch.optJSONArray("input_modalities");
+            for (int j = 0; takes != null && j < takes.length(); j++) if ("image".equals(takes.optString(j))) o.put("image", true);
+            out.put(o);
         }
         return out;
+    }
+
+    /**
+     * Does the relay change this request's body (see handle)? Then it needs all of it in memory; any other request's
+     * body goes on to the service as it comes in, whatever its size.
+     */
+    static boolean rewrites(String rawPath) {
+        String[] parts = rawPath.substring(PATH.length()).split("/", 3);
+        Providers.P p = parts.length >= 2 ? Providers.find(parts[0]) : null;
+        if (p == null || !"o".equals(parts[1])) return false;
+        // a model on this phone: which one the engine runs comes from the chat (or, for no chat, the request itself)
+        if (OnPhone.ID.equals(p.id)) return McpServer.CALLER_CHAT.get() == null;
+        return parts.length == 3 && ("/" + parts[2]).startsWith("/responses") && !isOpenAi(p.openai);
     }
 
     /** rawPath: /llm/deepseek/a/v1/messages?beta=true. Already checked to carry BestBuddy's token. */
     static void handle(Context c, String method, String rawPath, Map<String, String> headers, byte[] body,
                        OutputStream out) throws Exception {
+        handle(c, method, rawPath, headers, body, null, body.length, out);
+    }
+
+    /** As above; with body null, the request's body (length bytes) is still to be read, and goes on as it comes. */
+    static void handle(Context c, String method, String rawPath, Map<String, String> headers, byte[] body,
+                       InputStream from, long length, OutputStream out) throws Exception {
+        String[] ps = rawPath.substring(PATH.length()).split("/", 3);
+        if (!OnPhone.ID.equals(ps[0])) {
+            handle0(c, method, rawPath, headers, body, from, length, out);
+            return;
+        }
+        try { // a model on this phone counts as answering from OnPhone.ensure until here: not stopped as idle meanwhile
+            handle0(c, method, rawPath, headers, body, from, length, out);
+        } finally {
+            OnPhone.endIfBegun();
+        }
+    }
+
+    private static void handle0(Context c, String method, String rawPath, Map<String, String> headers, byte[] body,
+                                InputStream from, long length, OutputStream out) throws Exception {
         String[] parts = rawPath.substring(PATH.length()).split("/", 3);
         Providers.P p = parts.length >= 2 ? Providers.find(parts[0]) : null;
         boolean anthropic = parts.length >= 2 && "a".equals(parts[1]);
         String base = p == null ? "" : anthropic ? p.anthropic : "o".equals(parts[1]) ? p.openai : "";
         String key = p == null ? null : Secrets.get(c, Providers.secretName(p.id));
+        if (p != null && p.off) { // the user switched this service off (on its screen): nothing goes to it
+            if (body == null) drain(from, length);
+            error(out, 403, "permission_error", p.name + " is switched off in BestBuddy. Switch it on in BestBuddy's Settings, "
+                    + "under Agents and models, or pick another model for this chat.");
+            return;
+        }
         boolean keyless = p != null && Providers.keyless(base);
         String model = "";
         try {
-            if (body.length > 0) model = new org.json.JSONObject(new String(body, StandardCharsets.UTF_8)).optString("model", "");
+            if (body != null && body.length > 0) model = new org.json.JSONObject(new String(body, StandardCharsets.UTF_8)).optString("model", "");
         } catch (Exception ignored) {}
+        if (model.isEmpty() && p != null && OnPhone.ID.equals(p.id)) { // streamed in: the chat's own model (below starts it)
+            String chat = McpServer.CALLER_CHAT.get();
+            Sessions.Session ses = chat == null ? null : ChatHub.get(c).sessions.find(chat);
+            String ref = ses == null ? "" : Models.effective(ses);
+            if (OnPhone.ID.equals(Providers.idOf(ref))) model = Providers.model(ref);
+        }
         String route = parts.length == 3 ? parts[2].toLowerCase(Locale.ROOT) : "";
         // Provider inference APIs are POST-based. Guard every non-read request, not just the common chat routes:
         // otherwise legacy /completions or other POST endpoints could use a provider-side paid default model.
         boolean modelRequest = (!"GET".equalsIgnoreCase(method) && !"HEAD".equalsIgnoreCase(method))
                 || route.contains("chat/completions") || route.endsWith("responses") || route.endsWith("messages");
         if (modelRequest && model.isEmpty()) {
+            if (body == null) drain(from, length);
             error(out, 403, "BestBuddy requires an explicitly selected, verified free model for inference requests.");
             return;
         }
         if (!model.isEmpty() && (p == null || !Providers.freeModel(p, model))) {
+            if (body == null) drain(from, length);
             error(out, 403, "BestBuddy is in free-model-only mode. This model is not verified as free and was not sent.");
             return;
         }
 
         if (base.isEmpty()) {
+            if (body == null) drain(from, length);
             error(out, 400, "This provider does not expose the requested API.");
             return;
         }
         try {
             URL endpoint = new URL(base);
             if (!"https".equalsIgnoreCase(endpoint.getProtocol()) && !Providers.isLocal(base)) {
+                if (body == null) drain(from, length);
                 error(out, 403, "Unencrypted HTTP is permitted only for a local or private-network model server.");
                 return;
             }
@@ -283,15 +377,42 @@ final class Relay {
             return;
         }
         if (key == null && !keyless) {
+            if (body == null) drain(from, length);
             error(out, 401, "No API key saved in BestBuddy for this service. Add one in BestBuddy's Settings, under API keys.");
             return;
         }
         if (key == null) key = ""; // a service that needs no key (Kilo's free router)
         String rest = parts.length == 3 ? "/" + parts[2] : "";
+        if (OnPhone.ID.equals(p.id)) { // a model on this phone: BestBuddy runs it, started now if need be
+            String phoneModel = "";
+            String chat = McpServer.CALLER_CHAT.get();
+            Sessions.Session ses = chat == null ? null : ChatHub.get(c).sessions.find(chat);
+            String ref = ses == null ? "" : Models.effective(ses);
+            if (OnPhone.ID.equals(Providers.idOf(ref))) phoneModel = Providers.model(ref);
+            if (phoneModel.isEmpty()) phoneModel = model;
+            String err = phoneModel.isEmpty() // (the chat moved to another model meanwhile: the engine may be stopped)
+                    ? "This chat's model isn't one on this phone anymore. Send your message again."
+                    : OnPhone.ensure(c, phoneModel);
+            if (err != null) {
+                if (body == null) drain(from, length); // the caller reads the answer only once its request is through
+                error(out, 503, "api_error", err);
+                return;
+            }
+        }
+        // Codex sends MCP tools grouped as "namespace" tools, which only OpenAI's own API knows; other services
+        // drop them and the model never sees the phone tools. Those get them as plain tools, and calls back as Codex
+        // wants them (flat name \u2192 namespace + name).
+        Map<String, String[]> flat = null;
+        if (body != null && !anthropic && rest.startsWith("/responses") && !isOpenAi(base) && body.length > 0) {
+            flat = new java.util.HashMap<>();
+            byte[] b = flattenTools(body, flat);
+            if (flat.isEmpty()) flat = null;
+            else body = b;
+        }
         HttpURLConnection con = open(new URL(trim(base) + rest));
         con.setRequestMethod(method);
         con.setConnectTimeout(30_000);
-        con.setReadTimeout(10 * 60_000);
+        con.setReadTimeout((Providers.isLocal(base) ? 15 : 10) * 60_000); // a local model can read for long (ChatHub waits as long)
         con.setInstanceFollowRedirects(false);
         for (Map.Entry<String, String> h : headers.entrySet()) {
             String n = h.getKey();
@@ -302,14 +423,36 @@ final class Relay {
         }
         if (xApiKey(anthropic, base)) con.setRequestProperty("x-api-key", key);
         else if (!key.isEmpty()) con.setRequestProperty("Authorization", "Bearer " + key); // a local server needs none
-        if (body.length > 0) {
+        if (body != null && body.length > 0) {
             con.setDoOutput(true);
             con.setFixedLengthStreamingMode(body.length);
             try (OutputStream o = con.getOutputStream()) {
                 o.write(body);
             }
+        } else if (body == null && length > 0) { // as it comes in: a chat's pictures make a request tens of MB
+            con.setDoOutput(true);
+            con.setFixedLengthStreamingMode(length);
+            long left = length;
+            try (OutputStream o = con.getOutputStream()) {
+                byte[] buf = new byte[64 * 1024];
+                while (left > 0) {
+                    int n = from.read(buf, 0, (int) Math.min(buf.length, left));
+                    if (n == -1) throw new java.io.IOException("unexpected end of body");
+                    o.write(buf, 0, n);
+                    left -= n;
+                }
+            } catch (java.io.IOException e) { // the service hung up early (it answers "too large" that way): its answer follows
+                if (left > 0) drain(from, left);
+            }
         }
         int code = con.getResponseCode();
+        // a service at its limit: Auto (issue #32) moves the chat on if the run then fails, until the time it gave
+        // (any other answer after it means the agent's retry got through: only a run whose last answer was 429 counts)
+        // (402: out of credits, as OpenRouter says it; no time given)
+        if (code == 429 || code == 402) Auto.relayLimited(McpServer.CALLER_CHAT.get(), p.id, con.getHeaderFields());
+        // (502, 503, 529: the service or the model behind it overloaded right now: the message moves on, nothing marked)
+        else if (code == 502 || code == 503 || code == 529) Auto.relayBusy(McpServer.CALLER_CHAT.get(), p.id);
+        else Auto.relayAnswered(McpServer.CALLER_CHAT.get(), p.id);
         StringBuilder h = new StringBuilder("HTTP/1.1 ").append(code).append(" Relayed\r\n");
         for (Map.Entry<String, List<String>> e : con.getHeaderFields().entrySet()) {
             String n = e.getKey();
@@ -332,6 +475,15 @@ final class Relay {
                     out.write("\r\n".getBytes(StandardCharsets.US_ASCII));
                     out.flush();
                 }
+            } else if (in != null && flat != null) {
+                String type = con.getContentType();
+                if (type != null && type.contains("json")) { // not streamed: the whole reply, however it's laid out
+                    byte[] b = unflatten(read(in), flat).getBytes(StandardCharsets.UTF_8);
+                    out.write((Integer.toHexString(b.length) + "\r\n").getBytes(StandardCharsets.US_ASCII));
+                    out.write(b);
+                    out.write("\r\n".getBytes(StandardCharsets.US_ASCII));
+                    out.flush();
+                } else unflattenStream(in, out, flat);
             } else if (in != null) {
                 byte[] buf = new byte[16 * 1024];
                 int n;
@@ -349,9 +501,133 @@ final class Relay {
         out.flush();
     }
 
+    /** OpenAI's own API, which knows Codex's namespace tools. */
+    static boolean isOpenAi(String base) {
+        String h = Uri.parse(base).getHost();
+        return h != null && (h.equals("api.openai.com") || h.endsWith(".openai.azure.com"));
+    }
+
+    /** A Codex request with its namespace tools (and earlier calls to them) made plain; flat: plain name → {namespace, name}. */
+    static byte[] flattenTools(byte[] body, Map<String, String[]> flat) {
+        try {
+            org.json.JSONObject req = new org.json.JSONObject(new String(body, StandardCharsets.UTF_8));
+            org.json.JSONArray tools = req.optJSONArray("tools");
+            if (tools == null) return body;
+            org.json.JSONArray out = new org.json.JSONArray();
+            for (int i = 0; i < tools.length(); i++) {
+                org.json.JSONObject t = tools.optJSONObject(i);
+                if (t == null || !"namespace".equals(t.optString("type"))) {
+                    out.put(t);
+                    continue;
+                }
+                String ns = t.optString("name");
+                org.json.JSONArray sub = t.optJSONArray("tools");
+                for (int j = 0; sub != null && j < sub.length(); j++) {
+                    org.json.JSONObject f = sub.optJSONObject(j);
+                    if (f == null) continue;
+                    String name = f.optString("name"), plain = plainName(ns, name);
+                    flat.put(plain, new String[]{ns, name});
+                    org.json.JSONObject g = new org.json.JSONObject(f.toString()).put("type", "function").put("name", plain);
+                    g.remove("defer_loading");
+                    out.put(g);
+                }
+            }
+            if (flat.isEmpty()) return body;
+            req.put("tools", out);
+            org.json.JSONArray input = req.optJSONArray("input");
+            for (int i = 0; input != null && i < input.length(); i++) {
+                org.json.JSONObject it = input.optJSONObject(i);
+                if (it != null && it.has("namespace") && it.optString("type").endsWith("_call")) {
+                    it.put("name", plainName(it.optString("namespace"), it.optString("name")));
+                    it.remove("namespace");
+                }
+            }
+            return req.toString().getBytes(StandardCharsets.UTF_8);
+        } catch (org.json.JSONException e) {
+            return body; // not what Codex sends: passed on as it is
+        }
+    }
+
+    /** mcp__phone + open_app → mcp__phone__open_app (Codex's apps already start their names with "_"). */
+    private static String plainName(String ns, String name) {
+        String n = name.startsWith("_") ? ns + name : ns + "__" + name;
+        // OpenAI-style services take names of up to 64 characters
+        return n.length() <= 64 ? n : n.substring(0, 55) + "_" + Integer.toHexString(n.hashCode() & 0xfffffff);
+    }
+
+    /** The reply's events, line by line, with each call to a flattened tool given back its namespace. */
+    private static void unflattenStream(InputStream in, OutputStream out, Map<String, String[]> flat) throws Exception {
+        java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(in, StandardCharsets.UTF_8));
+        StringBuilder chunk = new StringBuilder();
+        String line;
+        while ((line = r.readLine()) != null) {
+            if (line.startsWith("data:")) line = "data: " + unflatten(line.substring(5).trim(), flat);
+            chunk.append(line).append('\n');
+            if (line.isEmpty() || !r.ready()) { // an event ends: send it on now
+                byte[] b = chunk.toString().getBytes(StandardCharsets.UTF_8);
+                out.write((Integer.toHexString(b.length) + "\r\n").getBytes(StandardCharsets.US_ASCII));
+                out.write(b);
+                out.write("\r\n".getBytes(StandardCharsets.US_ASCII));
+                out.flush();
+                chunk.setLength(0);
+            }
+        }
+    }
+
+    static String unflatten(String json, Map<String, String[]> flat) {
+        if (!json.contains("_call\"") || !json.contains("\"name\"")) return json; // argument deltas carry no name
+        try {
+            org.json.JSONObject o = new org.json.JSONObject(json);
+            boolean[] changed = {false};
+            fix(o.optJSONObject("item"), flat, changed);
+            org.json.JSONObject resp = o.optJSONObject("response");
+            org.json.JSONArray items = resp != null ? resp.optJSONArray("output") : o.optJSONArray("output");
+            for (int i = 0; items != null && i < items.length(); i++) fix(items.optJSONObject(i), flat, changed);
+            return changed[0] ? o.toString() : json;
+        } catch (org.json.JSONException e) {
+            return json;
+        }
+    }
+
+    private static void fix(org.json.JSONObject item, Map<String, String[]> flat, boolean[] changed)
+            throws org.json.JSONException {
+        if (item == null || item.has("namespace")) return;
+        String[] real = flat.get(item.optString("name"));
+        if (real == null) return;
+        item.put("namespace", real[0]).put("name", real[1]);
+        changed[0] = true;
+    }
+
+    /**
+     * An agent's request was larger than the relay passes on (and than the services take). The agent shows this to
+     * the user as its own API error, so it says what helps.
+     */
+    static void tooLarge(OutputStream out, long size, int max) throws Exception {
+        error(out, 413, "request_too_large", "This request is " + (size >> 20) + " MB; BestBuddy has to rewrite requests to this "
+                + "service and can do that up to " + (max >> 20) + " MB. A chat's pictures travel with every request: "
+                + "use Compact now in the chat, or start a new chat.");
+    }
+
+    /** Reads n bytes and throws them away. */
+    private static void drain(InputStream in, long n) {
+        try {
+            byte[] buf = new byte[64 * 1024];
+            while (n > 0) {
+                int r = in.read(buf, 0, (int) Math.min(buf.length, n));
+                if (r == -1) return;
+                n -= r;
+            }
+        } catch (java.io.IOException ignored) {
+        }
+    }
+
     private static void error(OutputStream out, int code, String message) throws Exception {
+        error(out, code, "authentication_error", message);
+    }
+
+    private static void error(OutputStream out, int code, String type, String message) throws Exception {
         byte[] b = new org.json.JSONObject().put("type", "error").put("error", new org.json.JSONObject()
-                .put("type", "authentication_error").put("message", message)).toString().getBytes(StandardCharsets.UTF_8);
+                .put("type", type).put("message", message)).toString().getBytes(StandardCharsets.UTF_8);
         out.write(("HTTP/1.1 " + code + " Error\r\nContent-Type: application/json\r\nContent-Length: " + b.length
                 + "\r\nConnection: close\r\n\r\n").getBytes(StandardCharsets.US_ASCII));
         out.write(b);
