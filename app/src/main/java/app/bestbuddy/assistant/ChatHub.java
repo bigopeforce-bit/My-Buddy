@@ -925,10 +925,13 @@ final class ChatHub {
         ses.status = "";
         if (!sessions.all.contains(ses)) return; // deleted meanwhile: a message would bring the chat back
         String err = lastError(ses);
-        add(ses, Bubble.Kind.ERROR, why + (err.isEmpty() ? "" : "\n\n" + ses.brainName() + ": " + err));
+        String full = why + (err.isEmpty() ? "" : "\n\n" + ses.brainName() + ": " + err);
+        add(ses, Bubble.Kind.ERROR, full);
         if (ses.outcome == null) ses.outcome = "failed";
-        runEnded(ses, autoEnd(ses));
+        boolean handed = autoEnd(ses);
+        runEnded(ses, handed);
         if (!ses.member.isEmpty()) Team.reported(this, ses);
+        if (!handed && "failed".equals(ses.outcome)) autoSwitch(ses, full);
         changed();
     }
 
@@ -1006,6 +1009,15 @@ final class ChatHub {
         watch(ses);
         changed();
         return true;
+    }
+
+    /** A text/context-window limit (not a quota or rate limit): switch models fast. */
+    private static boolean isContextLimitError(String error) {
+        if (error == null || error.isEmpty()) return false;
+        String e = error.toLowerCase(java.util.Locale.ROOT);
+        return e.contains("context_length_exceeded") || e.contains("context window") || e.contains("context length")
+                || e.contains("maximum context") || e.contains("too many tokens") || e.contains("prompt is too long")
+                || e.contains("input is too long") || e.contains("request too large") || e.contains("token limit");
     }
 
     /** Does this error say the model failed (and not that the task itself went wrong)? */
@@ -2226,6 +2238,10 @@ final class ChatHub {
                     ses.failure = shown; // what went wrong: the model may be the reason (see autoSwitch)
                     add(ses, Bubble.Kind.ERROR, shown);
                     CodexLive.agentSaid(ses, shown);
+                    // context window full: stop the helper now so buddy_done (and the fallback) comes fast
+                    if (isContextLimitError(shown)) {
+                        try { Helper.run(app, "stop", ses.id); } catch (Exception ignored) {}
+                    }
                 } else if (r.contains(QUIET)) {
                     ses.quietSaid = true;
                     r = r.replace(QUIET, "").trim();
@@ -2267,11 +2283,18 @@ final class ChatHub {
                 ses.failure = text; // the model may be the reason (see autoSwitch)
                 add(ses, Bubble.Kind.ERROR, text);
                 CodexLive.agentSaid(ses, text);
+                // context window full: stop the helper now so buddy_done (and the fallback) comes fast
+                if (isContextLimitError(text)) {
+                    try { Helper.run(app, "stop", ses.id); } catch (Exception ignored) {}
+                }
                 break;
             }
             case "buddy_stopped":
-                ses.outcome = "stopped";
-                add(ses, Bubble.Kind.STEP, app.getString(R.string.hub_stopped));
+                // keep a model/context failure so the fallback can switch on it (a fast stop may be ours)
+                if (!"failed".equals(ses.outcome)) {
+                    ses.outcome = "stopped";
+                    add(ses, Bubble.Kind.STEP, app.getString(R.string.hub_stopped));
+                }
                 break;
             case "rate_limit_event": { // Claude Code, Codex: how much of the plan's 5-hour and weekly limits is used
                 String warning = Usage.onEvent(app, ses.backend, ev);
