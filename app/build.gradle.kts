@@ -78,9 +78,3 @@ android {
         buildConfig = false
     }
 }
-
-dependencies {
-    // Shizuku: optional privileged shell/API access when the user has Shizuku running.
-    implementation("dev.rikka.shizuku:api:13.1.5")
-    implementation("dev.rikka.shizuku:provider:13.1.5")
-}
