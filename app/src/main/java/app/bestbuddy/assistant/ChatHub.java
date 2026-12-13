@@ -1086,6 +1086,8 @@ final class ChatHub {
                 for (String file : m.files) {
                     if (names.length() > 0) names.append(", ");
                     names.append(Attachments.name(file));
+                    java.io.File f = Attachments.file(app, file);
+                    if (f != null && f.exists()) names.append(" (").append(f.getAbsolutePath()).append(")");
                 }
                 body += (body.isEmpty() ? "" : "\n") + "[Attachment(s): " + names + "]";
             }
