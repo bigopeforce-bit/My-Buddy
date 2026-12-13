@@ -213,13 +213,13 @@ final class Automations {
                 case "notify": {
                     String msg = it.value == null || it.value.trim().isEmpty() ? (it.name == null ? "Automation" : it.name) : it.value.trim();
                     new android.os.Handler(android.os.Looper.getMainLooper()).post(() ->
-                            ChatHub.get(c).add(ChatHub.get(c).sessions.lastUsed(), Bubble.Kind.STEP, "[Automation] " + msg));
+                            ChatHub.get(c).add(ChatHub.get(c).sessions.current, Bubble.Kind.STEP, "[Automation] " + msg));
                     return "ok";
                 }
                 case "chat_prompt": {
                     String prompt = it.value == null ? "" : it.value.trim();
                     new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
-                        Sessions.Session s = ChatHub.get(c).sessions.lastUsed();
+                        Sessions.Session s = ChatHub.get(c).sessions.current;
                         if (s != null) ChatHub.get(c).send(s, prompt);
                     });
                     return "ok";
