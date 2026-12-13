@@ -12,7 +12,7 @@ The scripts live next to this file. `SKILL_DIR` below means this skill's folder:
 
 ## 1. Toolchain (first time only)
 
-Run `bash $SKILL_DIR/setup-toolchain.sh` (downloads about 400 MB the first time; allow up to 10 minutes). It installs OpenJDK 17, `aapt2`, `d8` and `apksigner`, and puts the Android platform at `~/android-sdk/android-36/android.jar`. It is fast when everything already exists, so just run it before the first build in a conversation.
+Run `bash $SKILL_DIR/setup-toolchain.sh` (downloads about 400 MB the first time; allow up to 10 minutes). It installs OpenJDK 17, `aapt2`, `d8`, `apksigner` and `apktool`, and puts the Android platform at `~/android-sdk/android-36/android.jar`. Installed tools are saved under `~/android-sdk` / `~/.buddy` and reused on later runs, so just run it before the first build in a conversation (it skips what is already installed).
 
 ## 2. Project layout
 
@@ -66,7 +66,22 @@ Use this when the user wants to inspect or modify an existing APK.
 - Recompile + sign: `bash $SKILL_DIR/recompile-apk.sh /path/to/outdir [/path/to/rebuilt.apk]`
   Produces a signed APK ready to install (step 4).
 
-Both scripts download `apktool` automatically on first use (needs Java from step 1). Recompiling
-uses the same signing key as `build-apk.sh` (`~/.buddy/keys/apps.jks`), so updates to an app you
-built here keep the same signature. An APK signed by someone else cannot be updated in place
-without uninstalling the original first (which removes its data).
+Both scripts download `apktool` automatically on first use (needs Java from step 1) and save it to
+`~/android-sdk/apktool/apktool.jar` for later use. Recompiling uses the same signing key as
+`build-apk.sh` (`~/.buddy/keys/apps.jks`), so updates to an app you built here keep the same
+signature. An APK signed by someone else cannot be updated in place without uninstalling the
+original first (which removes its data).
+
+## 6. Build a Flutter app
+
+Use this when the user asks to create/build a Flutter app.
+
+- First time only: `bash $SKILL_DIR/setup-flutter.sh` (installs Flutter SDK to `~/flutter` and the
+  Android SDK pieces it needs; saved for later use, skips what is already installed).
+- Build: `bash $SKILL_DIR/build-flutter-apk.sh ~/.buddy/work/<appname> [--release|--debug]`
+  Runs `flutter pub get` and `flutter build apk`, and prints the APK path
+  (`build/app/outputs/flutter-apk/*.apk`).
+- Install the built APK with the same `install_apk` / `wait_for_install` flow as step 4.
+
+The Flutter project lives in `~/.buddy/work/<appname>/` (a normal Flutter project with
+`pubspec.yaml`). Bump the version in `pubspec.yaml` (`version: x.y.z+code`) for updates.

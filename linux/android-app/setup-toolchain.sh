@@ -42,4 +42,12 @@ if [ ! -f "$JAR" ]; then
   unzip -q -o "$tmp/p.zip" -d "$SDK"
   rm -rf "$tmp"
 fi
-echo "Toolchain ready: $(javac -version 2>&1), $(aapt2 version 2>&1 | head -1), android.jar at $JAR"
+
+APKTOOL=$SDK/apktool/apktool.jar
+if [ ! -f "$APKTOOL" ]; then
+  echo "Downloading apktool (for decompile/recompile)…"
+  mkdir -p "$SDK/apktool"
+  curl -fsSL -o "$APKTOOL.tmp" "${APKTOOL_URL:-https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar}"
+  mv "$APKTOOL.tmp" "$APKTOOL"
+fi
+echo "Toolchain ready: $(javac -version 2>&1), $(aapt2 version 2>&1 | head -1), android.jar at $JAR, apktool at $APKTOOL"
