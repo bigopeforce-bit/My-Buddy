@@ -98,7 +98,7 @@ final class Theme {
                     set(0xFF1B100B, 0xFF29180F, 0xFF3A2114, 0xFF1B100B, 0xFF100904);
                     break;
                 case "glass":
-                    set(0xCC101722, 0xCC26364B, 0xB3223043, 0xD9121B2A, 0xFF070B12);
+                    set(0x99101722, 0x4026364B, 0x59323043, 0x66121B2A, 0xFF070B12);
                     break;
                 case "cyberpunk":
                     set(0xFF080615, 0xFF15102B, 0xFF251644, 0xFF0B0719, 0xFF05030C);
@@ -130,7 +130,7 @@ final class Theme {
             if ("warm".equals(surface)) set(0xFFF7F3EE, 0xFFFFFFFF, 0xFFECE5DD, 0xFFF1EBE4, 0xFF24121E);
             else if ("minimal".equals(surface)) set(0xFFFAFAFA, 0xFFFFFFFF, 0xFFEEEEEE, 0xFFF7F7F7, 0xFF101010);
             else if ("sunset".equals(surface)) set(0xFFFFF7F0, 0xFFFFFFFF, 0xFFF5E4D6, 0xFFFFF1E6, 0xFF24120B);
-            else if ("glass".equals(surface)) set(0xDDE8EFF8, 0xDFFFFFFF, 0xC9F0F5FF, 0xD9E2EAF5, 0xFF101827);
+            else if ("glass".equals(surface)) set(0xBFE8EFF8, 0x80FFFFFF, 0x99F0F5FF, 0x99E2EAF5, 0xFF101827);
             else if ("cyberpunk".equals(surface)) set(0xFFF5F0FF, 0xFFFFFFFF, 0xFFE9DFFF, 0xFFF0E8FF, 0xFF130B24);
             else if ("dynamic".equals(surface) && Build.VERSION.SDK_INT >= 31) {
                 set(systemColor(c, "system_neutral1_10", 0xFFF7F7FA),

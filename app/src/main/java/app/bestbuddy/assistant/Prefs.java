@@ -701,7 +701,7 @@ final class Prefs {
 
     /** Surface style: "warm", "neutral" or "black" (black applies in dark mode only). */
     static String surface(Context c) {
-        return sp(c).getString("surface", "neutral");
+        return sp(c).getString("surface", "glass");
     }
 
     static void setSurface(Context c, String s) {

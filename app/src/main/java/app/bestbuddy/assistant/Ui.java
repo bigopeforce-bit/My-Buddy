@@ -377,7 +377,7 @@ final class Ui {
      */
     static LinearLayout group(Context c) {
         LinearLayout g = column(c);
-        g.setBackground(rounded(c, CARD, 20));
+        g.setBackground(outlined(c, CARD, 20, OUTLINE, 1));
         g.setClipToOutline(true);
         return g;
     }
