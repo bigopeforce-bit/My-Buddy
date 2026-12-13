@@ -40,9 +40,8 @@ public class MainActivity extends Screen implements ChatHub.Listener, Account.Li
         super.onCreate(state);
         hub = ChatHub.get(this);
         if (!Prefs.onboarded(this)) {
-            // already set up: no need for the guide
-            if (new SetupState(this).count() >= 3) Prefs.setOnboarded(this, true);
-            else startActivity(new Intent(this, OnboardingActivity.class));
+            // Auto-configure on first install and boot straight into the app.
+            Prefs.setOnboarded(this, true);
         }
         // Needed for the "BestBuddy is hidden" notification after dragging the bubble away.
         // from the "update available" notification
