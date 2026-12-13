@@ -36,10 +36,15 @@
     <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
     <!-- the Wi-Fi network the phone is on, to pick it for a scheduled task that starts there (no prompt) -->
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- Shizuku (optional): privileged commands when Shizuku is installed/granted -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
 
     <!-- Needed on Android 11+ to see launchable apps for open_app / list_apps -->
     <queries>
         <package android:name="com.termux" />
+        <package android:name="moe.shizuku.privileged.api" />
+        <package android:name="net.dinglisch.android.taskerm" />
+        <package android:name="net.dinglisch.android.tasker" />
         <!-- the home app, to fold the bubble panel when Recents or Home opens -->
         <intent>
             <action android:name="android.intent.action.MAIN" />

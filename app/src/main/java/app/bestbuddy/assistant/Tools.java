@@ -962,7 +962,8 @@ final class Tools {
     private String phoneShell(JSONObject a) throws Exception {
         String chat = McpServer.CALLER_CHAT.get();
         if (ruleRun()) return "Not available in a notification rule's run. Tell the user what's needed instead.";
-        if (!Prefs.phoneShell(svc) || !Background.setUp(svc)) {
+        boolean useShizuku = ShizukuBridge.granted();
+        if (!useShizuku && (!Prefs.phoneShell(svc) || !Background.setUp(svc))) {
             return "Phone commands are off. Only the user turns them on: Settings → Background mode → Phone commands "
                     + "(background mode has to be set up there first). Tell them that if the task needs it; otherwise "
                     + "use the phone tools.";
@@ -987,10 +988,27 @@ final class Tools {
         }
         svc.showActivity(svc.getString(R.string.activity_shell), null);
         String[] r;
-        try {
-            r = Background.exec(svc, cmd, secs);
-        } catch (Background.Unavailable e) {
-            return "The command couldn't be run: " + e.getMessage() + ".";
+        if (useShizuku) {
+            String sr = ShizukuBridge.exec(cmd, secs);
+            if (sr == null) {
+                try {
+                    r = Background.exec(svc, cmd, secs);
+                } catch (Background.Unavailable e) {
+                    return "The command couldn't be run: " + e.getMessage() + ".";
+                }
+            } else {
+                int nl = sr.indexOf('\n');
+                String code = nl >= 0 ? sr.substring(0, nl).replace("exit ", "").trim() : "-1";
+                String out = nl >= 0 ? sr.substring(nl + 1) : sr;
+                out = out.length() > 20_000 ? "…" + out.substring(out.length() - 20_000) : out;
+                return "Exit code " + code + "." + (out.trim().isEmpty() ? " No output." : "\n" + out);
+            }
+        } else {
+            try {
+                r = Background.exec(svc, cmd, secs);
+            } catch (Background.Unavailable e) {
+                return "The command couldn't be run: " + e.getMessage() + ".";
+            }
         }
         String out = r[1].length() > 20_000 ? "…" + r[1].substring(r[1].length() - 20_000) : r[1];
         return ("-1".equals(r[0]) ? "Stopped after " + secs + " s without finishing." : "Exit code " + r[0] + ".")

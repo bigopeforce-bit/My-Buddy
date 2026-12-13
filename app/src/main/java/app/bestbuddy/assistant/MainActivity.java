@@ -74,6 +74,7 @@ public class MainActivity extends Screen implements ChatHub.Listener, Account.Li
         } else {
             requestStartupPermissions();
         }
+        ShizukuBridge.requestIfNeeded(this);
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(BG);
         root.setFitsSystemWindows(true);
