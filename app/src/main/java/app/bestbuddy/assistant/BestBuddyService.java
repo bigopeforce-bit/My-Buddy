@@ -277,11 +277,16 @@ public class BestBuddyService extends AccessibilityService implements McpServer.
         if (pkg == null || pkg.toString().equals(getPackageName())) return;
         String front = pkg.toString();
         // Recents may belong to another launcher than Home (e.g. the phone's own while Nova handles Home)
+        String prevFront = frontApp;
         if (!front.equals(frontApp) && isLauncher(front)) bubble.onLauncherShown();
         if (!front.equals(frontApp)) { // what they pointed at was in the app that's gone
             marks.clear("LEFT: the user switched to another app before doing it.");
         }
         frontApp = front;
+        if (!front.equals(prevFront)) {
+            final String opened = front;
+            new Thread(() -> Automations.runMatchingAppOpened(getApplicationContext(), opened)).start();
+        }
     }
 
     private String toast;
@@ -294,6 +299,9 @@ public class BestBuddyService extends AccessibilityService implements McpServer.
         if (b.toString().trim().isEmpty()) return;
         toast = b.toString().trim();
         toastAt = android.os.SystemClock.elapsedRealtime();
+        final String pkg = String.valueOf(event.getPackageName());
+        final String text = toast;
+        new Thread(() -> Automations.runMatchingNotification(getApplicationContext(), pkg, text)).start();
     }
 
     /** The toast waiting to be told to the agent, if any. */

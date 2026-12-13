@@ -1392,6 +1392,16 @@ public class SetupActivity extends Screen implements Account.Listener, RemoteSes
         rules.setOnClickListener(v -> startActivity(new android.content.Intent(this, RulesActivity.class)));
         ex.addView(rules, full());
         ex.addView(divider(), lineParams());
+        LinearLayout autos = listRow(this);
+        autos.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout at = column(this);
+        at.addView(title(this, "Automations", 15));
+        at.addView(text(this, "Built-in automations (boot, time, app, notification).", 13, MUTED), topGap(2));
+        autos.addView(at, weight1());
+        autos.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
+        autos.setOnClickListener(v -> startActivity(new android.content.Intent(this, AutomationsActivity.class)));
+        ex.addView(autos, full());
+        ex.addView(divider(), lineParams());
         LinearLayout perms = listRow(this);
         perms.setGravity(Gravity.CENTER_VERTICAL);
         LinearLayout pt = column(this);

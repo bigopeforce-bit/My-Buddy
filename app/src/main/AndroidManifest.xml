@@ -263,6 +263,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".AutomationsActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".WaitingActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
@@ -308,6 +312,11 @@
         <!-- Scheduled tasks: their alarms (only BestBuddy's own) -->
         <receiver
             android:name=".Schedules"
+            android:exported="false" />
+
+        <!-- BestBuddy-owned automations (time triggers) -->
+        <receiver
+            android:name=".AutomationReceiver"
             android:exported="false" />
 
         <!-- Sets the scheduled tasks' alarms again; from the system, so exported (it only re-reads BestBuddy's own schedules) -->
