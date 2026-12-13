@@ -407,7 +407,15 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
         cbp.setMarginStart(dp(this, 2));
         cbp.setMarginEnd(dp(this, 6));
         bar.addView(chipBox, cbp);
-        pill.setBackground(outlined(this, CARD, 28, LINE, 1));
+        if ("glass".equals(Prefs.surface(this))) {
+            GradientDrawable pbg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                    new int[]{Theme.withAlpha(CARD2, 0x88), Theme.withAlpha(CARD, 0x66)});
+            pbg.setCornerRadius(dp(this, 28));
+            pbg.setStroke(dp(this, 1), Theme.withAlpha(TEXT, 0x22));
+            pill.setBackground(pbg);
+        } else {
+            pill.setBackground(outlined(this, CARD, 28, LINE, 1));
+        }
         RichEditText field = new RichEditText(this);
         Ui.caret(field);
         field.onImages(this::addFiles); // pasted, or from the keyboard's clipboard (issue #6)
@@ -4266,14 +4274,22 @@ public class ChatActivity extends Screen implements ChatHub.Listener, Browser.Li
         tv.setText(Ui.markdown(q != null ? q[1] : text, null)); // Markdown shows as such too (issue #21)
         links(tv);
         MathRender.track(tv); // and formulas (issue #110)
+        GradientDrawable bg = corners(this, USER, 22, 22, 8, 22);
+        if ("glass".equals(Prefs.surface(this))) {
+            bg = new GradientDrawable(GradientDrawable.Orientation.TL_BR,
+                    new int[]{Theme.withAlpha(ACCENT, 0x55), Theme.withAlpha(USER, 0x77)});
+            float r = dp(this, 22), s = dp(this, 8);
+            bg.setCornerRadii(new float[]{r, r, r, r, s, s, r, r});
+            bg.setStroke(dp(this, 1), Theme.withAlpha(TEXT, 0x22));
+        }
         if (q == null) {
             tv.setMaxWidth(maxBubble);
-            tv.setBackground(corners(this, USER, 20, 20, 6, 20));
+            tv.setBackground(bg);
             tv.setPaddingRelative(dp(this, 14), dp(this, 10), dp(this, 14), dp(this, 10));
             return tv;
         }
         LinearLayout b = column(this);
-        b.setBackground(corners(this, USER, 20, 20, 6, 20));
+        b.setBackground(bg);
         b.setPaddingRelative(dp(this, 8), dp(this, 8), dp(this, 8), dp(this, 10));
         TextView qt = quoteLine(b, q[0], 0x33000000);
         qt.setMaxWidth(maxBubble - dp(this, 40));
