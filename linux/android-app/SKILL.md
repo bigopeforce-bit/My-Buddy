@@ -55,3 +55,18 @@ the installer but **the user has to tap Install/Update and confirm (often with a
    If it times out, ask the user whether they want to install it.
 5. Open the new app with `open_app` and `read_screen` to check it works, then report what you built,
    including that the user confirmed the install.
+
+## 5. Decompile / recompile an APK
+
+Use this when the user wants to inspect or modify an existing APK.
+
+- Decompile: `bash $SKILL_DIR/decompile-apk.sh /path/to/app.apk [/path/to/outdir]`
+  Produces a folder with `AndroidManifest.xml`, `res/`, `smali*/`, `assets/`, etc.
+- Edit the decompiled files (resources, smali, manifest, assets).
+- Recompile + sign: `bash $SKILL_DIR/recompile-apk.sh /path/to/outdir [/path/to/rebuilt.apk]`
+  Produces a signed APK ready to install (step 4).
+
+Both scripts download `apktool` automatically on first use (needs Java from step 1). Recompiling
+uses the same signing key as `build-apk.sh` (`~/.buddy/keys/apps.jks`), so updates to an app you
+built here keep the same signature. An APK signed by someone else cannot be updated in place
+without uninstalling the original first (which removes its data).
