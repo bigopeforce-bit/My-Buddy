@@ -291,7 +291,9 @@ public final class Schedules extends BroadcastReceiver {
     public static final class Boot extends BroadcastReceiver {
         @Override
         public void onReceive(Context c, Intent i) {
-            sync(c.getApplicationContext());
+            Context app = c.getApplicationContext();
+            sync(app);
+            new Thread(() -> Automations.runBoot(app)).start();
         }
     }
 
