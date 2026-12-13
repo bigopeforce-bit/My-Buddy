@@ -377,7 +377,17 @@ final class Ui {
      */
     static LinearLayout group(Context c) {
         LinearLayout g = column(c);
-        g.setBackground(outlined(c, CARD, 20, OUTLINE, 1));
+        GradientDrawable d = new GradientDrawable();
+        d.setCornerRadius(dp(c, 24));
+        if ("glass".equals(Prefs.surface(c))) {
+            d.setColors(new int[]{Theme.withAlpha(CARD2, 0x66), CARD, Theme.withAlpha(BG, 0x44)});
+            d.setOrientation(GradientDrawable.Orientation.TOP_BOTTOM);
+            d.setStroke(dp(c, 1), Theme.withAlpha(TEXT, 0x22));
+        } else {
+            d.setColor(CARD);
+            d.setStroke(dp(c, 1), OUTLINE);
+        }
+        g.setBackground(d);
         g.setClipToOutline(true);
         return g;
     }
