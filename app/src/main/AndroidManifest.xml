@@ -267,6 +267,11 @@
             android:exported="false" />
 
         <activity
+            android:name=".AgentFilesActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".WaitingActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />

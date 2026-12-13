@@ -1402,6 +1402,16 @@ public class SetupActivity extends Screen implements Account.Listener, RemoteSes
         autos.setOnClickListener(v -> startActivity(new android.content.Intent(this, AutomationsActivity.class)));
         ex.addView(autos, full());
         ex.addView(divider(), lineParams());
+        LinearLayout agentFiles = listRow(this);
+        agentFiles.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout aft = column(this);
+        aft.addView(title(this, "Agent files", 15));
+        aft.addView(text(this, "Edit SOUL.md, AGENTS.md and USER.md.", 13, MUTED), topGap(2));
+        agentFiles.addView(aft, weight1());
+        agentFiles.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
+        agentFiles.setOnClickListener(v -> startActivity(new android.content.Intent(this, AgentFilesActivity.class)));
+        ex.addView(agentFiles, full());
+        ex.addView(divider(), lineParams());
         LinearLayout perms = listRow(this);
         perms.setGravity(Gravity.CENTER_VERTICAL);
         LinearLayout pt = column(this);
