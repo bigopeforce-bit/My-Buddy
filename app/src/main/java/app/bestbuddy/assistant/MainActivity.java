@@ -35,6 +35,29 @@ public class MainActivity extends Screen implements ChatHub.Listener, Account.Li
         if (intent.getBooleanExtra("newChat", false) && list != null) list.post(this::newChatSheet);
     }
 
+    /** Ask for all normal runtime permissions at once on first/next launch. */
+    private void requestStartupPermissions() {
+        if (android.os.Build.VERSION.SDK_INT < 23) return;
+        java.util.ArrayList<String> need = new java.util.ArrayList<>();
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            addPerm(need, android.Manifest.permission.POST_NOTIFICATIONS);
+        }
+        addPerm(need, android.Manifest.permission.RECORD_AUDIO);
+        addPerm(need, android.Manifest.permission.READ_CALENDAR);
+        addPerm(need, android.Manifest.permission.ACCESS_FINE_LOCATION);
+        addPerm(need, android.Manifest.permission.ACCESS_COARSE_LOCATION);
+        if (android.os.Build.VERSION.SDK_INT >= 31) {
+            addPerm(need, android.Manifest.permission.BLUETOOTH_CONNECT);
+        }
+        if (!need.isEmpty()) {
+            requestPermissions(need.toArray(new String[0]), 2);
+        }
+    }
+
+    private void addPerm(java.util.ArrayList<String> need, String perm) {
+        if (checkSelfPermission(perm) != android.content.pm.PackageManager.PERMISSION_GRANTED) need.add(perm);
+    }
+
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
@@ -48,9 +71,8 @@ public class MainActivity extends Screen implements ChatHub.Listener, Account.Li
         if (state == null && getIntent().getBooleanExtra("update", false)) Updates.showSheet(this);
         if (getIntent().getBooleanExtra("askMic", false) && !Voice.micAllowed(this)) {
             Voice.askMic(this, 3);
-        } else if (android.os.Build.VERSION.SDK_INT >= 33
-                && checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS}, 2);
+        } else {
+            requestStartupPermissions();
         }
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(BG);
