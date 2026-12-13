@@ -775,6 +775,12 @@ final class ChatHub {
             if (ses.handover != null) forAgent = handover(ses) + forAgent;
             else if (ses.handoffPending) forAgent = handoffPrompt(ses, forAgent, files, true); // (ends with the message itself)
             else forAgent = reseedText(ses) + forAgent;
+        } else if (!rule && !sendingOwn && !scheduled && ses.said == 0) {
+            String rec = WorkRecord.recent(app, 6000);
+            if (!rec.isEmpty()) {
+                forAgent = "Recent work/conversation record (from previous chats on this device; use this to remember prior work and context):\n"
+                        + rec + "\n\nCurrent request:\n" + forAgent;
+            }
         }
         if (ses.handoffPending) {
             ses.handoffPending = false;

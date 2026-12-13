@@ -474,7 +474,8 @@ final class Sessions {
     }
 
     void add(Session s, Bubble.Kind kind, String text, List<String> files) {
-        s.messages.add(new Msg(kind, text, files));
+        Msg m = new Msg(kind, text, files);
+        s.messages.add(m);
         // Keep the complete transcript. Trimming here silently discarded older conversation context
         // and made it unavailable to the chat UI, backups, and later model turns. (With nothing removed, the
         // team/Auto message indexes above need no shifting and "cut" is only set when an older saved chat loads.)
@@ -484,6 +485,9 @@ final class Sessions {
         all.remove(s);
         all.add(0, s);
         save(s);
+        if (kind == Bubble.Kind.USER || kind == Bubble.Kind.BUDDY) {
+            WorkRecord.append(app, s, m);
+        }
     }
 
     /** A chat's name from its first message: its text, or its first attachment's name; at most 40 characters. */
