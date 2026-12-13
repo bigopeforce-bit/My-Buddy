@@ -1107,7 +1107,14 @@ final class ChatHub {
                     .append("Do not assume the excerpt above is the entire conversation.]\n");
         }
         if (currentFiles != null && !currentFiles.isEmpty()) {
-            prompt.append("Current-turn attachments are supplied separately and are available to inspect.\n");
+            prompt.append("Current-turn attachments are supplied separately. To view an image, use any available tools to inspect it (open/read the file by path, shell/file tools, or image-capable tools).\n");
+            prompt.append("Attachment paths:\n");
+            for (String file : currentFiles) {
+                java.io.File f = Attachments.file(app, file);
+                prompt.append("- ").append(Attachments.name(file));
+                if (f != null && f.exists()) prompt.append(": ").append(f.getAbsolutePath());
+                prompt.append("\n");
+            }
         }
         prompt.append("Current user message:\n").append(currentText == null ? "" : currentText);
         return prompt.toString();
