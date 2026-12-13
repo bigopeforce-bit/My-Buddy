@@ -98,7 +98,7 @@ final class Theme {
                     set(0xFF1B100B, 0xFF29180F, 0xFF3A2114, 0xFF1B100B, 0xFF100904);
                     break;
                 case "glass":
-                    set(0x99101722, 0x4026364B, 0x59323043, 0x66121B2A, 0xFF070B12);
+                    set(0x33101722, 0x26FFFFFF, 0x38FFFFFF, 0x22121B2A, 0xAA070B12);
                     break;
                 case "cyberpunk":
                     set(0xFF080615, 0xFF15102B, 0xFF251644, 0xFF0B0719, 0xFF05030C);
@@ -130,7 +130,7 @@ final class Theme {
             if ("warm".equals(surface)) set(0xFFF7F3EE, 0xFFFFFFFF, 0xFFECE5DD, 0xFFF1EBE4, 0xFF24121E);
             else if ("minimal".equals(surface)) set(0xFFFAFAFA, 0xFFFFFFFF, 0xFFEEEEEE, 0xFFF7F7F7, 0xFF101010);
             else if ("sunset".equals(surface)) set(0xFFFFF7F0, 0xFFFFFFFF, 0xFFF5E4D6, 0xFFFFF1E6, 0xFF24120B);
-            else if ("glass".equals(surface)) set(0xBFE8EFF8, 0x80FFFFFF, 0x99F0F5FF, 0x99E2EAF5, 0xFF101827);
+            else if ("glass".equals(surface)) set(0x66E8EFF8, 0x66FFFFFF, 0x80F0F5FF, 0x55E2EAF5, 0xFF101827);
             else if ("cyberpunk".equals(surface)) set(0xFFF5F0FF, 0xFFFFFFFF, 0xFFE9DFFF, 0xFFF0E8FF, 0xFF130B24);
             else if ("dynamic".equals(surface) && Build.VERSION.SDK_INT >= 31) {
                 set(systemColor(c, "system_neutral1_10", 0xFFF7F7FA),
@@ -188,9 +188,10 @@ final class Theme {
     /** Load the palette and style the window (bar colours and icon contrast) for an activity. */
     static void apply(Activity a) {
         load(a);
+        boolean glass = "glass".equals(Prefs.surface(a));
         Window w = a.getWindow();
-        w.setStatusBarColor(Ui.BG);
-        w.setNavigationBarColor(Ui.BG); // the nav floats as a pill on BG
+        w.setStatusBarColor(glass ? Color.TRANSPARENT : Ui.BG);
+        w.setNavigationBarColor(glass ? Color.TRANSPARENT : Ui.BG); // the nav floats as a pill on BG
         int flags = w.getDecorView().getSystemUiVisibility();
         if (Ui.DARK) {
             flags &= ~(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
@@ -201,14 +202,18 @@ final class Theme {
 
         // Real Android 12+ backdrop blur. The translucent glass palette lets the OS blur
         // the content behind the activity window; older Android versions keep the glass tint.
-        boolean glass = "glass".equals(Prefs.surface(a));
         if (Build.VERSION.SDK_INT >= 31) {
             if (glass && Prefs.glassBlur(a) > 0) {
                 w.addFlags(WindowManager.LayoutParams.FLAG_BLUR_BEHIND
                         | WindowManager.LayoutParams.FLAG_DIM_BEHIND);
-                w.setDimAmount(0.12f);
+                w.setDimAmount(0.08f);
                 w.setBackgroundBlurRadius(Ui.dp(a, Prefs.glassBlur(a)));
-                w.setBackgroundDrawable(new ColorDrawable(0x990D1725));
+                w.setBackgroundDrawable(new ColorDrawable(0x220D1725));
+            } else if (glass) {
+                w.clearFlags(WindowManager.LayoutParams.FLAG_BLUR_BEHIND
+                        | WindowManager.LayoutParams.FLAG_DIM_BEHIND);
+                w.setBackgroundBlurRadius(0);
+                w.setBackgroundDrawable(new ColorDrawable(0x220D1725));
             } else {
                 w.clearFlags(WindowManager.LayoutParams.FLAG_BLUR_BEHIND
                         | WindowManager.LayoutParams.FLAG_DIM_BEHIND);
